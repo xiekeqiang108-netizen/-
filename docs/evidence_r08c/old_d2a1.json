@@ -1,0 +1,15 @@
+{
+  "group": "old_d2a1",
+  "exit_code": 0,
+  "seconds": 8.872,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_v91.py",
+    "tests/test_v92.py",
+    "tests/test_v93.py",
+    "--junitxml=docs/evidence_r08c/old_d2a1.xml"
+  ]
+}

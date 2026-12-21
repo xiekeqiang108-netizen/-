@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="1.344" timestamp="2026-12-16T00:41:43.193646+00:00" hostname="94461c1f73a1"><testcase classname="tests.test_v55" name="test_budget_reservation" time="0.083"><failure message="sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: budget_reservation_v55&#10;[SQL: SELECT coalesce(sum(budget_reservation_v55.micros), ?) AS coalesce_1 &#10;FROM budget_reservation_v55 &#10;WHERE budget_reservation_v55.day = ?]&#10;[parameters: (0, '2099-01-01')]&#10;(Background on this error at: https://sqlalche.me/e/20/e3q8)">self = &lt;sqlalchemy.engine.base.Connection object at 0x7fe7e01bcec0&gt;
+dialect = &lt;sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x7fe7e02d4440&gt;
+context = &lt;sqlalchemy.dialects.sqlite.base.SQLiteExecutionContext object at 0x7fe7e01bd2b0&gt;
+statement = &lt;sqlalchemy.dialects.sqlite.base.SQLiteCompiler object at 0x7fe7e01bd010&gt;
+parameters = [(0, '2099-01-01')]
+
+    def _exec_single_context(
+        self,
+        dialect: Dialect,
+        context: ExecutionContext,
+        statement: Union[str, Compiled],
+        parameters: Optional[_AnyMultiExecuteParams],
+    ) -&gt; CursorResult[Any]:
+        """continue the _execute_context() method for a single DBAPI
+        cursor.execute() or cursor.executemany() call.
+    
+        """
+        if dialect.bind_typing is BindTyping.SETINPUTSIZES:
+            generic_setinputsizes = context._prepare_set_input_sizes()
+    
+            if generic_setinputsizes:
+                try:
+                    dialect.do_set_input_sizes(
+                        context.cursor, generic_setinputsizes, context
+                    )
+                except BaseException as e:
+                    self._handle_dbapi_exception(
+                        e, str(statement), parameters, None, context
+                    )
+    
+        cursor, str_statement, parameters = (
+            context.cursor,
+            context.statement,
+            context.parameters,
+        )
+    
+        effective_parameters: Optional[_AnyExecuteParams]
+    
+        if not context.executemany:
+            effective_parameters = parameters[0]
+        else:
+            effective_parameters = parameters
+    
+        if self._has_events or self.engine._has_events:
+            for fn in self.dispatch.before_cursor_execute:
+                str_statement, effective_parameters = fn(
+                    self,
+                    cursor,
+                    str_statement,
+                    effective_parameters,
+                    context,
+                    context.executemany,
+                )
+    
+        if self._echo:
+            self._log_info(str_statement)
+    
+            stats = context._get_cache_stats()
+    
+            if not self.engine.hide_parameters:
+                self._log_info(
+                    "[%s] %r",
+                    stats,
+                    sql_util._repr_params(
+                        effective_parameters,
+                        batches=10,
+                        ismulti=context.executemany,
+                    ),
+                )
+            else:
+                self._log_info(
+                    "[%s] [SQL parameters hidden due to hide_parameters=True]",
+                    stats,
+                )
+    
+        evt_handled: bool = False
+        try:
+            if context.execute_style is ExecuteStyle.EXECUTEMANY:
+                effective_parameters = cast(
+                    "_CoreMultiExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_executemany:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_executemany(
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                    )
+            elif not effective_parameters and context.no_parameters:
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute_no_params:
+                        if fn(cursor, str_statement, context):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_execute_no_params(
+                        cursor, str_statement, context
+                    )
+            else:
+                effective_parameters = cast(
+                    "_CoreSingleExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+&gt;                   self.dialect.do_execute(
+                        cursor, str_statement, effective_parameters, context
+                    )
+
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1969: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x7fe7e02d4440&gt;
+cursor = &lt;sqlite3.Cursor object at 0x7fe7e01baac0&gt;
+statement = 'SELECT coalesce(sum(budget_reservation_v55.micros), ?) AS coalesce_1 \nFROM budget_reservation_v55 \nWHERE budget_reservation_v55.day = ?'
+parameters = (0, '2099-01-01')
+context = &lt;sqlalchemy.dialects.sqlite.base.SQLiteExecutionContext object at 0x7fe7e01bd2b0&gt;
+
+    def do_execute(self, cursor, statement, parameters, context=None):
+&gt;       cursor.execute(statement, parameters)
+E       sqlite3.OperationalError: no such table: budget_reservation_v55
+
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/default.py:952: OperationalError
+
+The above exception was the direct cause of the following exception:
+
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7fe7e03b7e10&gt;
+
+    def test_budget_reservation(monkeypatch):
+        p=SimpleNamespace(id=987,base_url='https://example.org/v1',model='m')
+        cfg={'daily':0.001,'monthly':1,'projects':{'987':1},'prices':{'987':{'endpoint':p.base_url,'model':'m','input':1,'output':1}}}
+        monkeypatch.setenv('UDF_USD_BUDGET',json.dumps(cfg))
+        with SessionLocal() as db:
+&gt;           reserve(db,p,987,'2099-01-01',[],400); db.commit()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_v55.py:12: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+app/budget.py:35: in reserve
+    cost=check_budget(db,profile,project_id,day,messages,output)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app/budget.py:30: in check_budget
+    used=db.scalar(select(func.coalesce(func.sum(BudgetReservation.micros),0)).where(*conditions))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2420: in scalar
+    return self._execute_internal(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2270: in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/context.py:306: in orm_execute_statement
+    result = conn.execute(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1421: in execute
+    return meth(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/sql/elements.py:526: in _execute_on_connection
+    return connection._execute_clauseelement(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1643: in _execute_clauseelement
+    ret = self._execute_context(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1848: in _execute_context
+    return self._exec_single_context(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1988: in _exec_single_context
+    self._handle_dbapi_exception(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:2365: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1969: in _exec_single_context
+    self.dialect.do_execute(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x7fe7e02d4440&gt;
+cursor = &lt;sqlite3.Cursor object at 0x7fe7e01baac0&gt;
+statement = 'SELECT coalesce(sum(budget_reservation_v55.micros), ?) AS coalesce_1 \nFROM budget_reservation_v55 \nWHERE budget_reservation_v55.day = ?'
+parameters = (0, '2099-01-01')
+context = &lt;sqlalchemy.dialects.sqlite.base.SQLiteExecutionContext object at 0x7fe7e01bd2b0&gt;
+
+    def do_execute(self, cursor, statement, parameters, context=None):
+&gt;       cursor.execute(statement, parameters)
+E       sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: budget_reservation_v55
+E       [SQL: SELECT coalesce(sum(budget_reservation_v55.micros), ?) AS coalesce_1 
+E       FROM budget_reservation_v55 
+E       WHERE budget_reservation_v55.day = ?]
+E       [parameters: (0, '2099-01-01')]
+E       (Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/default.py:952: OperationalError</failure></testcase></testsuite></testsuites>

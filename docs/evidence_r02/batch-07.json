@@ -1,0 +1,20 @@
+{
+  "batch": 7,
+  "files": [
+    "tests/test_v22.py",
+    "tests/test_v23.py",
+    "tests/test_v24.py",
+    "tests/test_v25.py",
+    "tests/test_v26.py",
+    "tests/test_v27.py",
+    "tests/test_v28.py"
+  ],
+  "expected": 26,
+  "exit_code": 0,
+  "seconds": 9.93,
+  "passed": 26,
+  "failed": 0,
+  "skipped": 0,
+  "identity_match": true,
+  "verified": true
+}

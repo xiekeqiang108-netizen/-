@@ -1,0 +1,16 @@
+{
+  "port_wait_seconds_0": 0,
+  "start_0": {
+    "status": "ok",
+    "version": "10.0.0-rc1",
+    "build": "UDF-R13B-20P-core"
+  },
+  "anonymous_denied": true,
+  "port_wait_seconds_1": 0,
+  "start_1": {
+    "status": "ok",
+    "version": "10.0.0-rc1",
+    "build": "UDF-R13B-20P-core"
+  },
+  "restart_project_preserved": true
+}

@@ -1,0 +1,35 @@
+{
+  "base_members": 2347,
+  "new_members": 2366,
+  "removed": [],
+  "added": [
+    "app/udf25/run_diagnostics.py",
+    "app/udf25/run_recovery_check.py",
+    "docs/R07B_REMEDIATION_LEDGER.md",
+    "docs/R07B_RUN_DIAGNOSTICS.md",
+    "docs/evidence_r07b/collection.txt",
+    "docs/evidence_r07b/file_check.json",
+    "docs/evidence_r07b/import.log",
+    "docs/evidence_r07b/import.xml",
+    "docs/evidence_r07b/incomplete_broad_regression.log",
+    "docs/evidence_r07b/legacy.log",
+    "docs/evidence_r07b/legacy.xml",
+    "docs/evidence_r07b/linked.log",
+    "docs/evidence_r07b/linked.xml",
+    "docs/evidence_r07b/other.log",
+    "docs/evidence_r07b/other.xml",
+    "docs/evidence_r07b/report.json",
+    "docs/evidence_r07b/special.log",
+    "docs/evidence_r07b/special.xml",
+    "tests/test_udf25_r07b.py"
+  ],
+  "modified": [
+    ".env.example",
+    "BUILD_INFO.json",
+    "README.md",
+    "SHA256SUMS.txt",
+    "app/static/workbench.js",
+    "app/udf25/isolated_runner.py"
+  ],
+  "base_sha256": "a5aa630c1098beebf8b198079456315f2fb40058ae01012295993d1177fb2f19"
+}

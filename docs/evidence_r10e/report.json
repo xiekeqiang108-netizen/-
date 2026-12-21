@@ -1,0 +1,194 @@
+{
+  "version": "R10E",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "collected": 609,
+  "passed": 609,
+  "not_rerun": 0,
+  "failed_final_batches": 0,
+  "skipped_final_batches": 0,
+  "identity_matched": true,
+  "full_suite_passed_in_batches": true,
+  "single_process_full_suite_verified": false,
+  "subtests_terminal_reported": 6,
+  "new_specialty_passed": 7,
+  "groups": {
+    "acceptance": {
+      "passed": 38,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/acceptance.xml"
+    },
+    "approval": {
+      "passed": 16,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/approval.xml"
+    },
+    "base": {
+      "passed": 94,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/base.xml"
+    },
+    "core": {
+      "passed": 6,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/core.xml"
+    },
+    "import": {
+      "passed": 13,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/import.xml"
+    },
+    "import_initial": {
+      "passed": 36,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/import_initial.xml"
+    },
+    "learning": {
+      "passed": 27,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/learning.xml"
+    },
+    "models": {
+      "passed": 35,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/models.xml"
+    },
+    "new": {
+      "passed": 6,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/new.xml"
+    },
+    "old_a": {
+      "passed": 38,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_a.xml"
+    },
+    "old_b": {
+      "passed": 50,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_b.xml"
+    },
+    "old_c1a": {
+      "passed": 16,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_c1a.xml"
+    },
+    "old_c1b1": {
+      "passed": 8,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_c1b1.xml"
+    },
+    "old_c1b2": {
+      "passed": 1,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_c1b2.xml"
+    },
+    "old_c2a": {
+      "passed": 15,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_c2a.xml"
+    },
+    "old_c2b": {
+      "passed": 12,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_c2b.xml"
+    },
+    "old_d1": {
+      "passed": 29,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_d1.xml"
+    },
+    "old_d2a1": {
+      "passed": 8,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_d2a1.xml"
+    },
+    "old_d2a2": {
+      "passed": 6,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_d2a2.xml"
+    },
+    "old_d2b": {
+      "passed": 12,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/old_d2b.xml"
+    },
+    "paired_a": {
+      "passed": 20,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/paired_a.xml"
+    },
+    "paired_b": {
+      "passed": 27,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/paired_b.xml"
+    },
+    "runner": {
+      "passed": 36,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/runner.xml"
+    },
+    "workspace": {
+      "passed": 4,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/workspace.xml"
+    },
+    "test_udf25_r10a": {
+      "passed": 12,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/test_udf25_r10a.xml"
+    },
+    "test_udf25_r10b": {
+      "passed": 18,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/test_udf25_r10b.xml"
+    },
+    "test_udf25_r10c": {
+      "passed": 16,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/test_udf25_r10c.xml"
+    },
+    "test_udf25_r10d": {
+      "passed": 3,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/test_udf25_r10d.xml"
+    },
+    "special": {
+      "passed": 7,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10e/special.xml"
+    }
+  },
+  "python_compile_files": 278,
+  "javascript_syntax": true,
+  "standalone": {
+    "source": "manual_copy_of_trusted_shipped_example",
+    "model_called": false,
+    "candidate_sha256": "161703d2cfec4242fc4fff1ac9fef364155eb75538b9bbe29425cdf967e9286f",
+    "files": {
+      "README.md": "2cf4c4045bb74f5fe29ebdc3bd8d5cae1cb252417d7329b57296965dd67b150e",
+      "main.py": "8f6bec10be896043a2e5a70d6a72446b41097d75ed37730720cc6a0111b1fc80",
+      "requirements.txt": "9bba605fd7b6ea23038de15e5a1ae6714b3d3fb14ed2d6e6bedbfb0665ca2122",
+      "sample.json": "c68d4dedeb2f4cc1dba0285c6cc1369b2f69f6818c1d2999f6f4404b172da65f"
+    },
+    "standalone_exit_code": 0,
+    "business_fixture_summary": {
+      "White": true,
+      "Coffee": false,
+      "Gray": false
+    },
+    "udf_required_at_runtime": false,
+    "dependency_install_verified": false,
+    "real_model_verified": false,
+    "production_ready": false
+  },
+  "real_model_verified": false,
+  "real_docker_verified": false,
+  "windows_verified": false,
+  "browser_verified": false,
+  "production_ready": false,
+  "original_issues": 35,
+  "fully_closed": 0,
+  "notes": "Manual full source draft; no actual model generation. Smoke initially failed due to TestClient auth argument and test owner token too short; fixed validation script, no production auth changes. Test groups in isolated temporary databases. Python and pytest outside project target. No new browser run."
+}

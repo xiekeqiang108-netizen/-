@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 5.29,
+  "log": "collect.txt",
+  "cleanup_scope": "linux_original_process_group",
+  "cleanup_confirmed": true,
+  "live_group_detected": false,
+  "scratch_removed": true,
+  "retained_scratch": null
+}

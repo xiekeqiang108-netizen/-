@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "collected": 163,
+  "passed": 163,
+  "batches": [
+    {
+      "batch": 1,
+      "passed": 49,
+      "exit_code": 0,
+      "xml": "batch1.xml"
+    },
+    {
+      "batch": 2,
+      "passed": 45,
+      "exit_code": 0,
+      "xml": "batch2.xml"
+    },
+    {
+      "batch": 3,
+      "passed": 33,
+      "exit_code": 0,
+      "xml": "batch3.xml"
+    },
+    {
+      "batch": 4,
+      "passed": 36,
+      "exit_code": 0,
+      "xml": "batch4.xml"
+    }
+  ],
+  "execution": "independent batches"
+}

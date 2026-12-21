@@ -1,0 +1,140 @@
+{
+  "version": "R08E",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "pytest": "9.0.2",
+  "platform": "Linux",
+  "collected": 547,
+  "unique_passed": 547,
+  "new_tests_passed": 8,
+  "subtests_passed_stdout": 6,
+  "failed": 0,
+  "skipped": 0,
+  "not_rerun": 0,
+  "identity_matched": true,
+  "batches": {
+    "r08e_acceptance": {
+      "passed": 38,
+      "xml_report": "r08e_acceptance.xml",
+      "seconds": 12.673,
+      "exit_code": 0
+    },
+    "r08e_core": {
+      "passed": 100,
+      "xml_report": "r08e_core.xml",
+      "seconds": 6.327,
+      "exit_code": 0
+    },
+    "r08e_import": {
+      "passed": 40,
+      "xml_report": "r08e_import.xml",
+      "seconds": 13.283,
+      "exit_code": 0
+    },
+    "r08e_learning": {
+      "passed": 27,
+      "xml_report": "r08e_learning.xml",
+      "seconds": 7.585,
+      "exit_code": 0
+    },
+    "r08e_model": {
+      "passed": 35,
+      "xml_report": "r08e_model.xml",
+      "seconds": 7.561,
+      "exit_code": 0
+    },
+    "r08e_old_a": {
+      "passed": 38,
+      "xml_report": "r08e_old_a.xml",
+      "seconds": 4.359,
+      "exit_code": 0
+    },
+    "r08e_old_b": {
+      "passed": 50,
+      "xml_report": "r08e_old_b.xml",
+      "seconds": 16.611,
+      "exit_code": 0
+    },
+    "r08e_old_c1a": {
+      "passed": 16,
+      "xml_report": "r08e_old_c1a.xml",
+      "seconds": 6.204,
+      "exit_code": 0
+    },
+    "r08e_old_c1b1": {
+      "passed": 8,
+      "xml_report": "r08e_old_c1b1.xml",
+      "seconds": 9.951,
+      "exit_code": 0
+    },
+    "r08e_old_c1b2": {
+      "passed": 1,
+      "xml_report": "r08e_old_c1b2.xml",
+      "seconds": 16.557,
+      "exit_code": 0
+    },
+    "r08e_old_c2": {
+      "passed": 27,
+      "xml_report": "r08e_old_c2.xml",
+      "seconds": 21.133,
+      "exit_code": 0
+    },
+    "r08e_old_d1": {
+      "passed": 29,
+      "xml_report": "r08e_old_d1.xml",
+      "seconds": 5.361,
+      "exit_code": 0
+    },
+    "r08e_old_d2a1": {
+      "passed": 8,
+      "xml_report": "r08e_old_d2a1.xml",
+      "seconds": 2.879,
+      "exit_code": 0
+    },
+    "r08e_old_d2a2": {
+      "passed": 6,
+      "xml_report": "r08e_old_d2a2.xml",
+      "seconds": 20.857,
+      "exit_code": 0
+    },
+    "r08e_old_d2b": {
+      "passed": 12,
+      "xml_report": "r08e_old_d2b.xml",
+      "seconds": 9.792,
+      "exit_code": 0
+    },
+    "r08e_paired_a": {
+      "passed": 20,
+      "xml_report": "r08e_paired_a.xml",
+      "seconds": 6.356,
+      "exit_code": 0
+    },
+    "r08e_paired_b": {
+      "passed": 27,
+      "xml_report": "r08e_paired_b.xml",
+      "seconds": 14.977,
+      "exit_code": 0
+    },
+    "r08e_runner": {
+      "passed": 36,
+      "xml_report": "r08e_runner.xml",
+      "seconds": 13.929,
+      "exit_code": 0
+    },
+    "r08e_workspace": {
+      "passed": 29,
+      "xml_report": "r08e_workspace.xml",
+      "seconds": 6.142,
+      "exit_code": 0
+    }
+  },
+  "full_suite_passed_in_batches": true,
+  "single_process_full_suite_verified": false,
+  "compiled_python_files": 263,
+  "javascript_syntax_checked": true,
+  "real_docker_execution": false,
+  "real_model_inference": false,
+  "windows_verified": false,
+  "external_business_verified": false,
+  "production_ready": false,
+  "notes": "Tested in separate pytest processes. Initial 6 focused tests were repeated in final 38-test batch and excluded from unique totals. pytest 9.0.2 outside declared <9 range."
+}

@@ -1,0 +1,60 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "dependencies": [
+    {
+      "requirement": "fastapi>=0.115,<1",
+      "installed": "0.128.2",
+      "version_in_range": true
+    },
+    {
+      "requirement": "uvicorn[standard]>=0.30,<1",
+      "installed": "0.48.0",
+      "version_in_range": true
+    },
+    {
+      "requirement": "sqlalchemy>=2.0,<3",
+      "installed": "2.0.50",
+      "version_in_range": true
+    },
+    {
+      "requirement": "pydantic>=2.8,<3",
+      "installed": "2.13.5",
+      "version_in_range": true
+    },
+    {
+      "requirement": "httpx>=0.27,<1",
+      "installed": "0.28.1",
+      "version_in_range": true
+    },
+    {
+      "requirement": "pytest>=8,<9",
+      "installed": "9.0.2",
+      "version_in_range": false
+    },
+    {
+      "requirement": "ruff>=0.6,<1",
+      "installed": null,
+      "version_in_range": false
+    },
+    {
+      "requirement": "psutil>=6,<8",
+      "installed": "7.2.2",
+      "version_in_range": true
+    },
+    {
+      "requirement": "openpyxl>=3.1,<4",
+      "installed": "3.1.5",
+      "version_in_range": true
+    },
+    {
+      "requirement": "packaging>=24,<27",
+      "installed": "25.0",
+      "version_in_range": true
+    }
+  ],
+  "docker_on_path": false,
+  "ollama_on_path": false,
+  "windows": false,
+  "production_ready": false
+}

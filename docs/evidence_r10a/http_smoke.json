@@ -1,0 +1,22 @@
+[
+  {
+    "run": 1,
+    "unauthenticated_status": 401,
+    "authenticated_status": 200,
+    "health": {
+      "status": "ok",
+      "version": "10.0.0-rc1"
+    },
+    "snapshots": 0
+  },
+  {
+    "run": 2,
+    "unauthenticated_status": 401,
+    "authenticated_status": 200,
+    "health": {
+      "status": "ok",
+      "version": "10.0.0-rc1"
+    },
+    "snapshots": 1
+  }
+]

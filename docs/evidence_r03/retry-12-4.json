@@ -1,0 +1,17 @@
+{
+  "group": "12-4",
+  "files": [
+    "tests/test_v62.py"
+  ],
+  "exit_code": 0,
+  "seconds": 11.55,
+  "cases": [
+    {
+      "class": "tests.test_v62",
+      "name": "test_independent_review",
+      "passed": true
+    }
+  ],
+  "passed": 1,
+  "verified": true
+}

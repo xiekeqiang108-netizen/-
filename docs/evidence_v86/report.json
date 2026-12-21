@@ -1,0 +1,72 @@
+{
+  "status": "running",
+  "discovery": {
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 2.925,
+    "log": "collection.log"
+  },
+  "batches": [
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 11.077,
+      "log": "batch-01.log",
+      "files": [
+        "tests/test_api.py",
+        "tests/test_test_supervisor.py",
+        "tests/test_v11.py",
+        "tests/test_v15.py",
+        "tests/test_v20.py",
+        "tests/test_v21.py",
+        "tests/test_v22.py",
+        "tests/test_v23.py",
+        "tests/test_v24.py",
+        "tests/test_v25.py",
+        "tests/test_v26.py",
+        "tests/test_v27.py",
+        "tests/test_v28.py",
+        "tests/test_v29.py",
+        "tests/test_v30.py",
+        "tests/test_v31.py",
+        "tests/test_v311.py",
+        "tests/test_v32.py"
+      ],
+      "expected": 49,
+      "passed": 49,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.046,
+      "log": "batch-02.log",
+      "files": [
+        "tests/test_v33.py",
+        "tests/test_v34.py",
+        "tests/test_v35.py",
+        "tests/test_v36.py",
+        "tests/test_v37.py",
+        "tests/test_v38.py",
+        "tests/test_v39.py",
+        "tests/test_v40.py",
+        "tests/test_v41.py",
+        "tests/test_v42.py",
+        "tests/test_v43.py",
+        "tests/test_v44.py",
+        "tests/test_v45.py",
+        "tests/test_v46.py",
+        "tests/test_v47.py",
+        "tests/test_v48.py",
+        "tests/test_v49.py",
+        "tests/test_v50.py"
+      ],
+      "expected": 45,
+      "passed": 45,
+      "skipped": 0
+    }
+  ],
+  "collected": 165,
+  "passed": 94,
+  "skipped": 0
+}

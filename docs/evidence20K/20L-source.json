@@ -1,0 +1,4620 @@
+{
+  "schema": 1,
+  "coverage": {
+    "app/__init__.py": "imports",
+    "app/acceptance.py": "imports",
+    "app/audited_write.py": "imports",
+    "app/autoflow.py": "imports",
+    "app/baseline.py": "imports",
+    "app/batch_review.py": "imports",
+    "app/benchmark.py": "imports",
+    "app/bootstrap.py": "imports",
+    "app/budget.py": "imports",
+    "app/business_templates.py": "imports",
+    "app/code_context.py": "imports",
+    "app/code_experiment.py": "imports",
+    "app/collaboration.py": "imports",
+    "app/component_packages.py": "imports",
+    "app/components.py": "imports",
+    "app/coordinator.py": "imports",
+    "app/db.py": "imports",
+    "app/db_migration.py": "imports",
+    "app/db_restore19.py": "imports",
+    "app/deep_review20.py": "imports",
+    "app/default_roles.py": "imports",
+    "app/delivery.py": "imports",
+    "app/delivery_recovery.py": "imports",
+    "app/deploy.py": "imports",
+    "app/diagnostics.py": "imports",
+    "app/dispatch.py": "imports",
+    "app/docker_runner.py": "imports",
+    "app/draft_models.py": "imports",
+    "app/draft_recovery.py": "imports",
+    "app/efficiency.py": "imports",
+    "app/evaluation.py": "imports",
+    "app/experiment.py": "imports",
+    "app/feedback.py": "imports",
+    "app/git_workspace.py": "imports",
+    "app/historical_rehearsal.py": "imports",
+    "app/hybrid.py": "imports",
+    "app/impact.py": "imports",
+    "app/import_architecture.py": "imports",
+    "app/import_architecture_issues.py": "imports",
+    "app/import_issue_review.py": "imports",
+    "app/import_issues.py": "imports",
+    "app/import_tasks.py": "imports",
+    "app/independent_review.py": "imports",
+    "app/integration.py": "imports",
+    "app/interruption.py": "imports",
+    "app/interview.py": "imports",
+    "app/jedi_preview.py": "imports",
+    "app/knowledge.py": "imports",
+    "app/knowledge_experiment.py": "imports",
+    "app/knowledge_records.py": "imports",
+    "app/knowledge_usage.py": "imports",
+    "app/learning.py": "imports",
+    "app/learning_analysis.py": "imports",
+    "app/learning_extract.py": "imports",
+    "app/local_switch20.py": "imports",
+    "app/main.py": "imports",
+    "app/maintenance.py": "imports",
+    "app/maintenance_routes.py": "imports",
+    "app/members.py": "imports",
+    "app/migrations.py": "imports",
+    "app/model_gateway.py": "imports",
+    "app/models.py": "imports",
+    "app/offline_source.py": "imports",
+    "app/orchestration.py": "imports",
+    "app/outbound_policy.py": "imports",
+    "app/paired_cycle.py": "imports",
+    "app/paired_execution.py": "imports",
+    "app/paired_generation.py": "imports",
+    "app/paired_recovery.py": "imports",
+    "app/paired_repair.py": "imports",
+    "app/paired_scoring.py": "imports",
+    "app/paired_workspace.py": "imports",
+    "app/parse_cache.py": "imports",
+    "app/parser_admission.py": "imports",
+    "app/parser_gateway.py": "imports",
+    "app/parser_worker.py": "imports",
+    "app/path_guard.py": "imports",
+    "app/preflight_zh.py": "imports",
+    "app/project_graph.py": "imports",
+    "app/project_impact.py": "imports",
+    "app/project_import.py": "imports",
+    "app/project_inspection.py": "imports",
+    "app/project_policy.py": "imports",
+    "app/project_recovery.py": "imports",
+    "app/project_routes.py": "imports",
+    "app/project_writes.py": "imports",
+    "app/quality.py": "imports",
+    "app/readiness.py": "imports",
+    "app/recover_draft.py": "imports",
+    "app/recovery_switch.py": "imports",
+    "app/release.py": "imports",
+    "app/repair_flow.py": "imports",
+    "app/repair_review.py": "imports",
+    "app/resources.py": "imports",
+    "app/review_limits.py": "imports",
+    "app/review_models.py": "imports",
+    "app/review_worker20.py": "imports",
+    "app/rollback.py": "imports",
+    "app/routing.py": "imports",
+    "app/runtime_lock.py": "imports",
+    "app/scheduler.py": "imports",
+    "app/scheduler_recovery.py": "imports",
+    "app/schema_guard.py": "imports",
+    "app/schemas.py": "imports",
+    "app/security.py": "imports",
+    "app/serve.py": "imports",
+    "app/services.py": "imports",
+    "app/startup_preflight.py": "imports",
+    "app/static/guided_workbench.js": "imports",
+    "app/static/index.html": "basic",
+    "app/static/project_impact.js": "imports",
+    "app/static/review_compare.js": "imports",
+    "app/static/workbench.html": "basic",
+    "app/static/workbench.js": "imports",
+    "app/strategy.py": "imports",
+    "app/strategy_hash.py": "imports",
+    "app/strategy_insights.py": "imports",
+    "app/strategy_origin.py": "imports",
+    "app/symbol_candidates.py": "imports",
+    "app/symbol_context.py": "imports",
+    "app/symbol_impact.py": "imports",
+    "app/symbol_incremental.py": "imports",
+    "app/symbol_index.py": "imports",
+    "app/symbol_store.py": "imports",
+    "app/symbol_web.py": "imports",
+    "app/symbol_workflow.py": "imports",
+    "app/task_plan20.py": "imports",
+    "app/udf25/__init__.py": "imports",
+    "app/udf25/acceptance.py": "imports",
+    "app/udf25/authorization.py": "imports",
+    "app/udf25/business_acceptance.py": "imports",
+    "app/udf25/business_oracle.py": "imports",
+    "app/udf25/commands.py": "imports",
+    "app/udf25/cumulative_repair.py": "imports",
+    "app/udf25/cumulative_test.py": "imports",
+    "app/udf25/development_flow.py": "imports",
+    "app/udf25/failure_repair.py": "imports",
+    "app/udf25/guided_progress.py": "imports",
+    "app/udf25/history.py": "imports",
+    "app/udf25/independent_acceptance.py": "imports",
+    "app/udf25/integration_review.py": "imports",
+    "app/udf25/isolated_runner.py": "imports",
+    "app/udf25/iteration.py": "imports",
+    "app/udf25/iteration_history.py": "imports",
+    "app/udf25/legacy_migration.py": "imports",
+    "app/udf25/local_preflight.py": "imports",
+    "app/udf25/local_repair_model.py": "imports",
+    "app/udf25/model_center.py": "imports",
+    "app/udf25/modular_generation.py": "imports",
+    "app/udf25/new_project_draft.py": "imports",
+    "app/udf25/new_project_model.py": "imports",
+    "app/udf25/preflight.py": "imports",
+    "app/udf25/primary_workspace.py": "imports",
+    "app/udf25/recovery_pair.py": "imports",
+    "app/udf25/remediation_control.py": "imports",
+    "app/udf25/remediation_learning.py": "imports",
+    "app/udf25/repair_draft.py": "imports",
+    "app/udf25/repair_impact.py": "imports",
+    "app/udf25/repair_records.py": "imports",
+    "app/udf25/review_experience.py": "imports",
+    "app/udf25/review_knowledge.py": "imports",
+    "app/udf25/revision_merge.py": "imports",
+    "app/udf25/route_guards.py": "imports",
+    "app/udf25/router.py": "imports",
+    "app/udf25/run_candidate_cli.py": "imports",
+    "app/udf25/run_cumulative_cli.py": "imports",
+    "app/udf25/run_diagnostics.py": "imports",
+    "app/udf25/run_recovery_check.py": "imports",
+    "app/udf25/run_stop.py": "imports",
+    "app/udf25/runner_preflight.py": "imports",
+    "app/udf25/secured.py": "imports",
+    "app/udf25/snapshot_records.py": "imports",
+    "app/udf25/stop_cumulative_cli.py": "imports",
+    "app/udf25/storage.py": "imports",
+    "app/udf25/store.py": "imports",
+    "app/udf25/workspace.py": "imports",
+    "app/upgrade.py": "imports",
+    "app/upgrade_recovery.py": "imports",
+    "app/v15_models.py": "imports",
+    "app/v15_schemas.py": "imports",
+    "app/v20_models.py": "imports",
+    "app/v20_schemas.py": "imports",
+    "app/v23_models.py": "imports",
+    "app/validation_flow.py": "imports",
+    "app/version.py": "imports",
+    "app/version_checkpoint.py": "imports",
+    "app/workbench_status.py": "imports",
+    "app/workflow_actions.py": "imports",
+    "app/workflow_models.py": "imports",
+    "app/workspace_access.py": "imports"
+  },
+  "ruleset": "deep-20k",
+  "deep": {
+    "engine": "Tree-sitter",
+    "coverage": {
+      "app/__init__.py": "ok",
+      "app/acceptance.py": "ok",
+      "app/audited_write.py": "ok",
+      "app/autoflow.py": "ok",
+      "app/baseline.py": "ok",
+      "app/batch_review.py": "ok",
+      "app/benchmark.py": "ok",
+      "app/bootstrap.py": "ok",
+      "app/budget.py": "ok",
+      "app/business_templates.py": "ok",
+      "app/code_context.py": "ok",
+      "app/code_experiment.py": "ok",
+      "app/collaboration.py": "ok",
+      "app/component_packages.py": "ok",
+      "app/components.py": "ok",
+      "app/coordinator.py": "ok",
+      "app/db.py": "ok",
+      "app/db_migration.py": "ok",
+      "app/db_restore19.py": "ok",
+      "app/deep_review20.py": "ok",
+      "app/default_roles.py": "ok",
+      "app/delivery.py": "ok",
+      "app/delivery_recovery.py": "ok",
+      "app/deploy.py": "ok",
+      "app/diagnostics.py": "ok",
+      "app/dispatch.py": "ok",
+      "app/docker_runner.py": "ok",
+      "app/draft_models.py": "ok",
+      "app/draft_recovery.py": "ok",
+      "app/efficiency.py": "ok",
+      "app/evaluation.py": "ok",
+      "app/experiment.py": "ok",
+      "app/feedback.py": "ok",
+      "app/git_workspace.py": "ok",
+      "app/historical_rehearsal.py": "ok",
+      "app/hybrid.py": "ok",
+      "app/impact.py": "ok",
+      "app/import_architecture.py": "ok",
+      "app/import_architecture_issues.py": "ok",
+      "app/import_issue_review.py": "ok",
+      "app/import_issues.py": "ok",
+      "app/import_tasks.py": "ok",
+      "app/independent_review.py": "ok",
+      "app/integration.py": "ok",
+      "app/interruption.py": "ok",
+      "app/interview.py": "ok",
+      "app/jedi_preview.py": "ok",
+      "app/knowledge.py": "ok",
+      "app/knowledge_experiment.py": "ok",
+      "app/knowledge_records.py": "ok",
+      "app/knowledge_usage.py": "ok",
+      "app/learning.py": "ok",
+      "app/learning_analysis.py": "ok",
+      "app/learning_extract.py": "ok",
+      "app/local_switch20.py": "ok",
+      "app/main.py": "ok",
+      "app/maintenance.py": "ok",
+      "app/maintenance_routes.py": "ok",
+      "app/members.py": "ok",
+      "app/migrations.py": "ok",
+      "app/model_gateway.py": "ok",
+      "app/models.py": "ok",
+      "app/offline_source.py": "ok",
+      "app/orchestration.py": "ok",
+      "app/outbound_policy.py": "ok",
+      "app/paired_cycle.py": "ok",
+      "app/paired_execution.py": "ok",
+      "app/paired_generation.py": "ok",
+      "app/paired_recovery.py": "ok",
+      "app/paired_repair.py": "ok",
+      "app/paired_scoring.py": "ok",
+      "app/paired_workspace.py": "ok",
+      "app/parse_cache.py": "ok",
+      "app/parser_admission.py": "ok",
+      "app/parser_gateway.py": "ok",
+      "app/parser_worker.py": "ok",
+      "app/path_guard.py": "ok",
+      "app/preflight_zh.py": "ok",
+      "app/project_graph.py": "ok",
+      "app/project_impact.py": "ok",
+      "app/project_import.py": "ok",
+      "app/project_inspection.py": "ok",
+      "app/project_policy.py": "ok",
+      "app/project_recovery.py": "ok",
+      "app/project_routes.py": "ok",
+      "app/project_writes.py": "ok",
+      "app/quality.py": "ok",
+      "app/readiness.py": "ok",
+      "app/recover_draft.py": "ok",
+      "app/recovery_switch.py": "ok",
+      "app/release.py": "ok",
+      "app/repair_flow.py": "ok",
+      "app/repair_review.py": "ok",
+      "app/resources.py": "ok",
+      "app/review_limits.py": "ok",
+      "app/review_models.py": "ok",
+      "app/review_worker20.py": "ok",
+      "app/rollback.py": "ok",
+      "app/routing.py": "ok",
+      "app/runtime_lock.py": "ok",
+      "app/scheduler.py": "ok",
+      "app/scheduler_recovery.py": "ok",
+      "app/schema_guard.py": "ok",
+      "app/schemas.py": "ok",
+      "app/security.py": "ok",
+      "app/serve.py": "ok",
+      "app/services.py": "ok",
+      "app/startup_preflight.py": "ok",
+      "app/static/guided_workbench.js": "ok",
+      "app/static/project_impact.js": "ok",
+      "app/static/review_compare.js": "ok",
+      "app/static/workbench.js": "ok",
+      "app/strategy.py": "ok",
+      "app/strategy_hash.py": "ok",
+      "app/strategy_insights.py": "ok",
+      "app/strategy_origin.py": "ok",
+      "app/symbol_candidates.py": "ok",
+      "app/symbol_context.py": "ok",
+      "app/symbol_impact.py": "ok",
+      "app/symbol_incremental.py": "ok",
+      "app/symbol_index.py": "ok",
+      "app/symbol_store.py": "ok",
+      "app/symbol_web.py": "ok",
+      "app/symbol_workflow.py": "ok",
+      "app/task_plan20.py": "ok",
+      "app/udf25/__init__.py": "ok",
+      "app/udf25/acceptance.py": "ok",
+      "app/udf25/authorization.py": "ok",
+      "app/udf25/business_acceptance.py": "ok",
+      "app/udf25/business_oracle.py": "ok",
+      "app/udf25/commands.py": "ok",
+      "app/udf25/cumulative_repair.py": "ok",
+      "app/udf25/cumulative_test.py": "ok",
+      "app/udf25/development_flow.py": "ok",
+      "app/udf25/failure_repair.py": "ok",
+      "app/udf25/guided_progress.py": "ok",
+      "app/udf25/history.py": "ok",
+      "app/udf25/independent_acceptance.py": "ok",
+      "app/udf25/integration_review.py": "ok",
+      "app/udf25/isolated_runner.py": "ok",
+      "app/udf25/iteration.py": "ok",
+      "app/udf25/iteration_history.py": "ok",
+      "app/udf25/legacy_migration.py": "ok",
+      "app/udf25/local_preflight.py": "ok",
+      "app/udf25/local_repair_model.py": "ok",
+      "app/udf25/model_center.py": "ok",
+      "app/udf25/modular_generation.py": "ok",
+      "app/udf25/new_project_draft.py": "ok",
+      "app/udf25/new_project_model.py": "ok",
+      "app/udf25/preflight.py": "ok",
+      "app/udf25/primary_workspace.py": "ok",
+      "app/udf25/recovery_pair.py": "ok",
+      "app/udf25/remediation_control.py": "ok",
+      "app/udf25/remediation_learning.py": "ok",
+      "app/udf25/repair_draft.py": "ok",
+      "app/udf25/repair_impact.py": "ok",
+      "app/udf25/repair_records.py": "ok",
+      "app/udf25/review_experience.py": "ok",
+      "app/udf25/review_knowledge.py": "ok",
+      "app/udf25/revision_merge.py": "ok",
+      "app/udf25/route_guards.py": "ok",
+      "app/udf25/router.py": "ok",
+      "app/udf25/run_candidate_cli.py": "ok",
+      "app/udf25/run_cumulative_cli.py": "ok",
+      "app/udf25/run_diagnostics.py": "ok",
+      "app/udf25/run_recovery_check.py": "ok",
+      "app/udf25/run_stop.py": "ok",
+      "app/udf25/runner_preflight.py": "ok",
+      "app/udf25/secured.py": "ok",
+      "app/udf25/snapshot_records.py": "ok",
+      "app/udf25/stop_cumulative_cli.py": "ok",
+      "app/udf25/storage.py": "ok",
+      "app/udf25/store.py": "ok",
+      "app/udf25/workspace.py": "ok",
+      "app/upgrade.py": "ok",
+      "app/upgrade_recovery.py": "ok",
+      "app/v15_models.py": "ok",
+      "app/v15_schemas.py": "ok",
+      "app/v20_models.py": "ok",
+      "app/v20_schemas.py": "ok",
+      "app/v23_models.py": "ok",
+      "app/validation_flow.py": "ok",
+      "app/version.py": "ok",
+      "app/version_checkpoint.py": "ok",
+      "app/workbench_status.py": "ok",
+      "app/workflow_actions.py": "ok",
+      "app/workflow_models.py": "ok",
+      "app/workspace_access.py": "ok"
+    },
+    "counts": {
+      "ok": 188
+    },
+    "functions": 1376,
+    "partial": false
+  },
+  "archive_sha256": "f08051ffbf0ec56d936aa808b81414bd0ff4a598f4dc5a417d8ff2c1f530106a",
+  "batches": [
+    {
+      "files": 100,
+      "bytes": 511476
+    },
+    {
+      "files": 90,
+      "bytes": 625237
+    }
+  ],
+  "languages": {
+    "Python": 184,
+    "JavaScript": 4,
+    "HTML": 2
+  },
+  "read": 190,
+  "analyzed": 188,
+  "inventory_only": 2,
+  "tests_named": 1,
+  "sql_tables": 0,
+  "sql_references": 0,
+  "local_edges": 930,
+  "dependency_index": {
+    "schema": 1,
+    "nodes": [
+      "app/__init__.py",
+      "app/acceptance.py",
+      "app/audited_write.py",
+      "app/autoflow.py",
+      "app/baseline.py",
+      "app/batch_review.py",
+      "app/benchmark.py",
+      "app/bootstrap.py",
+      "app/budget.py",
+      "app/business_templates.py",
+      "app/code_context.py",
+      "app/code_experiment.py",
+      "app/collaboration.py",
+      "app/component_packages.py",
+      "app/components.py",
+      "app/coordinator.py",
+      "app/db.py",
+      "app/db_migration.py",
+      "app/db_restore19.py",
+      "app/deep_review20.py",
+      "app/default_roles.py",
+      "app/delivery.py",
+      "app/delivery_recovery.py",
+      "app/deploy.py",
+      "app/diagnostics.py",
+      "app/dispatch.py",
+      "app/docker_runner.py",
+      "app/draft_models.py",
+      "app/draft_recovery.py",
+      "app/efficiency.py",
+      "app/evaluation.py",
+      "app/experiment.py",
+      "app/feedback.py",
+      "app/git_workspace.py",
+      "app/historical_rehearsal.py",
+      "app/hybrid.py",
+      "app/impact.py",
+      "app/import_architecture.py",
+      "app/import_architecture_issues.py",
+      "app/import_issue_review.py",
+      "app/import_issues.py",
+      "app/import_tasks.py",
+      "app/independent_review.py",
+      "app/integration.py",
+      "app/interruption.py",
+      "app/interview.py",
+      "app/jedi_preview.py",
+      "app/knowledge.py",
+      "app/knowledge_experiment.py",
+      "app/knowledge_records.py",
+      "app/knowledge_usage.py",
+      "app/learning.py",
+      "app/learning_analysis.py",
+      "app/learning_extract.py",
+      "app/local_switch20.py",
+      "app/main.py",
+      "app/maintenance.py",
+      "app/maintenance_routes.py",
+      "app/members.py",
+      "app/migrations.py",
+      "app/model_gateway.py",
+      "app/models.py",
+      "app/offline_source.py",
+      "app/orchestration.py",
+      "app/outbound_policy.py",
+      "app/paired_cycle.py",
+      "app/paired_execution.py",
+      "app/paired_generation.py",
+      "app/paired_recovery.py",
+      "app/paired_repair.py",
+      "app/paired_scoring.py",
+      "app/paired_workspace.py",
+      "app/parse_cache.py",
+      "app/parser_admission.py",
+      "app/parser_gateway.py",
+      "app/parser_worker.py",
+      "app/path_guard.py",
+      "app/preflight_zh.py",
+      "app/project_graph.py",
+      "app/project_impact.py",
+      "app/project_import.py",
+      "app/project_inspection.py",
+      "app/project_policy.py",
+      "app/project_recovery.py",
+      "app/project_routes.py",
+      "app/project_writes.py",
+      "app/quality.py",
+      "app/readiness.py",
+      "app/recover_draft.py",
+      "app/recovery_switch.py",
+      "app/release.py",
+      "app/repair_flow.py",
+      "app/repair_review.py",
+      "app/resources.py",
+      "app/review_limits.py",
+      "app/review_models.py",
+      "app/review_worker20.py",
+      "app/rollback.py",
+      "app/routing.py",
+      "app/runtime_lock.py",
+      "app/scheduler.py",
+      "app/scheduler_recovery.py",
+      "app/schema_guard.py",
+      "app/schemas.py",
+      "app/security.py",
+      "app/serve.py",
+      "app/services.py",
+      "app/startup_preflight.py",
+      "app/static/guided_workbench.js",
+      "app/static/project_impact.js",
+      "app/static/review_compare.js",
+      "app/static/workbench.js",
+      "app/strategy.py",
+      "app/strategy_hash.py",
+      "app/strategy_insights.py",
+      "app/strategy_origin.py",
+      "app/symbol_candidates.py",
+      "app/symbol_context.py",
+      "app/symbol_impact.py",
+      "app/symbol_incremental.py",
+      "app/symbol_index.py",
+      "app/symbol_store.py",
+      "app/symbol_web.py",
+      "app/symbol_workflow.py",
+      "app/task_plan20.py",
+      "app/udf25/__init__.py",
+      "app/udf25/acceptance.py",
+      "app/udf25/authorization.py",
+      "app/udf25/business_acceptance.py",
+      "app/udf25/business_oracle.py",
+      "app/udf25/commands.py",
+      "app/udf25/cumulative_repair.py",
+      "app/udf25/cumulative_test.py",
+      "app/udf25/development_flow.py",
+      "app/udf25/failure_repair.py",
+      "app/udf25/guided_progress.py",
+      "app/udf25/history.py",
+      "app/udf25/independent_acceptance.py",
+      "app/udf25/integration_review.py",
+      "app/udf25/isolated_runner.py",
+      "app/udf25/iteration.py",
+      "app/udf25/iteration_history.py",
+      "app/udf25/legacy_migration.py",
+      "app/udf25/local_preflight.py",
+      "app/udf25/local_repair_model.py",
+      "app/udf25/model_center.py",
+      "app/udf25/modular_generation.py",
+      "app/udf25/new_project_draft.py",
+      "app/udf25/new_project_model.py",
+      "app/udf25/preflight.py",
+      "app/udf25/primary_workspace.py",
+      "app/udf25/recovery_pair.py",
+      "app/udf25/remediation_control.py",
+      "app/udf25/remediation_learning.py",
+      "app/udf25/repair_draft.py",
+      "app/udf25/repair_impact.py",
+      "app/udf25/repair_records.py",
+      "app/udf25/review_experience.py",
+      "app/udf25/review_knowledge.py",
+      "app/udf25/revision_merge.py",
+      "app/udf25/route_guards.py",
+      "app/udf25/router.py",
+      "app/udf25/run_candidate_cli.py",
+      "app/udf25/run_cumulative_cli.py",
+      "app/udf25/run_diagnostics.py",
+      "app/udf25/run_recovery_check.py",
+      "app/udf25/run_stop.py",
+      "app/udf25/runner_preflight.py",
+      "app/udf25/secured.py",
+      "app/udf25/snapshot_records.py",
+      "app/udf25/stop_cumulative_cli.py",
+      "app/udf25/storage.py",
+      "app/udf25/store.py",
+      "app/udf25/workspace.py",
+      "app/upgrade.py",
+      "app/upgrade_recovery.py",
+      "app/v15_models.py",
+      "app/v15_schemas.py",
+      "app/v20_models.py",
+      "app/v20_schemas.py",
+      "app/v23_models.py",
+      "app/validation_flow.py",
+      "app/version.py",
+      "app/version_checkpoint.py",
+      "app/workbench_status.py",
+      "app/workflow_actions.py",
+      "app/workflow_models.py",
+      "app/workspace_access.py"
+    ],
+    "edges": [
+      [
+        "app/acceptance.py",
+        "app/db.py"
+      ],
+      [
+        "app/acceptance.py",
+        "app/models.py"
+      ],
+      [
+        "app/acceptance.py",
+        "app/quality.py"
+      ],
+      [
+        "app/acceptance.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/audited_write.py",
+        "app/models.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/baseline.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/collaboration.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/db.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/dispatch.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/draft_models.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/models.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/v20_schemas.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/workflow_actions.py"
+      ],
+      [
+        "app/autoflow.py",
+        "app/workflow_models.py"
+      ],
+      [
+        "app/baseline.py",
+        "app/collaboration.py"
+      ],
+      [
+        "app/baseline.py",
+        "app/db.py"
+      ],
+      [
+        "app/baseline.py",
+        "app/default_roles.py"
+      ],
+      [
+        "app/baseline.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/baseline.py",
+        "app/interview.py"
+      ],
+      [
+        "app/baseline.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/batch_review.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/batch_review.py",
+        "app/deep_review20.py"
+      ],
+      [
+        "app/batch_review.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/batch_review.py",
+        "app/project_graph.py"
+      ],
+      [
+        "app/batch_review.py",
+        "app/project_inspection.py"
+      ],
+      [
+        "app/benchmark.py",
+        "app/db.py"
+      ],
+      [
+        "app/benchmark.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/benchmark.py",
+        "app/models.py"
+      ],
+      [
+        "app/benchmark.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/bootstrap.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/bootstrap.py",
+        "app/db.py"
+      ],
+      [
+        "app/bootstrap.py",
+        "app/delivery.py"
+      ],
+      [
+        "app/bootstrap.py",
+        "app/main.py"
+      ],
+      [
+        "app/bootstrap.py",
+        "app/models.py"
+      ],
+      [
+        "app/bootstrap.py",
+        "app/quality.py"
+      ],
+      [
+        "app/bootstrap.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/budget.py",
+        "app/db.py"
+      ],
+      [
+        "app/business_templates.py",
+        "app/db.py"
+      ],
+      [
+        "app/business_templates.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/business_templates.py",
+        "app/interview.py"
+      ],
+      [
+        "app/business_templates.py",
+        "app/models.py"
+      ],
+      [
+        "app/code_context.py",
+        "app/db.py"
+      ],
+      [
+        "app/code_context.py",
+        "app/models.py"
+      ],
+      [
+        "app/code_context.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/code_context.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/code_context.py",
+        "app/quality.py"
+      ],
+      [
+        "app/code_context.py",
+        "app/workspace_access.py"
+      ],
+      [
+        "app/code_experiment.py",
+        "app/quality.py"
+      ],
+      [
+        "app/collaboration.py",
+        "app/audited_write.py"
+      ],
+      [
+        "app/collaboration.py",
+        "app/db.py"
+      ],
+      [
+        "app/collaboration.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/collaboration.py",
+        "app/workflow_models.py"
+      ],
+      [
+        "app/component_packages.py",
+        "app/components.py"
+      ],
+      [
+        "app/component_packages.py",
+        "app/db.py"
+      ],
+      [
+        "app/components.py",
+        "app/db.py"
+      ],
+      [
+        "app/components.py",
+        "app/models.py"
+      ],
+      [
+        "app/coordinator.py",
+        "app/collaboration.py"
+      ],
+      [
+        "app/coordinator.py",
+        "app/db.py"
+      ],
+      [
+        "app/coordinator.py",
+        "app/knowledge.py"
+      ],
+      [
+        "app/coordinator.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/coordinator.py",
+        "app/models.py"
+      ],
+      [
+        "app/coordinator.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/coordinator.py",
+        "app/v20_schemas.py"
+      ],
+      [
+        "app/coordinator.py",
+        "app/workflow_actions.py"
+      ],
+      [
+        "app/coordinator.py",
+        "app/workflow_models.py"
+      ],
+      [
+        "app/db_migration.py",
+        "app/offline_source.py"
+      ],
+      [
+        "app/db_migration.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/db_restore19.py",
+        "app/db_migration.py"
+      ],
+      [
+        "app/db_restore19.py",
+        "app/offline_source.py"
+      ],
+      [
+        "app/db_restore19.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/default_roles.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/delivery.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/delivery.py",
+        "app/db.py"
+      ],
+      [
+        "app/delivery.py",
+        "app/delivery_recovery.py"
+      ],
+      [
+        "app/delivery.py",
+        "app/git_workspace.py"
+      ],
+      [
+        "app/delivery.py",
+        "app/main.py"
+      ],
+      [
+        "app/delivery.py",
+        "app/models.py"
+      ],
+      [
+        "app/delivery.py",
+        "app/quality.py"
+      ],
+      [
+        "app/delivery.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/delivery.py",
+        "app/services.py"
+      ],
+      [
+        "app/delivery.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/delivery_recovery.py",
+        "app/db_migration.py"
+      ],
+      [
+        "app/delivery_recovery.py",
+        "app/docker_runner.py"
+      ],
+      [
+        "app/delivery_recovery.py",
+        "app/git_workspace.py"
+      ],
+      [
+        "app/delivery_recovery.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/delivery_recovery.py",
+        "app/project_recovery.py"
+      ],
+      [
+        "app/delivery_recovery.py",
+        "app/quality.py"
+      ],
+      [
+        "app/delivery_recovery.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/delivery_recovery.py",
+        "app/startup_preflight.py"
+      ],
+      [
+        "app/delivery_recovery.py",
+        "app/version_checkpoint.py"
+      ],
+      [
+        "app/deploy.py",
+        "app/release.py"
+      ],
+      [
+        "app/diagnostics.py",
+        "app/db.py"
+      ],
+      [
+        "app/dispatch.py",
+        "app/baseline.py"
+      ],
+      [
+        "app/dispatch.py",
+        "app/db.py"
+      ],
+      [
+        "app/dispatch.py",
+        "app/evaluation.py"
+      ],
+      [
+        "app/dispatch.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/dispatch.py",
+        "app/models.py"
+      ],
+      [
+        "app/dispatch.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/dispatch.py",
+        "app/routing.py"
+      ],
+      [
+        "app/dispatch.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/dispatch.py",
+        "app/workflow_models.py"
+      ],
+      [
+        "app/draft_models.py",
+        "app/db.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/autoflow.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/baseline.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/collaboration.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/coordinator.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/db.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/dispatch.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/draft_models.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/efficiency.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/main.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/models.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/orchestration.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/quality.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/repair_flow.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/scheduler.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/draft_recovery.py",
+        "app/validation_flow.py"
+      ],
+      [
+        "app/efficiency.py",
+        "app/collaboration.py"
+      ],
+      [
+        "app/efficiency.py",
+        "app/db.py"
+      ],
+      [
+        "app/efficiency.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/evaluation.py",
+        "app/db.py"
+      ],
+      [
+        "app/evaluation.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/evaluation.py",
+        "app/models.py"
+      ],
+      [
+        "app/evaluation.py",
+        "app/routing.py"
+      ],
+      [
+        "app/experiment.py",
+        "app/benchmark.py"
+      ],
+      [
+        "app/experiment.py",
+        "app/db.py"
+      ],
+      [
+        "app/experiment.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/experiment.py",
+        "app/models.py"
+      ],
+      [
+        "app/experiment.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/experiment.py",
+        "app/strategy.py"
+      ],
+      [
+        "app/feedback.py",
+        "app/db.py"
+      ],
+      [
+        "app/feedback.py",
+        "app/knowledge.py"
+      ],
+      [
+        "app/feedback.py",
+        "app/learning.py"
+      ],
+      [
+        "app/historical_rehearsal.py",
+        "app/startup_preflight.py"
+      ],
+      [
+        "app/hybrid.py",
+        "app/budget.py"
+      ],
+      [
+        "app/hybrid.py",
+        "app/code_context.py"
+      ],
+      [
+        "app/hybrid.py",
+        "app/db.py"
+      ],
+      [
+        "app/hybrid.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/hybrid.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/hybrid.py",
+        "app/models.py"
+      ],
+      [
+        "app/hybrid.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/hybrid.py",
+        "app/routing.py"
+      ],
+      [
+        "app/impact.py",
+        "app/db.py"
+      ],
+      [
+        "app/impact.py",
+        "app/models.py"
+      ],
+      [
+        "app/impact.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/impact.py",
+        "app/quality.py"
+      ],
+      [
+        "app/impact.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/impact.py",
+        "app/workspace_access.py"
+      ],
+      [
+        "app/import_architecture.py",
+        "app/impact.py"
+      ],
+      [
+        "app/import_architecture.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/import_architecture.py",
+        "app/project_inspection.py"
+      ],
+      [
+        "app/import_architecture_issues.py",
+        "app/db.py"
+      ],
+      [
+        "app/import_architecture_issues.py",
+        "app/import_architecture.py"
+      ],
+      [
+        "app/import_architecture_issues.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/import_architecture_issues.py",
+        "app/models.py"
+      ],
+      [
+        "app/import_architecture_issues.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/import_issue_review.py",
+        "app/db.py"
+      ],
+      [
+        "app/import_issue_review.py",
+        "app/import_architecture_issues.py"
+      ],
+      [
+        "app/import_issue_review.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/import_issue_review.py",
+        "app/models.py"
+      ],
+      [
+        "app/import_issue_review.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/import_issues.py",
+        "app/db.py"
+      ],
+      [
+        "app/import_issues.py",
+        "app/models.py"
+      ],
+      [
+        "app/import_issues.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/import_tasks.py",
+        "app/db.py"
+      ],
+      [
+        "app/import_tasks.py",
+        "app/import_architecture_issues.py"
+      ],
+      [
+        "app/import_tasks.py",
+        "app/import_issue_review.py"
+      ],
+      [
+        "app/import_tasks.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/import_tasks.py",
+        "app/models.py"
+      ],
+      [
+        "app/import_tasks.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/independent_review.py",
+        "app/db.py"
+      ],
+      [
+        "app/independent_review.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/independent_review.py",
+        "app/models.py"
+      ],
+      [
+        "app/independent_review.py",
+        "app/quality.py"
+      ],
+      [
+        "app/independent_review.py",
+        "app/repair_review.py"
+      ],
+      [
+        "app/independent_review.py",
+        "app/review_models.py"
+      ],
+      [
+        "app/independent_review.py",
+        "app/v23_models.py"
+      ],
+      [
+        "app/independent_review.py",
+        "app/workflow_actions.py"
+      ],
+      [
+        "app/integration.py",
+        "app/baseline.py"
+      ],
+      [
+        "app/integration.py",
+        "app/collaboration.py"
+      ],
+      [
+        "app/integration.py",
+        "app/db.py"
+      ],
+      [
+        "app/integration.py",
+        "app/models.py"
+      ],
+      [
+        "app/integration.py",
+        "app/quality.py"
+      ],
+      [
+        "app/integration.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/integration.py",
+        "app/workspace_access.py"
+      ],
+      [
+        "app/interruption.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/interruption.py",
+        "app/startup_preflight.py"
+      ],
+      [
+        "app/interview.py",
+        "app/audited_write.py"
+      ],
+      [
+        "app/interview.py",
+        "app/db.py"
+      ],
+      [
+        "app/interview.py",
+        "app/models.py"
+      ],
+      [
+        "app/knowledge.py",
+        "app/audited_write.py"
+      ],
+      [
+        "app/knowledge.py",
+        "app/db.py"
+      ],
+      [
+        "app/knowledge.py",
+        "app/knowledge_records.py"
+      ],
+      [
+        "app/knowledge.py",
+        "app/learning.py"
+      ],
+      [
+        "app/knowledge.py",
+        "app/models.py"
+      ],
+      [
+        "app/knowledge.py",
+        "app/udf25/remediation_learning.py"
+      ],
+      [
+        "app/knowledge_experiment.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/knowledge_experiment.py",
+        "app/benchmark.py"
+      ],
+      [
+        "app/knowledge_experiment.py",
+        "app/code_experiment.py"
+      ],
+      [
+        "app/knowledge_experiment.py",
+        "app/db.py"
+      ],
+      [
+        "app/knowledge_experiment.py",
+        "app/knowledge.py"
+      ],
+      [
+        "app/knowledge_experiment.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/knowledge_experiment.py",
+        "app/models.py"
+      ],
+      [
+        "app/knowledge_experiment.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/knowledge_experiment.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/knowledge_experiment.py",
+        "app/quality.py"
+      ],
+      [
+        "app/knowledge_records.py",
+        "app/db.py"
+      ],
+      [
+        "app/knowledge_records.py",
+        "app/models.py"
+      ],
+      [
+        "app/knowledge_usage.py",
+        "app/benchmark.py"
+      ],
+      [
+        "app/knowledge_usage.py",
+        "app/db.py"
+      ],
+      [
+        "app/knowledge_usage.py",
+        "app/knowledge.py"
+      ],
+      [
+        "app/knowledge_usage.py",
+        "app/learning.py"
+      ],
+      [
+        "app/knowledge_usage.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/knowledge_usage.py",
+        "app/quality.py"
+      ],
+      [
+        "app/knowledge_usage.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/learning.py",
+        "app/db.py"
+      ],
+      [
+        "app/learning.py",
+        "app/knowledge_records.py"
+      ],
+      [
+        "app/learning.py",
+        "app/quality.py"
+      ],
+      [
+        "app/learning.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/learning_analysis.py",
+        "app/benchmark.py"
+      ],
+      [
+        "app/learning_analysis.py",
+        "app/db.py"
+      ],
+      [
+        "app/learning_analysis.py",
+        "app/knowledge.py"
+      ],
+      [
+        "app/learning_analysis.py",
+        "app/learning.py"
+      ],
+      [
+        "app/learning_analysis.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/learning_analysis.py",
+        "app/models.py"
+      ],
+      [
+        "app/learning_analysis.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/learning_analysis.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/learning_analysis.py",
+        "app/quality.py"
+      ],
+      [
+        "app/learning_analysis.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/learning_extract.py",
+        "app/db.py"
+      ],
+      [
+        "app/learning_extract.py",
+        "app/learning.py"
+      ],
+      [
+        "app/learning_extract.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/local_switch20.py",
+        "app/db.py"
+      ],
+      [
+        "app/local_switch20.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/local_switch20.py",
+        "app/models.py"
+      ],
+      [
+        "app/local_switch20.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/local_switch20.py",
+        "app/workflow_models.py"
+      ],
+      [
+        "app/main.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/main.py",
+        "app/acceptance.py"
+      ],
+      [
+        "app/main.py",
+        "app/audited_write.py"
+      ],
+      [
+        "app/main.py",
+        "app/autoflow.py"
+      ],
+      [
+        "app/main.py",
+        "app/baseline.py"
+      ],
+      [
+        "app/main.py",
+        "app/batch_review.py"
+      ],
+      [
+        "app/main.py",
+        "app/benchmark.py"
+      ],
+      [
+        "app/main.py",
+        "app/business_templates.py"
+      ],
+      [
+        "app/main.py",
+        "app/code_context.py"
+      ],
+      [
+        "app/main.py",
+        "app/collaboration.py"
+      ],
+      [
+        "app/main.py",
+        "app/component_packages.py"
+      ],
+      [
+        "app/main.py",
+        "app/components.py"
+      ],
+      [
+        "app/main.py",
+        "app/coordinator.py"
+      ],
+      [
+        "app/main.py",
+        "app/db.py"
+      ],
+      [
+        "app/main.py",
+        "app/default_roles.py"
+      ],
+      [
+        "app/main.py",
+        "app/diagnostics.py"
+      ],
+      [
+        "app/main.py",
+        "app/dispatch.py"
+      ],
+      [
+        "app/main.py",
+        "app/docker_runner.py"
+      ],
+      [
+        "app/main.py",
+        "app/draft_models.py"
+      ],
+      [
+        "app/main.py",
+        "app/efficiency.py"
+      ],
+      [
+        "app/main.py",
+        "app/evaluation.py"
+      ],
+      [
+        "app/main.py",
+        "app/experiment.py"
+      ],
+      [
+        "app/main.py",
+        "app/feedback.py"
+      ],
+      [
+        "app/main.py",
+        "app/hybrid.py"
+      ],
+      [
+        "app/main.py",
+        "app/impact.py"
+      ],
+      [
+        "app/main.py",
+        "app/import_architecture.py"
+      ],
+      [
+        "app/main.py",
+        "app/import_architecture_issues.py"
+      ],
+      [
+        "app/main.py",
+        "app/import_issue_review.py"
+      ],
+      [
+        "app/main.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/main.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/main.py",
+        "app/independent_review.py"
+      ],
+      [
+        "app/main.py",
+        "app/integration.py"
+      ],
+      [
+        "app/main.py",
+        "app/interruption.py"
+      ],
+      [
+        "app/main.py",
+        "app/interview.py"
+      ],
+      [
+        "app/main.py",
+        "app/knowledge.py"
+      ],
+      [
+        "app/main.py",
+        "app/knowledge_experiment.py"
+      ],
+      [
+        "app/main.py",
+        "app/knowledge_usage.py"
+      ],
+      [
+        "app/main.py",
+        "app/learning.py"
+      ],
+      [
+        "app/main.py",
+        "app/learning_analysis.py"
+      ],
+      [
+        "app/main.py",
+        "app/learning_extract.py"
+      ],
+      [
+        "app/main.py",
+        "app/local_switch20.py"
+      ],
+      [
+        "app/main.py",
+        "app/maintenance_routes.py"
+      ],
+      [
+        "app/main.py",
+        "app/members.py"
+      ],
+      [
+        "app/main.py",
+        "app/migrations.py"
+      ],
+      [
+        "app/main.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/main.py",
+        "app/models.py"
+      ],
+      [
+        "app/main.py",
+        "app/orchestration.py"
+      ],
+      [
+        "app/main.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/main.py",
+        "app/project_inspection.py"
+      ],
+      [
+        "app/main.py",
+        "app/project_routes.py"
+      ],
+      [
+        "app/main.py",
+        "app/quality.py"
+      ],
+      [
+        "app/main.py",
+        "app/readiness.py"
+      ],
+      [
+        "app/main.py",
+        "app/repair_flow.py"
+      ],
+      [
+        "app/main.py",
+        "app/repair_review.py"
+      ],
+      [
+        "app/main.py",
+        "app/resources.py"
+      ],
+      [
+        "app/main.py",
+        "app/routing.py"
+      ],
+      [
+        "app/main.py",
+        "app/scheduler.py"
+      ],
+      [
+        "app/main.py",
+        "app/schema_guard.py"
+      ],
+      [
+        "app/main.py",
+        "app/schemas.py"
+      ],
+      [
+        "app/main.py",
+        "app/security.py"
+      ],
+      [
+        "app/main.py",
+        "app/services.py"
+      ],
+      [
+        "app/main.py",
+        "app/strategy.py"
+      ],
+      [
+        "app/main.py",
+        "app/strategy_insights.py"
+      ],
+      [
+        "app/main.py",
+        "app/symbol_web.py"
+      ],
+      [
+        "app/main.py",
+        "app/task_plan20.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/authorization.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/business_acceptance.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/business_oracle.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/cumulative_repair.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/cumulative_test.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/development_flow.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/guided_progress.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/independent_acceptance.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/integration_review.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/isolated_runner.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/iteration.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/local_repair_model.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/model_center.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/modular_generation.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/new_project_model.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/remediation_learning.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/repair_draft.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/review_experience.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/review_knowledge.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/revision_merge.py"
+      ],
+      [
+        "app/main.py",
+        "app/udf25/router.py"
+      ],
+      [
+        "app/main.py",
+        "app/v15_models.py"
+      ],
+      [
+        "app/main.py",
+        "app/v15_schemas.py"
+      ],
+      [
+        "app/main.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/main.py",
+        "app/v20_schemas.py"
+      ],
+      [
+        "app/main.py",
+        "app/v23_models.py"
+      ],
+      [
+        "app/main.py",
+        "app/validation_flow.py"
+      ],
+      [
+        "app/main.py",
+        "app/version.py"
+      ],
+      [
+        "app/main.py",
+        "app/workbench_status.py"
+      ],
+      [
+        "app/main.py",
+        "app/workflow_actions.py"
+      ],
+      [
+        "app/main.py",
+        "app/workflow_models.py"
+      ],
+      [
+        "app/main.py",
+        "app/workspace_access.py"
+      ],
+      [
+        "app/maintenance.py",
+        "app/diagnostics.py"
+      ],
+      [
+        "app/maintenance.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/maintenance.py",
+        "app/services.py"
+      ],
+      [
+        "app/maintenance_routes.py",
+        "app/db.py"
+      ],
+      [
+        "app/maintenance_routes.py",
+        "app/models.py"
+      ],
+      [
+        "app/maintenance_routes.py",
+        "app/project_routes.py"
+      ],
+      [
+        "app/maintenance_routes.py",
+        "app/services.py"
+      ],
+      [
+        "app/maintenance_routes.py",
+        "app/workspace_access.py"
+      ],
+      [
+        "app/members.py",
+        "app/db.py"
+      ],
+      [
+        "app/members.py",
+        "app/models.py"
+      ],
+      [
+        "app/migrations.py",
+        "app/db.py"
+      ],
+      [
+        "app/model_gateway.py",
+        "app/audited_write.py"
+      ],
+      [
+        "app/model_gateway.py",
+        "app/budget.py"
+      ],
+      [
+        "app/model_gateway.py",
+        "app/code_context.py"
+      ],
+      [
+        "app/model_gateway.py",
+        "app/db.py"
+      ],
+      [
+        "app/model_gateway.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/model_gateway.py",
+        "app/models.py"
+      ],
+      [
+        "app/model_gateway.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/model_gateway.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/models.py",
+        "app/db.py"
+      ],
+      [
+        "app/offline_source.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/orchestration.py",
+        "app/autoflow.py"
+      ],
+      [
+        "app/orchestration.py",
+        "app/baseline.py"
+      ],
+      [
+        "app/orchestration.py",
+        "app/db.py"
+      ],
+      [
+        "app/orchestration.py",
+        "app/integration.py"
+      ],
+      [
+        "app/orchestration.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/orchestration.py",
+        "app/validation_flow.py"
+      ],
+      [
+        "app/paired_cycle.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/paired_cycle.py",
+        "app/db.py"
+      ],
+      [
+        "app/paired_cycle.py",
+        "app/paired_execution.py"
+      ],
+      [
+        "app/paired_cycle.py",
+        "app/paired_repair.py"
+      ],
+      [
+        "app/paired_cycle.py",
+        "app/paired_workspace.py"
+      ],
+      [
+        "app/paired_cycle.py",
+        "app/quality.py"
+      ],
+      [
+        "app/paired_cycle.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/paired_execution.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/paired_execution.py",
+        "app/docker_runner.py"
+      ],
+      [
+        "app/paired_execution.py",
+        "app/paired_recovery.py"
+      ],
+      [
+        "app/paired_execution.py",
+        "app/paired_workspace.py"
+      ],
+      [
+        "app/paired_execution.py",
+        "app/quality.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/benchmark.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/db.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/knowledge.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/knowledge_experiment.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/models.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/paired_workspace.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/quality.py"
+      ],
+      [
+        "app/paired_generation.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/paired_recovery.py",
+        "app/docker_runner.py"
+      ],
+      [
+        "app/paired_recovery.py",
+        "app/paired_workspace.py"
+      ],
+      [
+        "app/paired_recovery.py",
+        "app/quality.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/benchmark.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/db.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/knowledge.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/knowledge_experiment.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/learning_analysis.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/models.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/paired_execution.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/paired_generation.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/paired_workspace.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/quality.py"
+      ],
+      [
+        "app/paired_repair.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/paired_scoring.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/paired_scoring.py",
+        "app/code_experiment.py"
+      ],
+      [
+        "app/paired_scoring.py",
+        "app/paired_workspace.py"
+      ],
+      [
+        "app/paired_scoring.py",
+        "app/quality.py"
+      ],
+      [
+        "app/paired_workspace.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/paired_workspace.py",
+        "app/quality.py"
+      ],
+      [
+        "app/paired_workspace.py",
+        "app/release.py"
+      ],
+      [
+        "app/parser_admission.py",
+        "app/parser_gateway.py"
+      ],
+      [
+        "app/parser_admission.py",
+        "app/resources.py"
+      ],
+      [
+        "app/parser_gateway.py",
+        "app/symbol_index.py"
+      ],
+      [
+        "app/parser_worker.py",
+        "app/jedi_preview.py"
+      ],
+      [
+        "app/preflight_zh.py",
+        "app/startup_preflight.py"
+      ],
+      [
+        "app/project_import.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/project_import.py",
+        "app/db.py"
+      ],
+      [
+        "app/project_import.py",
+        "app/models.py"
+      ],
+      [
+        "app/project_import.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/project_import.py",
+        "app/project_inspection.py"
+      ],
+      [
+        "app/project_import.py",
+        "app/review_limits.py"
+      ],
+      [
+        "app/project_import.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/project_inspection.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/project_recovery.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/project_recovery.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/project_recovery.py",
+        "app/startup_preflight.py"
+      ],
+      [
+        "app/project_routes.py",
+        "app/audited_write.py"
+      ],
+      [
+        "app/project_routes.py",
+        "app/db.py"
+      ],
+      [
+        "app/project_routes.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/project_routes.py",
+        "app/models.py"
+      ],
+      [
+        "app/project_routes.py",
+        "app/project_writes.py"
+      ],
+      [
+        "app/project_routes.py",
+        "app/schemas.py"
+      ],
+      [
+        "app/project_routes.py",
+        "app/services.py"
+      ],
+      [
+        "app/project_routes.py",
+        "app/workspace_access.py"
+      ],
+      [
+        "app/project_writes.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/project_writes.py",
+        "app/models.py"
+      ],
+      [
+        "app/project_writes.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/project_writes.py",
+        "app/project_recovery.py"
+      ],
+      [
+        "app/quality.py",
+        "app/db.py"
+      ],
+      [
+        "app/quality.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/readiness.py",
+        "app/db.py"
+      ],
+      [
+        "app/readiness.py",
+        "app/diagnostics.py"
+      ],
+      [
+        "app/readiness.py",
+        "app/interruption.py"
+      ],
+      [
+        "app/readiness.py",
+        "app/version.py"
+      ],
+      [
+        "app/recover_draft.py",
+        "app/draft_recovery.py"
+      ],
+      [
+        "app/recovery_switch.py",
+        "app/rollback.py"
+      ],
+      [
+        "app/recovery_switch.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/recovery_switch.py",
+        "app/upgrade.py"
+      ],
+      [
+        "app/recovery_switch.py",
+        "app/upgrade_recovery.py"
+      ],
+      [
+        "app/release.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/release.py",
+        "app/db.py"
+      ],
+      [
+        "app/release.py",
+        "app/delivery.py"
+      ],
+      [
+        "app/release.py",
+        "app/main.py"
+      ],
+      [
+        "app/release.py",
+        "app/models.py"
+      ],
+      [
+        "app/release.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/db.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/independent_review.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/models.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/orchestration.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/quality.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/repair_review.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/v23_models.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/validation_flow.py"
+      ],
+      [
+        "app/repair_flow.py",
+        "app/workflow_actions.py"
+      ],
+      [
+        "app/repair_review.py",
+        "app/db.py"
+      ],
+      [
+        "app/repair_review.py",
+        "app/models.py"
+      ],
+      [
+        "app/repair_review.py",
+        "app/quality.py"
+      ],
+      [
+        "app/repair_review.py",
+        "app/review_models.py"
+      ],
+      [
+        "app/repair_review.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/repair_review.py",
+        "app/v23_models.py"
+      ],
+      [
+        "app/repair_review.py",
+        "app/workflow_actions.py"
+      ],
+      [
+        "app/resources.py",
+        "app/db.py"
+      ],
+      [
+        "app/review_models.py",
+        "app/db.py"
+      ],
+      [
+        "app/rollback.py",
+        "app/delivery.py"
+      ],
+      [
+        "app/rollback.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/rollback.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/rollback.py",
+        "app/version_checkpoint.py"
+      ],
+      [
+        "app/routing.py",
+        "app/db.py"
+      ],
+      [
+        "app/routing.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/routing.py",
+        "app/models.py"
+      ],
+      [
+        "app/runtime_lock.py",
+        "app/db.py"
+      ],
+      [
+        "app/scheduler.py",
+        "app/autoflow.py"
+      ],
+      [
+        "app/scheduler.py",
+        "app/coordinator.py"
+      ],
+      [
+        "app/scheduler.py",
+        "app/db.py"
+      ],
+      [
+        "app/scheduler.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/scheduler.py",
+        "app/models.py"
+      ],
+      [
+        "app/scheduler.py",
+        "app/orchestration.py"
+      ],
+      [
+        "app/scheduler.py",
+        "app/repair_flow.py"
+      ],
+      [
+        "app/scheduler.py",
+        "app/resources.py"
+      ],
+      [
+        "app/scheduler.py",
+        "app/workflow_models.py"
+      ],
+      [
+        "app/scheduler_recovery.py",
+        "app/coordinator.py"
+      ],
+      [
+        "app/scheduler_recovery.py",
+        "app/db.py"
+      ],
+      [
+        "app/scheduler_recovery.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/scheduler_recovery.py",
+        "app/scheduler.py"
+      ],
+      [
+        "app/serve.py",
+        "app/main.py"
+      ],
+      [
+        "app/serve.py",
+        "app/project_recovery.py"
+      ],
+      [
+        "app/serve.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/serve.py",
+        "app/startup_preflight.py"
+      ],
+      [
+        "app/services.py",
+        "app/db.py"
+      ],
+      [
+        "app/services.py",
+        "app/models.py"
+      ],
+      [
+        "app/services.py",
+        "app/offline_source.py"
+      ],
+      [
+        "app/services.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/startup_preflight.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/strategy.py",
+        "app/db.py"
+      ],
+      [
+        "app/strategy.py",
+        "app/models.py"
+      ],
+      [
+        "app/strategy.py",
+        "app/strategy_hash.py"
+      ],
+      [
+        "app/strategy.py",
+        "app/strategy_origin.py"
+      ],
+      [
+        "app/strategy.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/strategy_insights.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/strategy_insights.py",
+        "app/db.py"
+      ],
+      [
+        "app/strategy_insights.py",
+        "app/feedback.py"
+      ],
+      [
+        "app/strategy_insights.py",
+        "app/knowledge.py"
+      ],
+      [
+        "app/strategy_insights.py",
+        "app/learning.py"
+      ],
+      [
+        "app/strategy_insights.py",
+        "app/quality.py"
+      ],
+      [
+        "app/strategy_insights.py",
+        "app/strategy.py"
+      ],
+      [
+        "app/strategy_insights.py",
+        "app/strategy_origin.py"
+      ],
+      [
+        "app/strategy_origin.py",
+        "app/db.py"
+      ],
+      [
+        "app/strategy_origin.py",
+        "app/feedback.py"
+      ],
+      [
+        "app/strategy_origin.py",
+        "app/knowledge.py"
+      ],
+      [
+        "app/strategy_origin.py",
+        "app/learning.py"
+      ],
+      [
+        "app/strategy_origin.py",
+        "app/quality.py"
+      ],
+      [
+        "app/strategy_origin.py",
+        "app/strategy_hash.py"
+      ],
+      [
+        "app/symbol_context.py",
+        "app/symbol_impact.py"
+      ],
+      [
+        "app/symbol_incremental.py",
+        "app/symbol_index.py"
+      ],
+      [
+        "app/symbol_incremental.py",
+        "app/symbol_store.py"
+      ],
+      [
+        "app/symbol_index.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/symbol_index.py",
+        "app/batch_review.py"
+      ],
+      [
+        "app/symbol_index.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/symbol_index.py",
+        "app/project_inspection.py"
+      ],
+      [
+        "app/symbol_store.py",
+        "app/batch_review.py"
+      ],
+      [
+        "app/symbol_store.py",
+        "app/symbol_index.py"
+      ],
+      [
+        "app/symbol_web.py",
+        "app/db.py"
+      ],
+      [
+        "app/symbol_web.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/symbol_web.py",
+        "app/project_inspection.py"
+      ],
+      [
+        "app/symbol_web.py",
+        "app/startup_preflight.py"
+      ],
+      [
+        "app/symbol_web.py",
+        "app/symbol_workflow.py"
+      ],
+      [
+        "app/symbol_workflow.py",
+        "app/symbol_context.py"
+      ],
+      [
+        "app/symbol_workflow.py",
+        "app/symbol_incremental.py"
+      ],
+      [
+        "app/symbol_workflow.py",
+        "app/symbol_index.py"
+      ],
+      [
+        "app/task_plan20.py",
+        "app/audited_write.py"
+      ],
+      [
+        "app/task_plan20.py",
+        "app/db.py"
+      ],
+      [
+        "app/task_plan20.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/task_plan20.py",
+        "app/models.py"
+      ],
+      [
+        "app/task_plan20.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/task_plan20.py",
+        "app/quality.py"
+      ],
+      [
+        "app/task_plan20.py",
+        "app/v15_models.py"
+      ],
+      [
+        "app/udf25/authorization.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/authorization.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/authorization.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/authorization.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/authorization.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/authorization.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/authorization.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/authorization.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/business_acceptance.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/business_acceptance.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/business_acceptance.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/business_acceptance.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/business_acceptance.py",
+        "app/udf25/independent_acceptance.py"
+      ],
+      [
+        "app/udf25/business_acceptance.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/business_acceptance.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/business_acceptance.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/business_acceptance.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/business_oracle.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/business_oracle.py",
+        "app/interview.py"
+      ],
+      [
+        "app/udf25/business_oracle.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/business_oracle.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/business_oracle.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/business_oracle.py",
+        "app/udf25/cumulative_test.py"
+      ],
+      [
+        "app/udf25/business_oracle.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/udf25/business_oracle.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/commands.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/commands.py",
+        "app/udf25/history.py"
+      ],
+      [
+        "app/udf25/commands.py",
+        "app/udf25/store.py"
+      ],
+      [
+        "app/udf25/cumulative_repair.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/cumulative_repair.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/cumulative_repair.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/cumulative_repair.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/cumulative_repair.py",
+        "app/udf25/cumulative_test.py"
+      ],
+      [
+        "app/udf25/cumulative_repair.py",
+        "app/udf25/integration_review.py"
+      ],
+      [
+        "app/udf25/cumulative_repair.py",
+        "app/udf25/iteration.py"
+      ],
+      [
+        "app/udf25/cumulative_repair.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/udf25/cumulative_repair.py",
+        "app/udf25/repair_records.py"
+      ],
+      [
+        "app/udf25/cumulative_repair.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/interview.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/authorization.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/business_oracle.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/independent_acceptance.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/integration_review.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/isolated_runner.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/repair_records.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/revision_merge.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/run_diagnostics.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/run_stop.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/cumulative_test.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/interview.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/cumulative_test.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/independent_acceptance.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/integration_review.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/isolated_runner.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/modular_generation.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/new_project_model.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/revision_merge.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/development_flow.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/failure_repair.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/failure_repair.py",
+        "app/udf25/isolated_runner.py"
+      ],
+      [
+        "app/udf25/failure_repair.py",
+        "app/udf25/repair_records.py"
+      ],
+      [
+        "app/udf25/failure_repair.py",
+        "app/udf25/run_diagnostics.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/udf25/business_acceptance.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/udf25/independent_acceptance.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/udf25/iteration.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/udf25/iteration_history.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/udf25/repair_draft.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/guided_progress.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/independent_acceptance.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/independent_acceptance.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/independent_acceptance.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/independent_acceptance.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/independent_acceptance.py",
+        "app/udf25/iteration_history.py"
+      ],
+      [
+        "app/udf25/independent_acceptance.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/independent_acceptance.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/independent_acceptance.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/independent_acceptance.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/impact.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/import_architecture.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/project_inspection.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/udf25/modular_generation.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/udf25/integration_review.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/docker_runner.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/udf25/authorization.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/udf25/cumulative_test.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/udf25/iteration_history.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/udf25/run_diagnostics.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/isolated_runner.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/cumulative_repair.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/failure_repair.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/iteration_history.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/remediation_learning.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/repair_draft.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/repair_impact.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/repair_records.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/review_knowledge.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/iteration.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/iteration_history.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/iteration_history.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/iteration_history.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/iteration_history.py",
+        "app/udf25/repair_records.py"
+      ],
+      [
+        "app/udf25/iteration_history.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/iteration_history.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/legacy_migration.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/legacy_migration.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/legacy_migration.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/legacy_migration.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/legacy_migration.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/local_preflight.py",
+        "app/udf25/preflight.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/cumulative_repair.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/failure_repair.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/iteration.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/new_project_model.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/remediation_learning.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/repair_draft.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/repair_impact.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/repair_records.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/review_knowledge.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/local_repair_model.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/model_center.py",
+        "app/budget.py"
+      ],
+      [
+        "app/udf25/model_center.py",
+        "app/code_context.py"
+      ],
+      [
+        "app/udf25/model_center.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/model_center.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/udf25/model_center.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/udf25/model_center.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/model_center.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/model_center.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/udf25/model_center.py",
+        "app/udf25/local_repair_model.py"
+      ],
+      [
+        "app/udf25/modular_generation.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/modular_generation.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/udf25/modular_generation.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/modular_generation.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/udf25/modular_generation.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/modular_generation.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/modular_generation.py",
+        "app/udf25/local_repair_model.py"
+      ],
+      [
+        "app/udf25/modular_generation.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/udf25/modular_generation.py",
+        "app/udf25/new_project_model.py"
+      ],
+      [
+        "app/udf25/modular_generation.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/new_project_draft.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/new_project_draft.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/udf25/new_project_draft.py",
+        "app/interview.py"
+      ],
+      [
+        "app/udf25/new_project_draft.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/new_project_draft.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/udf25/new_project_draft.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/new_project_draft.py",
+        "app/udf25/modular_generation.py"
+      ],
+      [
+        "app/udf25/new_project_draft.py",
+        "app/udf25/new_project_model.py"
+      ],
+      [
+        "app/udf25/new_project_draft.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/new_project_model.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/new_project_model.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/udf25/new_project_model.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/new_project_model.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/udf25/new_project_model.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/new_project_model.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/new_project_model.py",
+        "app/udf25/local_repair_model.py"
+      ],
+      [
+        "app/udf25/new_project_model.py",
+        "app/udf25/modular_generation.py"
+      ],
+      [
+        "app/udf25/new_project_model.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/udf25/new_project_model.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/primary_workspace.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/primary_workspace.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/primary_workspace.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/primary_workspace.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/primary_workspace.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/primary_workspace.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/__init__.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/import_architecture_issues.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/import_issue_review.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/path_guard.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/udf25/authorization.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/udf25/legacy_migration.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/recovery_pair.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/udf25/cumulative_test.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/udf25/isolated_runner.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/udf25/iteration_history.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/udf25/repair_records.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/udf25/run_diagnostics.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/remediation_control.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/knowledge_records.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/udf25/authorization.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/udf25/failure_repair.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/udf25/iteration_history.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/remediation_learning.py",
+        "app/udf25/run_diagnostics.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/outbound_policy.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/review_limits.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/udf25/repair_impact.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/repair_draft.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/repair_impact.py",
+        "app/import_architecture.py"
+      ],
+      [
+        "app/udf25/repair_impact.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/repair_impact.py",
+        "app/project_inspection.py"
+      ],
+      [
+        "app/udf25/repair_impact.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/repair_records.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/repair_records.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/repair_records.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/repair_records.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/review_experience.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/review_experience.py",
+        "app/interview.py"
+      ],
+      [
+        "app/udf25/review_experience.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/review_experience.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/review_experience.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/review_experience.py",
+        "app/udf25/business_oracle.py"
+      ],
+      [
+        "app/udf25/review_experience.py",
+        "app/udf25/cumulative_test.py"
+      ],
+      [
+        "app/udf25/review_experience.py",
+        "app/udf25/integration_review.py"
+      ],
+      [
+        "app/udf25/review_experience.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/udf25/review_experience.py",
+        "app/udf25/revision_merge.py"
+      ],
+      [
+        "app/udf25/review_knowledge.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/review_knowledge.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/review_knowledge.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/review_knowledge.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/review_knowledge.py",
+        "app/udf25/cumulative_test.py"
+      ],
+      [
+        "app/udf25/review_knowledge.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/udf25/review_knowledge.py",
+        "app/udf25/review_experience.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/udf25/independent_acceptance.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/udf25/integration_review.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/udf25/iteration_history.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/udf25/new_project_draft.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/udf25/repair_records.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/revision_merge.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/route_guards.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/router.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/router.py",
+        "app/udf25/primary_workspace.py"
+      ],
+      [
+        "app/udf25/router.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/router.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/run_candidate_cli.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/run_candidate_cli.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/udf25/run_candidate_cli.py",
+        "app/udf25/isolated_runner.py"
+      ],
+      [
+        "app/udf25/run_cumulative_cli.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/run_cumulative_cli.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/udf25/run_cumulative_cli.py",
+        "app/udf25/cumulative_test.py"
+      ],
+      [
+        "app/udf25/run_diagnostics.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/run_diagnostics.py",
+        "app/import_tasks.py"
+      ],
+      [
+        "app/udf25/run_diagnostics.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/run_diagnostics.py",
+        "app/udf25/authorization.py"
+      ],
+      [
+        "app/udf25/run_diagnostics.py",
+        "app/udf25/isolated_runner.py"
+      ],
+      [
+        "app/udf25/run_diagnostics.py",
+        "app/udf25/iteration_history.py"
+      ],
+      [
+        "app/udf25/run_diagnostics.py",
+        "app/udf25/remediation_control.py"
+      ],
+      [
+        "app/udf25/run_diagnostics.py",
+        "app/udf25/route_guards.py"
+      ],
+      [
+        "app/udf25/run_diagnostics.py",
+        "app/udf25/snapshot_records.py"
+      ],
+      [
+        "app/udf25/run_recovery_check.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/run_recovery_check.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/run_recovery_check.py",
+        "app/udf25/authorization.py"
+      ],
+      [
+        "app/udf25/run_recovery_check.py",
+        "app/udf25/isolated_runner.py"
+      ],
+      [
+        "app/udf25/run_recovery_check.py",
+        "app/udf25/run_diagnostics.py"
+      ],
+      [
+        "app/udf25/run_recovery_check.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/run_stop.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/run_stop.py",
+        "app/models.py"
+      ],
+      [
+        "app/udf25/run_stop.py",
+        "app/project_import.py"
+      ],
+      [
+        "app/udf25/run_stop.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/run_stop.py",
+        "app/udf25/authorization.py"
+      ],
+      [
+        "app/udf25/run_stop.py",
+        "app/udf25/isolated_runner.py"
+      ],
+      [
+        "app/udf25/run_stop.py",
+        "app/udf25/run_diagnostics.py"
+      ],
+      [
+        "app/udf25/run_stop.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/runner_preflight.py",
+        "app/udf25/isolated_runner.py"
+      ],
+      [
+        "app/udf25/secured.py",
+        "app/udf25/storage.py"
+      ],
+      [
+        "app/udf25/snapshot_records.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/snapshot_records.py",
+        "app/udf25/workspace.py"
+      ],
+      [
+        "app/udf25/stop_cumulative_cli.py",
+        "app/db.py"
+      ],
+      [
+        "app/udf25/stop_cumulative_cli.py",
+        "app/udf25/cumulative_test.py"
+      ],
+      [
+        "app/udf25/storage.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/storage.py",
+        "app/udf25/commands.py"
+      ],
+      [
+        "app/udf25/storage.py",
+        "app/udf25/history.py"
+      ],
+      [
+        "app/udf25/store.py",
+        "app/udf25/__init__.py"
+      ],
+      [
+        "app/udf25/store.py",
+        "app/udf25/acceptance.py"
+      ],
+      [
+        "app/udf25/store.py",
+        "app/udf25/history.py"
+      ],
+      [
+        "app/upgrade.py",
+        "app/deploy.py"
+      ],
+      [
+        "app/upgrade.py",
+        "app/rollback.py"
+      ],
+      [
+        "app/upgrade.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/upgrade_recovery.py",
+        "app/rollback.py"
+      ],
+      [
+        "app/upgrade_recovery.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/upgrade_recovery.py",
+        "app/upgrade.py"
+      ],
+      [
+        "app/v15_models.py",
+        "app/db.py"
+      ],
+      [
+        "app/v20_models.py",
+        "app/db.py"
+      ],
+      [
+        "app/v23_models.py",
+        "app/db.py"
+      ],
+      [
+        "app/validation_flow.py",
+        "app/db.py"
+      ],
+      [
+        "app/validation_flow.py",
+        "app/integration.py"
+      ],
+      [
+        "app/validation_flow.py",
+        "app/models.py"
+      ],
+      [
+        "app/validation_flow.py",
+        "app/quality.py"
+      ],
+      [
+        "app/validation_flow.py",
+        "app/v20_models.py"
+      ],
+      [
+        "app/validation_flow.py",
+        "app/workflow_actions.py"
+      ],
+      [
+        "app/version_checkpoint.py",
+        "app/db_migration.py"
+      ],
+      [
+        "app/version_checkpoint.py",
+        "app/git_workspace.py"
+      ],
+      [
+        "app/version_checkpoint.py",
+        "app/runtime_lock.py"
+      ],
+      [
+        "app/workbench_status.py",
+        "app/budget.py"
+      ],
+      [
+        "app/workbench_status.py",
+        "app/db.py"
+      ],
+      [
+        "app/workbench_status.py",
+        "app/interruption.py"
+      ],
+      [
+        "app/workbench_status.py",
+        "app/model_gateway.py"
+      ],
+      [
+        "app/workbench_status.py",
+        "app/models.py"
+      ],
+      [
+        "app/workbench_status.py",
+        "app/project_policy.py"
+      ],
+      [
+        "app/workflow_models.py",
+        "app/db.py"
+      ],
+      [
+        "app/workspace_access.py",
+        "app/db.py"
+      ],
+      [
+        "app/workspace_access.py",
+        "app/import_issues.py"
+      ],
+      [
+        "app/workspace_access.py",
+        "app/models.py"
+      ],
+      [
+        "app/workspace_access.py",
+        "app/path_guard.py"
+      ]
+    ],
+    "most_referenced": [
+      {
+        "path": "app/db.py",
+        "direct_dependents": 110
+      },
+      {
+        "path": "app/models.py",
+        "direct_dependents": 76
+      },
+      {
+        "path": "app/project_import.py",
+        "direct_dependents": 31
+      },
+      {
+        "path": "app/udf25/workspace.py",
+        "direct_dependents": 29
+      },
+      {
+        "path": "app/quality.py",
+        "direct_dependents": 28
+      },
+      {
+        "path": "app/runtime_lock.py",
+        "direct_dependents": 23
+      },
+      {
+        "path": "app/model_gateway.py",
+        "direct_dependents": 22
+      },
+      {
+        "path": "app/v20_models.py",
+        "direct_dependents": 22
+      },
+      {
+        "path": "app/import_tasks.py",
+        "direct_dependents": 19
+      },
+      {
+        "path": "app/__init__.py",
+        "direct_dependents": 18
+      },
+      {
+        "path": "app/udf25/__init__.py",
+        "direct_dependents": 18
+      },
+      {
+        "path": "app/outbound_policy.py",
+        "direct_dependents": 17
+      },
+      {
+        "path": "app/udf25/route_guards.py",
+        "direct_dependents": 16
+      },
+      {
+        "path": "app/udf25/snapshot_records.py",
+        "direct_dependents": 16
+      },
+      {
+        "path": "app/import_issues.py",
+        "direct_dependents": 15
+      },
+      {
+        "path": "app/path_guard.py",
+        "direct_dependents": 12
+      },
+      {
+        "path": "app/project_policy.py",
+        "direct_dependents": 12
+      },
+      {
+        "path": "app/udf25/remediation_control.py",
+        "direct_dependents": 12
+      },
+      {
+        "path": "app/udf25/new_project_draft.py",
+        "direct_dependents": 11
+      },
+      {
+        "path": "app/knowledge.py",
+        "direct_dependents": 10
+      }
+    ],
+    "partial": false,
+    "execution_allowed": false
+  },
+  "graph_partial": false,
+  "skips": {
+    "敏感名称": 1
+  },
+  "skipped": [
+    {
+      "path": "app/secret_policy.py",
+      "reason": "敏感名称"
+    }
+  ],
+  "skipped_total": 1,
+  "priorities": {
+    "P2": 11
+  },
+  "tasks": [
+    {
+      "priority": "P2",
+      "code": "long_function",
+      "title": "函数体超过 80 行",
+      "path": "app/project_inspection.py",
+      "line": 64,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "按职责拆分，保留输入输出契约。",
+      "retest": "覆盖主要分支及异常路径，比较拆分前后结果。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 8
+    },
+    {
+      "priority": "P2",
+      "code": "indirect_cycle",
+      "title": "完整引用图存在环，直接顶层导入未复现",
+      "path": "app/udf25/authorization.py",
+      "line": null,
+      "related": [
+        "app/udf25/business_oracle.py",
+        "app/udf25/cumulative_repair.py",
+        "app/udf25/cumulative_test.py",
+        "app/udf25/failure_repair.py",
+        "app/udf25/independent_acceptance.py",
+        "app/udf25/integration_review.py",
+        "app/udf25/isolated_runner.py",
+        "app/udf25/iteration.py",
+        "app/udf25/local_repair_model.py",
+        "app/udf25/modular_generation.py",
+        "app/udf25/new_project_draft.py",
+        "app/udf25/new_project_model.py",
+        "app/udf25/remediation_control.py",
+        "app/udf25/remediation_learning.py",
+        "app/udf25/repair_draft.py",
+        "app/udf25/review_experience.py",
+        "app/udf25/review_knowledge.py",
+        "app/udf25/revision_merge.py",
+        "app/udf25/run_diagnostics.py",
+        "app/udf25/run_stop.py"
+      ],
+      "related_count": 20,
+      "suggestion": "检查函数内、条件分支和延迟导入。先确认是否会在实际入口触发。",
+      "retest": "单独启动相关入口，覆盖延迟加载分支并复核初始化顺序。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 8
+    },
+    {
+      "priority": "P2",
+      "code": "long_function",
+      "title": "函数体超过 80 行",
+      "path": "app/udf25/integration_review.py",
+      "line": 60,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "按职责拆分，保留输入输出契约。",
+      "retest": "覆盖主要分支及异常路径，比较拆分前后结果。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 6
+    },
+    {
+      "priority": "P2",
+      "code": "large",
+      "title": "文件超过 800 行",
+      "path": "app/main.py",
+      "line": null,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "按职责检查是否适合拆分。",
+      "retest": "对比拆分前后接口和测试结果。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 5
+    },
+    {
+      "priority": "P2",
+      "code": "long_function",
+      "title": "函数体超过 80 行",
+      "path": "app/main.py",
+      "line": 736,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "按职责拆分，保留输入输出契约。",
+      "retest": "覆盖主要分支及异常路径，比较拆分前后结果。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 5
+    },
+    {
+      "priority": "P2",
+      "code": "long_function",
+      "title": "函数体超过 80 行",
+      "path": "app/import_architecture.py",
+      "line": 16,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "按职责拆分，保留输入输出契约。",
+      "retest": "覆盖主要分支及异常路径，比较拆分前后结果。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 4
+    },
+    {
+      "priority": "P2",
+      "code": "long_function",
+      "title": "函数体超过 80 行",
+      "path": "app/batch_review.py",
+      "line": 277,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "按职责拆分，保留输入输出契约。",
+      "retest": "覆盖主要分支及异常路径，比较拆分前后结果。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 3
+    },
+    {
+      "priority": "P2",
+      "code": "long_function",
+      "title": "函数体超过 80 行",
+      "path": "app/strategy_origin.py",
+      "line": 30,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "按职责拆分，保留输入输出契约。",
+      "retest": "覆盖主要分支及异常路径，比较拆分前后结果。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 2
+    },
+    {
+      "priority": "P2",
+      "code": "long_function",
+      "title": "函数体超过 80 行",
+      "path": "app/udf25/development_flow.py",
+      "line": 91,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "按职责拆分，保留输入输出契约。",
+      "retest": "覆盖主要分支及异常路径，比较拆分前后结果。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 1
+    },
+    {
+      "priority": "P2",
+      "code": "long_function",
+      "title": "函数体超过 80 行",
+      "path": "app/static/review_compare.js",
+      "line": 3,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "按职责拆分，保留输入输出契约。",
+      "retest": "覆盖主要分支及异常路径，比较拆分前后结果。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 0
+    },
+    {
+      "priority": "P2",
+      "code": "long_function",
+      "title": "函数体超过 80 行",
+      "path": "app/static/workbench.js",
+      "line": 56,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "按职责拆分，保留输入输出契约。",
+      "retest": "覆盖主要分支及异常路径，比较拆分前后结果。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 0
+    }
+  ],
+  "task_total": 11,
+  "production_ready": false,
+  "execution_allowed": false,
+  "test_evidence": false,
+  "mode": "read_only",
+  "limits": [
+    "仅静态线索，未运行项目、数据库或测试。",
+    "深度检查最多 1000 个 Python、JS 或 TS 文件，共 12 MB。语法树和相对路径仅作线索，不解析所有构建配置。",
+    "同优先级按直接引用文件数排序。函数体比较保留空格及注释，仅统一换行。",
+    "仅 Python 和部分 JS/TS 相对导入参与依赖检查。SQL 仅识别部分简单建表语句和引用。",
+    "其他语言只统计文件、重复内容及常见测试命名。文件名可能包含业务信息，外发前请复核。",
+    "文件名清单与整改清单各最多展示 500 条，关联路径最多 20 条。"
+  ]
+}

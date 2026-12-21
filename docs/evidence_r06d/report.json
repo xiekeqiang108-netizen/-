@@ -1,0 +1,23 @@
+{
+  "build": "R06D",
+  "base_sha256": "06224e018472089247764040848fcacf4adf7767215da81029417a9d5e9032d4",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "pytest": "9.0.2",
+    "sqlalchemy": "2.0.50",
+    "fastapi": "0.128.2"
+  },
+  "new_tests_passed": 6,
+  "unique_passed": 185,
+  "subtests_reported": 6,
+  "collected": 467,
+  "not_rerun": 282,
+  "combined_duration_seconds": 20.18,
+  "full_suite_passed": false,
+  "compiled_python_files": 246,
+  "js_syntax": true,
+  "real_model_inference": false,
+  "production_ready": false,
+  "policy": "one linear review chain per current task binding; offline AI exchange only; no execution"
+}

@@ -1,0 +1,33 @@
+{
+  "group": "11-3",
+  "files": [
+    "tests/test_v53.py",
+    "tests/test_v54.py"
+  ],
+  "exit_code": 0,
+  "seconds": 7.38,
+  "cases": [
+    {
+      "class": "tests.test_v53",
+      "name": "test_paired_checkpoint",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v53",
+      "name": "test_dirty_checkpoint",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v54",
+      "name": "test_project_grant",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v54",
+      "name": "test_gateway_project_boundary",
+      "passed": true
+    }
+  ],
+  "passed": 4,
+  "verified": true
+}

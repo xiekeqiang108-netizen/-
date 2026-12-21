@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 10.08,
+  "log": "final-08.log",
+  "passed": 15,
+  "expected": 15,
+  "files": [
+    "tests/test_v71.py",
+    "tests/test_v72.py",
+    "tests/test_v73.py",
+    "tests/test_v74.py",
+    "tests/test_v75.py",
+    "tests/test_v76.py",
+    "tests/test_v77.py",
+    "tests/test_v78.py"
+  ]
+}

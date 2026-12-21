@@ -1,0 +1,48 @@
+{
+  "version": "R12D",
+  "collected": 699,
+  "passed": 204,
+  "not_rerun": 495,
+  "failed": 0,
+  "skipped": 0,
+  "additional_subtests_passed": 6,
+  "new_specialty": 9,
+  "batches": {
+    "special_final": {
+      "passed": 9,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12d/special_final.xml"
+    },
+    "oracle_runner": {
+      "passed": 20,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12d/oracle_runner.xml"
+    },
+    "merge_repair": {
+      "passed": 18,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12d/merge_repair.xml"
+    },
+    "flow_learning": {
+      "passed": 36,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12d/flow_learning.xml"
+    },
+    "base": {
+      "passed": 121,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12d/base.xml"
+    }
+  },
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "docker_test_double": true,
+  "actual_docker": false,
+  "actual_ollama": false,
+  "windows": false,
+  "browser_rerun": false,
+  "production_ready": false,
+  "notes": "Final distinct XML identities matched collection. Preliminary 7 tests excluded; final 9 rerun. Observations only; no model ranking, learning injection or production approval.",
+  "python_compile_count": 299,
+  "javascript_syntax": true
+}

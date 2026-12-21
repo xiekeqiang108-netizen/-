@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="7" time="4.701" timestamp="2026-12-16T00:41:29.284786+00:00" hostname="94461c1f73a1"><testcase classname="tests.test_v100" name="test_independent_shipped_sample[listing_ai-listing.py-None]" time="0.155" /><testcase classname="tests.test_v100" name="test_independent_shipped_sample[sku_inventory-inventory.py-result.xlsx]" time="0.075"><failure message="AssertionError: Traceback (most recent call last):&#10;    File &quot;/tmp/pytest-of-root/pytest-30/test_independent_shipped_sampl1/inventory.py&quot;, line 110, in &lt;module&gt;&#10;      main()&#10;      ~~~~^^&#10;    File &quot;/tmp/pytest-of-root/pytest-30/test_independent_shipped_sampl1/inventory.py&quot;, line 105, in main&#10;      export_xlsx(rows, args.output)&#10;      ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^&#10;    File &quot;/tmp/pytest-of-root/pytest-30/test_independent_shipped_sampl1/inventory.py&quot;, line 63, in export_xlsx&#10;      from openpyxl import Workbook&#10;  ModuleNotFoundError: No module named 'openpyxl'&#10;  &#10;assert 1 == 0&#10; +  where 1 = CompletedProcess(args=['/usr/bin/python3', '-I', '/tmp/pytest-of-root/pytest-30/test_independent_shipped_sampl1/invent....py&quot;, line 63, in export_xlsx\n    from openpyxl import Workbook\nModuleNotFoundError: No module named \'openpyxl\'\n').returncode">tmp_path = PosixPath('/tmp/pytest-of-root/pytest-30/test_independent_shipped_sampl1')
+name = 'sku_inventory', entry = 'inventory.py', output = 'result.xlsx'
+
+    @pytest.mark.parametrize('name,entry,output', [('listing_ai','listing.py',None), ('sku_inventory','inventory.py','result.xlsx'), ('erp_orders','orders.py','result.db')])
+    def test_independent_shipped_sample(tmp_path,name,entry,output):
+        src = ROOT/'examples'/name
+        for file in (entry,'sample.json'):
+            (tmp_path/file).write_bytes((src/file).read_bytes())
+        cmd = [sys.executable,'-I',str(tmp_path/entry),str(tmp_path/'sample.json')]
+        if output: cmd.append(str(tmp_path/output))
+        result = subprocess.run(cmd,cwd=tmp_path,capture_output=True,text=True,timeout=15)
+&gt;       assert result.returncode == 0, result.stderr
+E       AssertionError: Traceback (most recent call last):
+E           File "/tmp/pytest-of-root/pytest-30/test_independent_shipped_sampl1/inventory.py", line 110, in &lt;module&gt;
+E             main()
+E             ~~~~^^
+E           File "/tmp/pytest-of-root/pytest-30/test_independent_shipped_sampl1/inventory.py", line 105, in main
+E             export_xlsx(rows, args.output)
+E             ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+E           File "/tmp/pytest-of-root/pytest-30/test_independent_shipped_sampl1/inventory.py", line 63, in export_xlsx
+E             from openpyxl import Workbook
+E         ModuleNotFoundError: No module named 'openpyxl'
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['/usr/bin/python3', '-I', '/tmp/pytest-of-root/pytest-30/test_independent_shipped_sampl1/invent....py", line 63, in export_xlsx\n    from openpyxl import Workbook\nModuleNotFoundError: No module named \'openpyxl\'\n').returncode
+
+tests/test_v100.py:19: AssertionError</failure></testcase><testcase classname="tests.test_v100" name="test_independent_shipped_sample[erp_orders-orders.py-result.db]" time="0.234" /><testcase classname="tests.test_v100" name="test_acceptance_lists_business_dependency" time="0.241" /><testcase classname="tests.test_v11" name="test_modules_and_task_dependency_cycle_protection" time="0.549" /><testcase classname="tests.test_v11" name="test_change_approval_and_project_settings" time="0.186" /><testcase classname="tests.test_v11" name="test_template_export_import" time="0.138" /></testsuite></testsuites>

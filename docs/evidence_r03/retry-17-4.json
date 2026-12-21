@@ -1,0 +1,22 @@
+{
+  "group": "17-4",
+  "files": [
+    "tests/test_v97.py"
+  ],
+  "exit_code": 0,
+  "seconds": 7.82,
+  "cases": [
+    {
+      "class": "tests.test_v97",
+      "name": "test_fifty_store_isolation_and_idempotency",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v97",
+      "name": "test_independent_cli_currency_and_no_overwrite",
+      "passed": true
+    }
+  ],
+  "passed": 2,
+  "verified": true
+}

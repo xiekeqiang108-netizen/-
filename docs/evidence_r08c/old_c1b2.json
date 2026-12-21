@@ -1,0 +1,13 @@
+{
+  "group": "old_c1b2",
+  "exit_code": 0,
+  "seconds": 19.818,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_v61.py",
+    "--junitxml=docs/evidence_r08c/old_c1b2.xml"
+  ]
+}

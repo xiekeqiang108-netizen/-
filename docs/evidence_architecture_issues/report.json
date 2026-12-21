@@ -1,0 +1,120 @@
+{
+  "collected": 306,
+  "passed": 306,
+  "batches": [
+    {
+      "batch": 1,
+      "passed": 27,
+      "expected": 27,
+      "exit_code": 0,
+      "seconds": 4.451,
+      "verified": true
+    },
+    {
+      "batch": 2,
+      "passed": 40,
+      "expected": 40,
+      "exit_code": 0,
+      "seconds": 6.954,
+      "verified": true
+    },
+    {
+      "batch": 3,
+      "passed": 44,
+      "expected": 44,
+      "exit_code": 0,
+      "seconds": 12.649,
+      "verified": true
+    },
+    {
+      "batch": 4,
+      "passed": 26,
+      "expected": 26,
+      "exit_code": 0,
+      "seconds": 14.596,
+      "verified": true
+    },
+    {
+      "batch": 5,
+      "passed": 22,
+      "expected": 22,
+      "exit_code": 0,
+      "seconds": 4.042,
+      "verified": true
+    },
+    {
+      "batch": 6,
+      "passed": 11,
+      "expected": 11,
+      "exit_code": 0,
+      "seconds": 3.89,
+      "verified": true
+    },
+    {
+      "batch": 7,
+      "passed": 23,
+      "expected": 23,
+      "exit_code": 0,
+      "seconds": 5.451,
+      "verified": true
+    },
+    {
+      "batch": 8,
+      "passed": 23,
+      "expected": 23,
+      "exit_code": 0,
+      "seconds": 12.484,
+      "verified": true
+    },
+    {
+      "batch": 9,
+      "passed": 10,
+      "expected": 10,
+      "exit_code": 0,
+      "seconds": 16.557,
+      "verified": true
+    },
+    {
+      "batch": 10,
+      "passed": 17,
+      "expected": 17,
+      "exit_code": 0,
+      "seconds": 4.966,
+      "verified": true
+    },
+    {
+      "batch": 11,
+      "passed": 15,
+      "expected": 15,
+      "exit_code": 0,
+      "seconds": 12.818,
+      "verified": true
+    },
+    {
+      "batch": 12,
+      "passed": 20,
+      "expected": 20,
+      "exit_code": 0,
+      "seconds": 5.279,
+      "verified": true
+    },
+    {
+      "batch": 13,
+      "passed": 17,
+      "expected": 17,
+      "exit_code": 0,
+      "seconds": 13.523,
+      "verified": true
+    },
+    {
+      "batch": 14,
+      "passed": 11,
+      "expected": 11,
+      "exit_code": 0,
+      "seconds": 7.739,
+      "verified": true
+    }
+  ],
+  "status": "passed",
+  "production_ready": false
+}

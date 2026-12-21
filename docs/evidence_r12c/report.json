@@ -1,0 +1,71 @@
+{
+  "version": "R12C",
+  "collected": 690,
+  "passed": 263,
+  "not_rerun": 427,
+  "failed": 0,
+  "skipped": 0,
+  "additional_subtests_passed": 6,
+  "batches": {
+    "special_final": {
+      "passed": 8,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12c/special_final.xml"
+    },
+    "cumulative": {
+      "passed": 12,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12c/cumulative.xml"
+    },
+    "flow": {
+      "passed": 14,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12c/flow.xml"
+    },
+    "repair": {
+      "passed": 8,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12c/repair.xml"
+    },
+    "runner": {
+      "passed": 52,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12c/runner.xml"
+    },
+    "revision": {
+      "passed": 10,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12c/revision.xml"
+    },
+    "acceptance": {
+      "passed": 16,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12c/acceptance.xml"
+    },
+    "control": {
+      "passed": 22,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12c/control.xml"
+    },
+    "base": {
+      "passed": 121,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12c/base.xml"
+    }
+  },
+  "preliminary_excluded": "special.xml (7 tests, before final status/case coverage enhancement)",
+  "new_specialty": 8,
+  "python_compile_count": 297,
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "javascript_syntax": true,
+  "actual_fixed_trusted_subprocess": true,
+  "docker_test_double": true,
+  "actual_docker": false,
+  "actual_ollama": false,
+  "windows": false,
+  "browser_rerun": false,
+  "independent_business_verified": false,
+  "production_ready": false,
+  "notes": "Only current run identities counted; cumulative and flow were run before isolated business-oracle status/coverage-only refinement; final specialized tests rerun. No production acceptance; 427 historical tests not rerun."
+}

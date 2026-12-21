@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 5.387,
+  "log": "batch-11.log",
+  "expected": 5,
+  "files": [
+    "tests/test_v95.py",
+    "tests/test_v96.py",
+    "tests/test_v97.py"
+  ],
+  "passed": 5,
+  "identity_verified": true
+}

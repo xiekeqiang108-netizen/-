@@ -1,0 +1,378 @@
+[
+  {
+    "group": "04-2",
+    "files": [
+      "tests/test_runner_cleanup.py",
+      "tests/test_runner_output.py"
+    ],
+    "exit_code": 0,
+    "seconds": 23.19,
+    "cases": [
+      {
+        "class": "tests.test_runner_cleanup",
+        "name": "test_timeout_targets_only_own_container",
+        "passed": true
+      },
+      {
+        "class": "tests.test_runner_cleanup",
+        "name": "test_cleanup_failure_is_not_success",
+        "passed": true
+      },
+      {
+        "class": "tests.test_runner_output",
+        "name": "test_real_combined_output_is_bounded",
+        "passed": true
+      },
+      {
+        "class": "tests.test_runner_output",
+        "name": "test_real_overflow_rejected_even_if_child_would_exit_zero",
+        "passed": true
+      },
+      {
+        "class": "tests.test_runner_output",
+        "name": "test_real_timeout_keeps_bounded_partial",
+        "passed": true
+      },
+      {
+        "class": "tests.test_runner_output",
+        "name": "test_pair_overflow_blocks_second_arm",
+        "passed": true
+      },
+      {
+        "class": "tests.test_runner_output",
+        "name": "test_api_overflow_invalidates_previous_pass",
+        "passed": true
+      }
+    ],
+    "passed": 7,
+    "verified": true
+  },
+  {
+    "group": "04-3",
+    "files": [
+      "tests/test_test_supervisor.py",
+      "tests/test_udf25_acceptance.py"
+    ],
+    "exit_code": 0,
+    "seconds": 21.1,
+    "cases": [
+      {
+        "class": "tests.test_test_supervisor",
+        "name": "test_supervisor_exit_and_timeout",
+        "passed": true
+      },
+      {
+        "class": "tests.test_test_supervisor",
+        "name": "test_supervisor_batches",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_bad_hash",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_cross_project",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_cross_revision",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_cross_task",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_dependency",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_duplicate",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_duplicate_cases",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_empty_cases",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_failed",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_invalid_revision",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_missing",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_no_human",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_not_run",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_reappeared",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_self_dependency",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_stale_approval",
+        "passed": true
+      },
+      {
+        "class": "tests.test_udf25_acceptance.GateTests",
+        "name": "test_success",
+        "passed": true
+      }
+    ],
+    "passed": 19,
+    "verified": true
+  },
+  {
+    "group": "06-2",
+    "files": [
+      "tests/test_v100.py",
+      "tests/test_v11.py"
+    ],
+    "exit_code": 0,
+    "seconds": 16.97,
+    "cases": [
+      {
+        "class": "tests.test_v100",
+        "name": "test_independent_shipped_sample[listing_ai-listing.py-None]",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v100",
+        "name": "test_independent_shipped_sample[sku_inventory-inventory.py-result.xlsx]",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v100",
+        "name": "test_independent_shipped_sample[erp_orders-orders.py-result.db]",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v100",
+        "name": "test_acceptance_lists_business_dependency",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v11",
+        "name": "test_modules_and_task_dependency_cycle_protection",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v11",
+        "name": "test_change_approval_and_project_settings",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v11",
+        "name": "test_template_export_import",
+        "passed": true
+      }
+    ],
+    "passed": 7,
+    "verified": true
+  },
+  {
+    "group": "11-3",
+    "files": [
+      "tests/test_v53.py",
+      "tests/test_v54.py"
+    ],
+    "exit_code": 0,
+    "seconds": 7.38,
+    "cases": [
+      {
+        "class": "tests.test_v53",
+        "name": "test_paired_checkpoint",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v53",
+        "name": "test_dirty_checkpoint",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v54",
+        "name": "test_project_grant",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v54",
+        "name": "test_gateway_project_boundary",
+        "passed": true
+      }
+    ],
+    "passed": 4,
+    "verified": true
+  },
+  {
+    "group": "11-4",
+    "files": [
+      "tests/test_v55.py"
+    ],
+    "exit_code": 0,
+    "seconds": 6.76,
+    "cases": [
+      {
+        "class": "tests.test_v55",
+        "name": "test_budget_reservation",
+        "passed": true
+      }
+    ],
+    "passed": 1,
+    "verified": true
+  },
+  {
+    "group": "12-3",
+    "files": [
+      "tests/test_v60.py",
+      "tests/test_v61.py"
+    ],
+    "exit_code": 0,
+    "seconds": 30.44,
+    "cases": [
+      {
+        "class": "tests.test_v60",
+        "name": "test_readiness_is_authenticated_and_not_production",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v60",
+        "name": "test_legacy_task_migration_twice",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v61",
+        "name": "test_listing_release_chain",
+        "passed": true
+      }
+    ],
+    "passed": 3,
+    "verified": true
+  },
+  {
+    "group": "14-1",
+    "files": [
+      "tests/test_v70.py",
+      "tests/test_v71.py"
+    ],
+    "exit_code": 0,
+    "seconds": 25.87,
+    "cases": [
+      {
+        "class": "tests.test_v70",
+        "name": "test_release_blockers",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v70",
+        "name": "test_windows_test_script_fails_closed",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v71",
+        "name": "test_pipeline_release_chain",
+        "passed": true
+      }
+    ],
+    "passed": 3,
+    "verified": true
+  },
+  {
+    "group": "17-2",
+    "files": [
+      "tests/test_v93.py",
+      "tests/test_v94.py"
+    ],
+    "exit_code": 0,
+    "seconds": 26.58,
+    "cases": [
+      {
+        "class": "tests.test_v93",
+        "name": "test_source_context_real_workflow",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v93",
+        "name": "test_source_path_and_secret_guard",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v94",
+        "name": "test_real_fixture_repair_review_and_retest",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v94",
+        "name": "test_stale_failure_during_model_call",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v94",
+        "name": "test_new_runner_failure_blocks_old_passing_evidence",
+        "passed": true
+      }
+    ],
+    "passed": 5,
+    "verified": true
+  },
+  {
+    "group": "17-3",
+    "files": [
+      "tests/test_v95.py",
+      "tests/test_v96.py"
+    ],
+    "exit_code": 0,
+    "seconds": 12.14,
+    "cases": [
+      {
+        "class": "tests.test_v95",
+        "name": "test_attempt_metrics_and_project_boundary",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v96",
+        "name": "test_matrix_missing_conflict_and_batch",
+        "passed": true
+      },
+      {
+        "class": "tests.test_v96",
+        "name": "test_independent_excel_and_formula_safety",
+        "passed": true
+      }
+    ],
+    "passed": 3,
+    "verified": true
+  }
+]

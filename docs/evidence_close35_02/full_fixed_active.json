@@ -1,0 +1,27 @@
+{
+  "processes": [
+    {
+      "pid": 13540,
+      "ppid": 1,
+      "command": "bash -lc cd /mnt/data/close35_02_build/*; e=docs/evidence_close35_02; (timeout 180s env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -x -o faulthandler_timeout=20 --junitxml=\"$e/full_fixed.xml\" > \"$e/full_fixed.log\" 2>&1; echo $? > \"$e/full_fixed.exit\") </dev/null >/dev/null 2>&1 & echo \"pid=$!\"; ls -l \"$e\""
+    },
+    {
+      "pid": 13541,
+      "ppid": 13540,
+      "command": "timeout 180s env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -x -o faulthandler_timeout=20 --junitxml=docs/evidence_close35_02/full_fixed.xml"
+    },
+    {
+      "pid": 13542,
+      "ppid": 13541,
+      "command": "python -m pytest -q -x -o faulthandler_timeout=20 --junitxml=docs/evidence_close35_02/full_fixed.xml"
+    },
+    {
+      "pid": 14737,
+      "ppid": 13542,
+      "command": "/opt/pyvenv/bin/python -m pytest -q -o faulthandler_timeout=20 --junitxml=/tmp/pytest-of-root/pytest-6/test_supervisor_batches0/evidence/batch-01.xml tests/test_a.py"
+    }
+  ],
+  "runtime_paths": [
+    "/tmp/udf-test-hsv03x1u"
+  ]
+}

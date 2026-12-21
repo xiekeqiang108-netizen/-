@@ -1,0 +1,57 @@
+{
+  "passed": 167,
+  "unique": 167,
+  "batches": [
+    {
+      "file": "batch-01.xml",
+      "passed": 24,
+      "exit_code": 0
+    },
+    {
+      "file": "batch-02.xml",
+      "passed": 22,
+      "exit_code": 0
+    },
+    {
+      "file": "batch-03.xml",
+      "passed": 11,
+      "exit_code": 0
+    },
+    {
+      "file": "batch-04.xml",
+      "passed": 23,
+      "exit_code": 0
+    },
+    {
+      "file": "batch-05.xml",
+      "passed": 23,
+      "exit_code": 0
+    },
+    {
+      "file": "retry06a.xml",
+      "passed": 4,
+      "exit_code": 0
+    },
+    {
+      "file": "retry06b.xml",
+      "passed": 6,
+      "exit_code": 0
+    },
+    {
+      "file": "retry07.xml",
+      "passed": 17,
+      "exit_code": 0
+    },
+    {
+      "file": "retry08.xml",
+      "passed": 15,
+      "exit_code": 0
+    },
+    {
+      "file": "retry09.xml",
+      "passed": 22,
+      "exit_code": 0
+    }
+  ],
+  "initial_supervisor_interrupted": true
+}

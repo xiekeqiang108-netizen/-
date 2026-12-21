@@ -1,0 +1,53 @@
+{
+  "version": "R12E",
+  "collected": 707,
+  "passed": 247,
+  "not_rerun": 460,
+  "failed": 0,
+  "skipped": 0,
+  "additional_subtests_passed": 6,
+  "new_specialty": 8,
+  "batches": {
+    "special_final": {
+      "passed": 8,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12e/special_final.xml"
+    },
+    "oracle": {
+      "passed": 29,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12e/oracle.xml"
+    },
+    "model": {
+      "passed": 23,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12e/model.xml"
+    },
+    "repair": {
+      "passed": 42,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12e/repair.xml"
+    },
+    "base": {
+      "passed": 121,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12e/base.xml"
+    },
+    "flow": {
+      "passed": 24,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12e/flow.xml"
+    }
+  },
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "docker_test_double": true,
+  "actual_docker": false,
+  "actual_ollama": false,
+  "windows": false,
+  "browser_rerun": false,
+  "production_ready": false,
+  "python_compile_count": 301,
+  "javascript_syntax": true,
+  "notes": "Final XML identities checked; preliminary special.xml excluded. Test doubles, fixed generic advice only; no causal claims, ranking, semantic retrieval or measured model quality improvement."
+}

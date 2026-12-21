@@ -1,0 +1,259 @@
+{
+  "status": "passed",
+  "discovery": {
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 2.972,
+    "log": "collection.log"
+  },
+  "batches": [
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 5.497,
+      "log": "batch-01.log",
+      "files": [
+        "tests/test_api.py",
+        "tests/test_cycle_control.py",
+        "tests/test_knowledge_experiment.py",
+        "tests/test_learning_analysis.py",
+        "tests/test_learning_code_experiment.py",
+        "tests/test_learning_integrity.py",
+        "tests/test_learning_relevance.py",
+        "tests/test_learning_usage.py"
+      ],
+      "expected": 38,
+      "passed": 38,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 5.998,
+      "log": "batch-02.log",
+      "files": [
+        "tests/test_paired_cycle.py",
+        "tests/test_paired_execution.py",
+        "tests/test_paired_generation.py",
+        "tests/test_paired_recovery.py",
+        "tests/test_paired_repair.py",
+        "tests/test_paired_scoring.py",
+        "tests/test_paired_workspace.py",
+        "tests/test_runner_cleanup.py"
+      ],
+      "expected": 38,
+      "passed": 38,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 19.242,
+      "log": "batch-03.log",
+      "files": [
+        "tests/test_runner_output.py",
+        "tests/test_test_supervisor.py",
+        "tests/test_v100.py",
+        "tests/test_v11.py",
+        "tests/test_v15.py",
+        "tests/test_v20.py",
+        "tests/test_v21.py",
+        "tests/test_v22.py"
+      ],
+      "expected": 27,
+      "passed": 27,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.23,
+      "log": "batch-04.log",
+      "files": [
+        "tests/test_v23.py",
+        "tests/test_v24.py",
+        "tests/test_v25.py",
+        "tests/test_v26.py",
+        "tests/test_v27.py",
+        "tests/test_v28.py",
+        "tests/test_v29.py",
+        "tests/test_v30.py"
+      ],
+      "expected": 25,
+      "passed": 25,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.978,
+      "log": "batch-05.log",
+      "files": [
+        "tests/test_v31.py",
+        "tests/test_v311.py",
+        "tests/test_v32.py",
+        "tests/test_v33.py",
+        "tests/test_v34.py",
+        "tests/test_v35.py",
+        "tests/test_v36.py",
+        "tests/test_v37.py"
+      ],
+      "expected": 11,
+      "passed": 11,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.927,
+      "log": "batch-06.log",
+      "files": [
+        "tests/test_v38.py",
+        "tests/test_v39.py",
+        "tests/test_v40.py",
+        "tests/test_v41.py",
+        "tests/test_v42.py",
+        "tests/test_v43.py",
+        "tests/test_v44.py",
+        "tests/test_v45.py"
+      ],
+      "expected": 22,
+      "passed": 22,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 11.126,
+      "log": "batch-07.log",
+      "files": [
+        "tests/test_v46.py",
+        "tests/test_v47.py",
+        "tests/test_v48.py",
+        "tests/test_v49.py",
+        "tests/test_v50.py",
+        "tests/test_v51.py",
+        "tests/test_v52.py",
+        "tests/test_v53.py"
+      ],
+      "expected": 23,
+      "passed": 23,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 14.625,
+      "log": "batch-08.log",
+      "files": [
+        "tests/test_v54.py",
+        "tests/test_v55.py",
+        "tests/test_v56.py",
+        "tests/test_v57.py",
+        "tests/test_v58.py",
+        "tests/test_v59.py",
+        "tests/test_v60.py",
+        "tests/test_v61.py"
+      ],
+      "expected": 11,
+      "passed": 11,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 4.085,
+      "log": "batch-09.log",
+      "files": [
+        "tests/test_v62.py",
+        "tests/test_v63.py",
+        "tests/test_v64.py",
+        "tests/test_v65.py",
+        "tests/test_v66.py",
+        "tests/test_v67.py",
+        "tests/test_v68.py",
+        "tests/test_v69.py"
+      ],
+      "expected": 16,
+      "passed": 16,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.933,
+      "log": "batch-10.log",
+      "files": [
+        "tests/test_v70.py",
+        "tests/test_v71.py",
+        "tests/test_v72.py",
+        "tests/test_v73.py",
+        "tests/test_v74.py",
+        "tests/test_v75.py",
+        "tests/test_v76.py",
+        "tests/test_v77.py"
+      ],
+      "expected": 15,
+      "passed": 15,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 4.237,
+      "log": "batch-11.log",
+      "files": [
+        "tests/test_v78.py",
+        "tests/test_v79.py",
+        "tests/test_v80.py",
+        "tests/test_v81.py",
+        "tests/test_v82.py",
+        "tests/test_v83.py",
+        "tests/test_v84.py",
+        "tests/test_v85.py"
+      ],
+      "expected": 20,
+      "passed": 20,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 4.141,
+      "log": "batch-12.log",
+      "files": [
+        "tests/test_v86.py",
+        "tests/test_v87.py",
+        "tests/test_v88.py",
+        "tests/test_v89.py",
+        "tests/test_v90.py",
+        "tests/test_v91.py",
+        "tests/test_v92.py",
+        "tests/test_v93.py"
+      ],
+      "expected": 16,
+      "passed": 16,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 13.092,
+      "log": "batch-13.log",
+      "files": [
+        "tests/test_v94.py",
+        "tests/test_v95.py",
+        "tests/test_v96.py",
+        "tests/test_v97.py",
+        "tests/test_v98.py",
+        "tests/test_v99.py"
+      ],
+      "expected": 14,
+      "passed": 14,
+      "skipped": 0
+    }
+  ],
+  "collected": 276,
+  "passed": 276,
+  "skipped": 0
+}

@@ -1,0 +1,40 @@
+{
+  "baseline": "R13B",
+  "baseline_sha256": "5ebe0372577db2920781ec9bc2460831de2ae871cbd764848c6aa71fa32c6b66",
+  "scope": "35 issue closure work, batch 01; no new feature release",
+  "production_ready": false,
+  "closed": 0,
+  "open": 35,
+  "baseline_single_process": {
+    "command": "pytest -q -x -o faulthandler_timeout=20 tests",
+    "passed_before_stop": 111,
+    "failed": 1,
+    "exit": 1,
+    "first_failure": "tests/test_runner_output.py::test_real_timeout_keeps_bounded_partial",
+    "full_suite_completed": false
+  },
+  "patch_verified": {
+    "passed": 3,
+    "failed": 0,
+    "tests": [
+      "tests.test_close35_d01::test_rollback_after_first_alter",
+      "tests.test_close35_d01::test_final_verification_failure_rolls_back_all_ddl",
+      "tests.test_runner_output::test_real_timeout_keeps_bounded_partial"
+    ]
+  },
+  "incomplete_attempts": [
+    "initial D01 and historical regression batch timed out",
+    "D01 and runner output combined batch timed out",
+    "legacy migration and recovery batch timed out"
+  ],
+  "environment": "Linux Python 3.13.5 pytest 9; Windows and real business DB unavailable",
+  "issues": {
+    "D01": "atomic SQLite schema initialization and legacy migrations on one connection; rollback tests passed; historical business DB acceptance still open",
+    "D04": "reproduced first failure, observed plain interpreter startup 3.747s and 2.139s; isolated startup 0.045s and 0.019s; fixture uses -I -S, keeps 2s timeout and assertions; full suite pending",
+    "D02": "not fully verified; recovery batch incomplete",
+    "D03": "Windows unavailable",
+    "D05": "24h not performed",
+    "S02": "not verified this batch",
+    "S03": "not verified this batch"
+  }
+}

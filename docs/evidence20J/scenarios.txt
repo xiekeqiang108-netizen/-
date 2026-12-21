@@ -1,0 +1,3 @@
+Docker unavailable - not verified
+PASS 20I database + task plans + approval + dependencies + duplicate prevention
+PASS two repairs via loopback fixture, failed then passed, usage matched, review pending, original unchanged

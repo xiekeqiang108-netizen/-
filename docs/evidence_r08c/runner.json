@@ -1,0 +1,17 @@
+{
+  "group": "runner",
+  "exit_code": 0,
+  "seconds": 30.709,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_udf25_r07.py",
+    "tests/test_udf25_r07b.py",
+    "tests/test_udf25_r08.py",
+    "tests/test_udf25_r08b.py",
+    "tests/test_udf25_r08c.py",
+    "--junitxml=docs/evidence_r08c/runner.xml"
+  ]
+}

@@ -1,0 +1,13 @@
+# id|用途|相对路径及定位符|测试文件名
+boot|启动、端口、安装、离线验收|TRIAL_20P.bat scripts/install.ps1 scripts/start.ps1 app/startup_preflight.py:port_available,inspect_environment app/serve.py:main scripts/core20p.py:exercise|test_core20p.py test_udf25_r10a.py
+interview|访谈与需求审批|app/interview.py:create,listing,decide app/static/workbench.js:newProjectDraftPanel|test_v33.py
+github|GitHub 检索、选型、任务草案|app/static/reuse20.js:reusePanel,reuseResults,selectionForm app/selection20.py:check,register,validate_binding|test_selection20n.py reuse20m.cjs
+tasks|依赖、任务批准与导入|app/static/workbench.js:taskPlan20 app/selection20.py:stages,validate_binding app/task_plan20.py:preview,accept app/main.py|test_workflow20j.py test_selection20n.py
+starter|模板、候选源码、下载|app/starter20.py:linked,build,bind_starter app/udf25/new_project_draft.py:operate app/static/workbench.js:newProjectDraftPanel|test_starter20o.py test_udf25_r10e.py test_udf25_r11.py
+receipt|模型草案无法保存、回执冲突|app/udf25/new_project_model.py:parse,model_payload,finish,bind_receipt app/udf25/new_project_draft.py:operate app/starter20.py:bind_starter|test_udf25_r11.py test_starter20o.py
+gateway|模型连接、计量及云端策略|app/model_gateway.py:complete,parse_usage,finish_attempt app/outbound_policy.py:reject_credentials|test_gateway20l.py test_model20i.py
+import|只读导入与项目检查|app/project_import.py app/project_inspection.py app/import_issues.py:require_development|test_project_import.py test_project_inspection.py test_import_issues.py
+review|深度检查与报告对比|app/batch_review.py:inspect,review app/deep_review20.py app/static/review_compare.js:compareReviews|test_deep20k.py review_compare17.cjs
+symbols|符号检索、影响范围和缓存|app/symbol_impact.py app/symbol_store.py app/symbol_incremental.py app/symbol_web.py|test_symbol_impact20.py test_symbol_incremental20.py test_symbol_web20.py symbol_panel.cjs
+flow|统一研发、累计测试与修复|app/udf25/development_flow.py:derive,status,prepare app/udf25/cumulative_test.py app/udf25/cumulative_repair.py|test_udf25_r12.py test_udf25_r12b.py test_udf25_r11e.py
+db|数据库、升级和恢复|app/db.py app/db_migration.py app/paired_recovery.py app/startup_preflight.py:backup_before_start|test_close35_19_restore.py test_recovery20h.py test_udf25_legacy_migration.py

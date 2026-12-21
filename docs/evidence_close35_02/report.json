@@ -1,0 +1,76 @@
+{
+  "baseline": "R13B",
+  "previous_patch": "close35-01",
+  "previous_zip_sha256": "dd290bb8d627f75a72fed4492716df42d5a8ce3c8ff8a123686c59d75725fec4",
+  "scope": "35 issue closure work only, no feature release",
+  "production_ready": false,
+  "closed": 0,
+  "open": 35,
+  "collected": 724,
+  "new_tests": 5,
+  "environment": "Linux, Python 3.13.5, pytest 9.0.2; PYTEST_DISABLE_PLUGIN_AUTOLOAD=1; no real Windows/Docker/Ollama",
+  "successful_phase_reports": {
+    "d02": {
+      "passed": 7,
+      "file": "d02.xml"
+    },
+    "d01": {
+      "passed": 27,
+      "file": "d01.xml"
+    },
+    "d04": {
+      "passed": 16,
+      "file": "d04.xml"
+    },
+    "quota_fixed": {
+      "passed": 60,
+      "file": "quota_fixed.xml"
+    },
+    "gateway_final": {
+      "passed": 13,
+      "file": "gateway_final.xml"
+    }
+  },
+  "phase_report_note": "These passed at successive code checkpoints; not a full pass on final archive. Only gateway_final was run after the last test fixture modification. Do not sum with failed whole-suite reports.",
+  "whole_suite_attempt_1": {
+    "passed_before_stop": 374,
+    "failed": 1,
+    "exit": 1,
+    "log": "full_attempt.log",
+    "root_cause": "Reproduced 26 repair calls in same test DB, limit 20, rejection from shared_budget"
+  },
+  "quota_reproduction": {
+    "passed_before_stop": 51,
+    "failed": 1,
+    "generation_calls": 0,
+    "repair_calls": 26,
+    "limit": 20,
+    "log": "quota_diagnostic.log"
+  },
+  "whole_suite_attempt_2": {
+    "passed_before_stop": 633,
+    "subtests_passed": 6,
+    "failed": 1,
+    "exit": 1,
+    "log": "full_fixed.log",
+    "root_cause": "test_v54 hard-coded project IDs already used by import tests; inspection-only guard correctly denied"
+  },
+  "tail_attempt": {
+    "selected": 91,
+    "result": "external timeout; no completed XML; not counted",
+    "log": "tail_final.log"
+  },
+  "cleanup": {
+    "second_full_run_recorded_pids_gone": true,
+    "second_full_run_recorded_runtime_gone": true,
+    "tail_timeout_runtime_remaining": [
+      "/tmp/udf-test-4om3skje"
+    ],
+    "note": "No active pytest identified after external timeout; residual test runtime not packaged or automatically deleted."
+  },
+  "issues": {
+    "D01": "27 relevant tests passed before final fixture edits; actual historical business database and traceable complete migration acceptance open",
+    "D02": "5 new + 2 historical tests passed; sealed prepared outputs, refuse unsealed legacy upgrade record, bind recovery destination, durable state; trusted sample executed old/new/recovered; formal cutover not implemented or tested; hash consistency not cryptographic authentication",
+    "D04": "clock windows isolate local model tests, fresh projects in v54/v76, production guards unchanged; no complete final single-process regression, external timeout residue remains; open"
+  }
+}

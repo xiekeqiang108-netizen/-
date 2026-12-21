@@ -1,0 +1,8 @@
+{
+  "second_full_run_recorded_pids_gone": true,
+  "second_full_run_recorded_runtime_gone": true,
+  "tail_timeout_runtime_remaining": [
+    "/tmp/udf-test-4om3skje"
+  ],
+  "note": "No active pytest identified after external timeout; residual test runtime not packaged or automatically deleted."
+}

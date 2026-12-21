@@ -1,0 +1,166 @@
+{
+  "version": "R11D",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "collected": 648,
+  "passed": 648,
+  "not_rerun": 0,
+  "failed_final_batches": 0,
+  "skipped_final_batches": 0,
+  "identity_matched": true,
+  "full_suite_passed_in_batches": true,
+  "subtests_terminal_reported": 6,
+  "new_specialty_passed": 10,
+  "groups": {
+    "acceptance": {
+      "passed": 22,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/acceptance.xml"
+    },
+    "control": {
+      "passed": 22,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/control.xml"
+    },
+    "core": {
+      "passed": 100,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/core.xml"
+    },
+    "early": {
+      "passed": 38,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/early.xml"
+    },
+    "environment": {
+      "passed": 33,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/environment.xml"
+    },
+    "generation": {
+      "passed": 16,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/generation.xml"
+    },
+    "handoff": {
+      "passed": 9,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/handoff.xml"
+    },
+    "import": {
+      "passed": 40,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/import.xml"
+    },
+    "learning": {
+      "passed": 27,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/learning.xml"
+    },
+    "merge": {
+      "passed": 10,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/merge.xml"
+    },
+    "modular": {
+      "passed": 11,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/modular.xml"
+    },
+    "paired1": {
+      "passed": 20,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/paired1.xml"
+    },
+    "paired2": {
+      "passed": 27,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/paired2.xml"
+    },
+    "repair": {
+      "passed": 64,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/repair.xml"
+    },
+    "runner": {
+      "passed": 52,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/runner.xml"
+    },
+    "v100": {
+      "passed": 4,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/v100.xml"
+    },
+    "v28-49": {
+      "passed": 50,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/v28-49.xml"
+    },
+    "v50-59": {
+      "passed": 19,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/v50-59.xml"
+    },
+    "v60-62": {
+      "passed": 4,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/v60-62.xml"
+    },
+    "v63-64": {
+      "passed": 2,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/v63-64.xml"
+    },
+    "v65-76": {
+      "passed": 27,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/v65-76.xml"
+    },
+    "v77-90": {
+      "passed": 29,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/v77-90.xml"
+    },
+    "v91-96": {
+      "passed": 14,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/v91-96.xml"
+    },
+    "v97-98": {
+      "passed": 3,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/v97-98.xml"
+    },
+    "v99": {
+      "passed": 5,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11d/v99.xml"
+    }
+  },
+  "initial_specialty": {
+    "passed": 5,
+    "failed": 1,
+    "evidence": "docs/evidence_r11d/merge_initial.xml",
+    "cause": "test query lacked project scope; fixed test only"
+  },
+  "timed_out_groups": [
+    "v50-64",
+    "v60-64",
+    "v97-100"
+  ],
+  "excluded_xml": [
+    "merge_initial.xml",
+    "v60-64.xml"
+  ],
+  "all_timeouts_rerun_in_smaller_batches": true,
+  "real_ollama": false,
+  "real_docker": false,
+  "windows": false,
+  "browser": false,
+  "production_ready": false,
+  "python_compile_count": 286,
+  "javascript_syntax": true,
+  "review_merge_only": true
+}

@@ -1,0 +1,52 @@
+{
+  "status": "running",
+  "discovery": {
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 3.381,
+    "log": "collection.log"
+  },
+  "batches": [
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 6.44,
+      "log": "batch-01.log",
+      "files": [
+        "tests/test_api.py",
+        "tests/test_knowledge_experiment.py",
+        "tests/test_learning_analysis.py",
+        "tests/test_learning_code_experiment.py",
+        "tests/test_learning_integrity.py",
+        "tests/test_learning_relevance.py",
+        "tests/test_learning_usage.py",
+        "tests/test_paired_execution.py"
+      ],
+      "expected": 38,
+      "passed": 38,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 22.818,
+      "log": "batch-02.log",
+      "files": [
+        "tests/test_paired_recovery.py",
+        "tests/test_paired_workspace.py",
+        "tests/test_runner_cleanup.py",
+        "tests/test_runner_output.py",
+        "tests/test_test_supervisor.py",
+        "tests/test_v100.py",
+        "tests/test_v11.py",
+        "tests/test_v15.py"
+      ],
+      "expected": 29,
+      "passed": 29,
+      "skipped": 0
+    }
+  ],
+  "collected": 250,
+  "passed": 67,
+  "skipped": 0
+}

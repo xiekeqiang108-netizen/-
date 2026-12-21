@@ -1,0 +1,210 @@
+{
+  "status": "passed",
+  "discovery": {
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 2.725,
+    "log": "collection.log"
+  },
+  "batches": [
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.267,
+      "log": "batch-01.log",
+      "files": [
+        "tests/test_api.py",
+        "tests/test_test_supervisor.py",
+        "tests/test_v11.py",
+        "tests/test_v15.py",
+        "tests/test_v20.py",
+        "tests/test_v21.py",
+        "tests/test_v22.py",
+        "tests/test_v23.py"
+      ],
+      "expected": 24,
+      "passed": 24,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.725,
+      "log": "batch-02.log",
+      "files": [
+        "tests/test_v24.py",
+        "tests/test_v25.py",
+        "tests/test_v26.py",
+        "tests/test_v27.py",
+        "tests/test_v28.py",
+        "tests/test_v29.py",
+        "tests/test_v30.py",
+        "tests/test_v31.py"
+      ],
+      "expected": 22,
+      "passed": 22,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.623,
+      "log": "batch-03.log",
+      "files": [
+        "tests/test_v311.py",
+        "tests/test_v32.py",
+        "tests/test_v33.py",
+        "tests/test_v34.py",
+        "tests/test_v35.py",
+        "tests/test_v36.py",
+        "tests/test_v37.py",
+        "tests/test_v38.py"
+      ],
+      "expected": 11,
+      "passed": 11,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.881,
+      "log": "batch-04.log",
+      "files": [
+        "tests/test_v39.py",
+        "tests/test_v40.py",
+        "tests/test_v41.py",
+        "tests/test_v42.py",
+        "tests/test_v43.py",
+        "tests/test_v44.py",
+        "tests/test_v45.py",
+        "tests/test_v46.py"
+      ],
+      "expected": 23,
+      "passed": 23,
+      "skipped": 0
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.278,
+      "log": "final-05.log",
+      "passed": 23,
+      "expected": 23,
+      "files": [
+        "tests/test_v47.py",
+        "tests/test_v48.py",
+        "tests/test_v49.py",
+        "tests/test_v50.py",
+        "tests/test_v51.py",
+        "tests/test_v52.py",
+        "tests/test_v53.py",
+        "tests/test_v54.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 13.631,
+      "log": "final-06.log",
+      "passed": 10,
+      "expected": 10,
+      "files": [
+        "tests/test_v55.py",
+        "tests/test_v56.py",
+        "tests/test_v57.py",
+        "tests/test_v58.py",
+        "tests/test_v59.py",
+        "tests/test_v60.py",
+        "tests/test_v61.py",
+        "tests/test_v62.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.226,
+      "log": "final-07.log",
+      "passed": 17,
+      "expected": 17,
+      "files": [
+        "tests/test_v63.py",
+        "tests/test_v64.py",
+        "tests/test_v65.py",
+        "tests/test_v66.py",
+        "tests/test_v67.py",
+        "tests/test_v68.py",
+        "tests/test_v69.py",
+        "tests/test_v70.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.08,
+      "log": "final-08.log",
+      "passed": 15,
+      "expected": 15,
+      "files": [
+        "tests/test_v71.py",
+        "tests/test_v72.py",
+        "tests/test_v73.py",
+        "tests/test_v74.py",
+        "tests/test_v75.py",
+        "tests/test_v76.py",
+        "tests/test_v77.py",
+        "tests/test_v78.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 4.083,
+      "log": "final-09.log",
+      "passed": 20,
+      "expected": 20,
+      "files": [
+        "tests/test_v79.py",
+        "tests/test_v80.py",
+        "tests/test_v81.py",
+        "tests/test_v82.py",
+        "tests/test_v83.py",
+        "tests/test_v84.py",
+        "tests/test_v85.py",
+        "tests/test_v86.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 9.829,
+      "log": "final-10.log",
+      "passed": 17,
+      "expected": 17,
+      "files": [
+        "tests/test_v87.py",
+        "tests/test_v88.py",
+        "tests/test_v89.py",
+        "tests/test_v90.py",
+        "tests/test_v91.py",
+        "tests/test_v92.py",
+        "tests/test_v93.py",
+        "tests/test_v94.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.272,
+      "log": "final-11.log",
+      "passed": 1,
+      "expected": 1,
+      "files": [
+        "tests/test_v95.py"
+      ]
+    }
+  ],
+  "collected": 183,
+  "passed": 183,
+  "skipped": 0,
+  "original_supervisor_interrupted": true
+}

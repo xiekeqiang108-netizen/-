@@ -1,0 +1,76 @@
+{
+  "build": "UDF-10.0.0-rc1-cumulative-25-R12B",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "collected": 682,
+  "passed": 277,
+  "failed": 0,
+  "skipped": 0,
+  "not_rerun": 405,
+  "extra_subtests_passed": 6,
+  "identity_match": true,
+  "full_suite_single_process": false,
+  "batches": {
+    "core": {
+      "passed": 100,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12b/core.xml"
+    },
+    "cumulative": {
+      "passed": 12,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12b/cumulative.xml"
+    },
+    "failure_learning": {
+      "passed": 34,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12b/failure_learning.xml"
+    },
+    "flow": {
+      "passed": 14,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12b/flow.xml"
+    },
+    "merge": {
+      "passed": 10,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12b/merge.xml"
+    },
+    "model_iteration": {
+      "passed": 23,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12b/model_iteration.xml"
+    },
+    "modular": {
+      "passed": 20,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12b/modular.xml"
+    },
+    "new_project": {
+      "passed": 16,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12b/new_project.xml"
+    },
+    "runner": {
+      "passed": 40,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12b/runner.xml"
+    },
+    "special": {
+      "passed": 8,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r12b/special.xml"
+    }
+  },
+  "timeout_combination_excluded": "R11D/R11E/R12 combined; split and passed",
+  "new_specialty": 8,
+  "python_compile_count": 295,
+  "javascript_syntax": true,
+  "actual_docker": false,
+  "actual_ollama": false,
+  "windows": false,
+  "browser_rerun": false,
+  "production_ready": false,
+  "independent_business_verified": false
+}

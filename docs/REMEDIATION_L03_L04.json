@@ -1,0 +1,17 @@
+{
+  "baseline": "10.0.0-rc1",
+  "id": "learning-integrity-L03-L04-01",
+  "files_sha256": {
+    "app/knowledge.py": "f56550e02a36d59c1aff5329454addd03406c72cc5066ee4361a02d56b4faa87",
+    "app/learning.py": "0a2ee74c9c7acf00d5e8e2adbf38458867567ca3d396f78a9c22190be311db05",
+    "app/feedback.py": "9f5c15bc285eef0e49344b8cfd99b542b1fa6ceb7c044707aada2299eebb5019",
+    "app/strategy.py": "f3a79e8e0dc7fbaee2fd0d605bdfac70df953ff533455bfa9157cde91107bb77",
+    "app/strategy_insights.py": "52f33eac83dbd573516493434d7fc58f9f3410b8018a0b92ab67bd47d2797ad8",
+    "tests/test_learning_integrity.py": "c4e7ea0d6efc357259e294faab02f330fd144682a7ad1f422ff3c42c2a824cf8"
+  },
+  "production_ready": false,
+  "issues": {
+    "L03": "implemented and regression tested; outstanding integration checks",
+    "L04": "partial; traceable paths tested; historical copies and concurrency outstanding"
+  }
+}

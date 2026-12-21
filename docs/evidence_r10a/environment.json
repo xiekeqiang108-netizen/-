@@ -1,0 +1,110 @@
+{
+  "checks": {
+    "python": "3.13.5",
+    "python_target": false,
+    "platform": "Linux",
+    "dependencies": [
+      {
+        "name": "fastapi",
+        "required": "<1,>=0.115",
+        "installed": "0.128.2",
+        "status": "ok"
+      },
+      {
+        "name": "uvicorn",
+        "required": "<1,>=0.30",
+        "installed": "0.48.0",
+        "status": "ok"
+      },
+      {
+        "name": "sqlalchemy",
+        "required": "<3,>=2.0",
+        "installed": "2.0.50",
+        "status": "ok"
+      },
+      {
+        "name": "pydantic",
+        "required": "<3,>=2.8",
+        "installed": "2.13.5",
+        "status": "ok"
+      },
+      {
+        "name": "httpx",
+        "required": "<1,>=0.27",
+        "installed": "0.28.1",
+        "status": "ok"
+      },
+      {
+        "name": "pytest",
+        "required": "<9,>=8",
+        "installed": "9.0.2",
+        "status": "version_mismatch"
+      },
+      {
+        "name": "ruff",
+        "required": "<1,>=0.6",
+        "installed": null,
+        "status": "missing"
+      },
+      {
+        "name": "psutil",
+        "required": "<8,>=6",
+        "installed": "7.2.2",
+        "status": "ok"
+      },
+      {
+        "name": "openpyxl",
+        "required": "<4,>=3.1",
+        "installed": "3.1.5",
+        "status": "ok"
+      },
+      {
+        "name": "packaging",
+        "required": "<27,>=24",
+        "installed": "25.0",
+        "status": "ok"
+      }
+    ],
+    "dependency_status": "failed",
+    "tools": {
+      "git": true,
+      "docker": false,
+      "ollama": false,
+      "nvidia-smi": false
+    },
+    "database": "new",
+    "port_8000_available": true,
+    "free_disk_bytes": 31596224512,
+    "resources": {
+      "memory_total_bytes": 6236819456,
+      "memory_available_bytes": 4910927872,
+      "cpu_logical": 5
+    },
+    "owner_password_configured": false,
+    "openai_key_configured": false,
+    "scheduler_enabled": false,
+    "local_model_enabled": false,
+    "docker_runner_enabled": false
+  },
+  "blockers": [
+    "python_3_12_required",
+    "dependencies_not_ready"
+  ],
+  "warnings": [
+    "docker_not_found",
+    "ollama_not_found",
+    "nvidia-smi_not_found",
+    "owner_password_required_at_start",
+    "office_memory_below_6_gib"
+  ],
+  "preflight_ok": false,
+  "production_ready": false,
+  "not_verified": [
+    "real_model",
+    "docker_execution",
+    "browser_login",
+    "windows_workflow",
+    "historical_upgrade",
+    "long_run"
+  ]
+}

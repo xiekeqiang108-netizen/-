@@ -1,0 +1,50 @@
+{
+  "version": "R11B",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "collected": 629,
+  "passed": 231,
+  "not_rerun": 398,
+  "failed_final_batches": 0,
+  "skipped_final_batches": 0,
+  "identity_matched": true,
+  "full_suite_passed_in_batches": false,
+  "subtests_terminal_reported": 6,
+  "new_specialty_passed": 11,
+  "groups": {
+    "core": {
+      "passed": 100,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11b/core.xml"
+    },
+    "env": {
+      "passed": 55,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11b/env.xml"
+    },
+    "modular": {
+      "passed": 11,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11b/modular.xml"
+    },
+    "r11": {
+      "passed": 16,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11b/r11.xml"
+    },
+    "repair": {
+      "passed": 49,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11b/repair.xml"
+    }
+  },
+  "real_loopback_test_server": true,
+  "real_ollama": false,
+  "real_docker": false,
+  "windows": false,
+  "browser": false,
+  "production_ready": false,
+  "python_compile_count": 282,
+  "javascript_syntax": true
+}

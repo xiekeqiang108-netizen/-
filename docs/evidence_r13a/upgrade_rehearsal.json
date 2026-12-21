@@ -1,0 +1,10 @@
+{
+  "baseline": "R12E",
+  "target": "R13A",
+  "environment": "Linux synthetic database",
+  "unauthenticated_status": 401,
+  "authenticated_original_project_found": true,
+  "backup_sha256_verified": true,
+  "original_database_sha256_unchanged": true,
+  "production_ready": false
+}

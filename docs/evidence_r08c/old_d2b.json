@@ -1,0 +1,16 @@
+{
+  "group": "old_d2b",
+  "exit_code": 0,
+  "seconds": 13.43,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_v100.py",
+    "tests/test_v97.py",
+    "tests/test_v98.py",
+    "tests/test_v99.py",
+    "--junitxml=docs/evidence_r08c/old_d2b.xml"
+  ]
+}

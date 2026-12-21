@@ -1,0 +1,23 @@
+{
+  "build": "R06B",
+  "base_sha256": "cb2ef9a09945a54535af0e268f86f4db060307c72657a6cc60faeac8c429c8d5",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "pytest": "9.0.2",
+    "sqlalchemy": "2.0.50",
+    "fastapi": "0.128.2"
+  },
+  "new_tests_passed": 6,
+  "focused_passed": 12,
+  "unique_passed": 172,
+  "subtests_reported": 6,
+  "collected": 450,
+  "not_rerun": 278,
+  "combined_duration_seconds": 23.76,
+  "full_suite_passed": false,
+  "compiled_python_files": 242,
+  "js_syntax": true,
+  "production_ready": false,
+  "policy": "read-only static impact; no model call or imported code execution"
+}

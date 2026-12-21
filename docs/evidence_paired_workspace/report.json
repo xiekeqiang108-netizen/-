@@ -1,0 +1,107 @@
+{
+  "collected": 235,
+  "passed": 235,
+  "seconds": 104.509,
+  "batches": [
+    {
+      "batch": 1,
+      "passed": 40,
+      "expected": 40,
+      "exit_code": 0,
+      "seconds": 8.704,
+      "verified": true
+    },
+    {
+      "batch": 2,
+      "passed": 26,
+      "expected": 26,
+      "exit_code": 0,
+      "seconds": 14.64,
+      "verified": true
+    },
+    {
+      "batch": 3,
+      "passed": 22,
+      "expected": 22,
+      "exit_code": 0,
+      "seconds": 3.886,
+      "verified": true
+    },
+    {
+      "batch": 4,
+      "passed": 11,
+      "expected": 11,
+      "exit_code": 0,
+      "seconds": 3.182,
+      "verified": true
+    },
+    {
+      "batch": 5,
+      "passed": 23,
+      "expected": 23,
+      "exit_code": 0,
+      "seconds": 4.734,
+      "verified": true
+    },
+    {
+      "batch": 6,
+      "passed": 23,
+      "expected": 23,
+      "exit_code": 0,
+      "seconds": 13.049,
+      "verified": true
+    },
+    {
+      "batch": 7,
+      "passed": 10,
+      "expected": 10,
+      "exit_code": 0,
+      "seconds": 17.866,
+      "verified": true
+    },
+    {
+      "batch": 8,
+      "passed": 17,
+      "expected": 17,
+      "exit_code": 0,
+      "seconds": 3.985,
+      "verified": true
+    },
+    {
+      "batch": 9,
+      "passed": 15,
+      "expected": 15,
+      "exit_code": 0,
+      "seconds": 11.591,
+      "verified": true
+    },
+    {
+      "batch": 10,
+      "passed": 20,
+      "expected": 20,
+      "exit_code": 0,
+      "seconds": 4.552,
+      "verified": true
+    },
+    {
+      "batch": 11,
+      "passed": 17,
+      "expected": 17,
+      "exit_code": 0,
+      "seconds": 11.82,
+      "verified": true
+    },
+    {
+      "batch": 12,
+      "passed": 11,
+      "expected": 11,
+      "exit_code": 0,
+      "seconds": 6.5,
+      "verified": true
+    }
+  ],
+  "scope": "12 separate subprocess batches, no real model, Windows or Docker",
+  "interruption": "Third batch first outer tool call timed out; independently rerun and verified",
+  "compileall": "passed",
+  "node_check": "passed"
+}

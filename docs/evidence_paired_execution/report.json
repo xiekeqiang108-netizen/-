@@ -1,0 +1,108 @@
+{
+  "collected": 241,
+  "passed": 241,
+  "batches": [
+    {
+      "batch": 1,
+      "passed": 38,
+      "expected": 38,
+      "exit_code": 0,
+      "seconds": 6.442,
+      "verified": true
+    },
+    {
+      "batch": 2,
+      "passed": 25,
+      "expected": 25,
+      "exit_code": 0,
+      "seconds": 17.927,
+      "verified": true
+    },
+    {
+      "batch": 3,
+      "passed": 29,
+      "expected": 29,
+      "exit_code": 0,
+      "seconds": 3.177,
+      "verified": true
+    },
+    {
+      "batch": 4,
+      "passed": 10,
+      "expected": 10,
+      "exit_code": 0,
+      "seconds": 3.63,
+      "verified": true
+    },
+    {
+      "batch": 5,
+      "passed": 21,
+      "expected": 21,
+      "exit_code": 0,
+      "seconds": 5.584,
+      "verified": true
+    },
+    {
+      "batch": 6,
+      "passed": 24,
+      "expected": 24,
+      "exit_code": 0,
+      "seconds": 12.757,
+      "verified": true
+    },
+    {
+      "batch": 7,
+      "passed": 12,
+      "expected": 12,
+      "exit_code": 0,
+      "seconds": 8.36,
+      "verified": true
+    },
+    {
+      "batch": 8,
+      "passed": 16,
+      "expected": 16,
+      "exit_code": 0,
+      "seconds": 14.127,
+      "verified": true
+    },
+    {
+      "batch": 9,
+      "passed": 15,
+      "expected": 15,
+      "exit_code": 0,
+      "seconds": 13.209,
+      "verified": true
+    },
+    {
+      "batch": 10,
+      "passed": 19,
+      "expected": 19,
+      "exit_code": 0,
+      "seconds": 5.419,
+      "verified": true
+    },
+    {
+      "batch": 11,
+      "passed": 16,
+      "expected": 16,
+      "exit_code": 0,
+      "seconds": 4.736,
+      "verified": true
+    },
+    {
+      "batch": 12,
+      "passed": 16,
+      "expected": 16,
+      "exit_code": 0,
+      "seconds": 16.652,
+      "verified": true
+    }
+  ],
+  "seconds": 112.02,
+  "special_passed": 17,
+  "added_tests": 4,
+  "docker_real": false,
+  "production_ready": false,
+  "interruption": "Batch 9 initial outer tool timeout; independently rerun successfully. Session-based runner not available, used bounded batches."
+}

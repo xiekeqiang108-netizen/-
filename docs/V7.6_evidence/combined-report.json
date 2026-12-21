@@ -1,0 +1,23 @@
+{
+  "status": "passed_in_batches",
+  "collected": 142,
+  "passed": 142,
+  "batches": [
+    {
+      "passed": 52,
+      "exit_code": 0,
+      "seconds": 9.45
+    },
+    {
+      "passed": 51,
+      "exit_code": 0,
+      "seconds": 9.93
+    },
+    {
+      "passed": 39,
+      "exit_code": 0,
+      "seconds": 20.32
+    }
+  ],
+  "note": "First two batches from prior run; remaining files rerun independently; no successful single-process full run claimed."
+}

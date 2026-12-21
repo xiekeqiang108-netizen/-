@@ -1,0 +1,27 @@
+{
+  "group": "06-4",
+  "files": [
+    "tests/test_v21.py"
+  ],
+  "exit_code": 0,
+  "seconds": 8.69,
+  "cases": [
+    {
+      "class": "tests.test_v21",
+      "name": "test_v21_stages_patch_without_modifying_live_project_and_validates",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v21",
+      "name": "test_v21_rejects_path_traversal_patch",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v21",
+      "name": "test_v21_rejects_non_code_file_types",
+      "passed": true
+    }
+  ],
+  "passed": 3,
+  "verified": true
+}

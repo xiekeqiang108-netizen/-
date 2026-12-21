@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="4" time="5.582" timestamp="2026-12-16T00:42:05.429391+00:00" hostname="94461c1f73a1"><testcase classname="tests.test_udf25_legacy_migration" name="test_legacy_migrate_preserves_source_backup_and_access" time="0.376" /><testcase classname="tests.test_udf25_legacy_migration" name="test_legacy_stale_approval_and_corruption_fail_closed" time="0.194" /><testcase classname="tests.test_udf25_legacy_migration" name="test_legacy_historical_binding_preserved_but_not_reenabled" time="0.293" /><testcase classname="tests.test_udf25_legacy_migration" name="test_legacy_atomic_rollback_and_existing_backup_not_overwritten" time="0.476"><failure message="TypeError: test_legacy_atomic_rollback_and_existing_backup_not_overwritten.&lt;locals&gt;.fail() takes 2 positional arguments but 3 were given">tmp_path = PosixPath('/tmp/pytest-of-root/pytest-43/test_legacy_atomic_rollback_an0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7ff98b80f020&gt;
+
+    def test_legacy_atomic_rollback_and_existing_backup_not_overwritten(tmp_path,monkeypatch):
+        file,pid,issue,path,raw,p=legacy(tmp_path,monkeypatch)
+        plan=migrate(file); before=file.read_bytes(); backup=tmp_path/'backup.db'; backup.write_bytes(b'keep')
+        with pytest.raises(FileExistsError): migrate(file,plan['approval'],backup)
+        assert backup.read_bytes()==b'keep' and count(pid)==0
+        def fail(session,ctx):
+            if any(isinstance(x,PrimarySnapshot) for x in session.new): raise RuntimeError('injected')
+        event.listen(Session,'before_flush',fail)
+        try:
+&gt;           with pytest.raises(RuntimeError,match='injected'): migrate(file,plan['approval'],tmp_path/'new-backup.db')
+                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_udf25_legacy_migration.py:83: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+app/udf25/legacy_migration.py:116: in migrate
+    db.commit()
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2034: in commit
+    trans.commit(_to_root=True)
+&lt;string&gt;:2: in commit
+    ???
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/state_changes.py:137: in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:1315: in commit
+    self._prepare_impl()
+&lt;string&gt;:2: in _prepare_impl
+    ???
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/state_changes.py:137: in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:1290: in _prepare_impl
+    self.session.flush()
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:4352: in flush
+    self._flush(objects)
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:4380: in _flush
+    self.dispatch.before_flush(self, flush_context, objects)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;sqlalchemy.event.attr._EmptyListener object at 0x7ff98b9f1100&gt;
+args = (&lt;sqlalchemy.orm.session.Session object at 0x7ff98bb3bf20&gt;, &lt;sqlalchemy.orm.unitofwork.UOWTransaction object at 0x7ff98b859de0&gt;, None)
+kw = {}
+fn = &lt;function test_legacy_atomic_rollback_and_existing_backup_not_overwritten.&lt;locals&gt;.fail at 0x7ff9996e4ae0&gt;
+
+    def __call__(self, *args: Any, **kw: Any) -&gt; None:
+        """Execute this event."""
+    
+        for fn in self.parent_listeners:
+&gt;           fn(*args, **kw)
+E           TypeError: test_legacy_atomic_rollback_and_existing_backup_not_overwritten.&lt;locals&gt;.fail() takes 2 positional arguments but 3 were given
+
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/event/attr.py:388: TypeError</failure></testcase></testsuite></testsuites>

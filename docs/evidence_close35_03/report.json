@@ -1,0 +1,55 @@
+{
+  "baseline": "R13B",
+  "previous_patch": "close35-02",
+  "previous_zip_sha256": "27d01fbb7033f58711f088890af16479b6a5c5dfbe629d66b1e306508f68681e",
+  "scope": "D04 only; no feature release",
+  "production_ready": false,
+  "closed": 0,
+  "open": 35,
+  "collected": 726,
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "plugin_autoload_disabled": true,
+    "windows_verified": false
+  },
+  "collection": {
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 5.29,
+    "log": "collect.txt",
+    "cleanup_scope": "linux_original_process_group",
+    "cleanup_confirmed": true,
+    "live_group_detected": false,
+    "scratch_removed": true,
+    "retained_scratch": null
+  },
+  "full_run": {
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 190.399,
+    "log": "full.log",
+    "cleanup_scope": "linux_original_process_group",
+    "cleanup_confirmed": true,
+    "live_group_detected": false,
+    "scratch_removed": true,
+    "retained_scratch": null
+  },
+  "supervisor_specialty": {
+    "passed": 5,
+    "file": "supervisor.xml"
+  },
+  "issues": {
+    "D04": "Linux original process group and isolated temporary directory handling; Windows tree cleanup and escaped sessions unverified; original issue remains open."
+  },
+  "xml": {
+    "cases": 726,
+    "passed": 726,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "identity_match": true
+  },
+  "full_verified_passed": 726
+}

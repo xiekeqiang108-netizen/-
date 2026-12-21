@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="10" time="2.424" timestamp="2026-12-17T14:30:53.929446+00:00" hostname="a900d236f625"><testcase classname="tests.test_close35_d02_switch" name="test_round_trip_real_trusted_code_and_database" time="0.300" /><testcase classname="tests.test_close35_d02_switch" name="test_wrong_preparation_approval" time="0.156" /><testcase classname="tests.test_close35_d02_switch" name="test_wrong_and_stale_switch_approval" time="0.190" /><testcase classname="tests.test_close35_d02_switch" name="test_corrupt_backup_denied" time="0.096" /><testcase classname="tests.test_close35_d02_switch" name="test_schema_change_denied" time="0.128" /><testcase classname="tests.test_close35_d02_switch" name="test_interruption_before_replace" time="0.189" /><testcase classname="tests.test_close35_d02_switch" name="test_interruption_after_replace" time="0.168" /><testcase classname="tests.test_close35_d02_switch" name="test_partial_prepare_not_ready" time="0.151"><failure message="TypeError: test_partial_prepare_not_ready.&lt;locals&gt;.fail() got an unexpected keyword argument 'follow_symlinks'">workspace = (PosixPath('/tmp/pytest-of-root/pytest-12/test_partial_prepare_not_ready0/old'), PosixPath('/tmp/pytest-of-root/pytest...dd45dd9087ded154ec9f957f9c75f607f4df8a8ca0136907'), '0e9f9ad895048cc5005057f852cb48a5c840b328512ec6e87066819afb35ce87')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f36cd3c8320&gt;
+
+    def test_partial_prepare_not_ready(workspace,monkeypatch):
+        _,db,args,approval=workspace; before=db.read_bytes()
+        def fail(*a): raise OSError('injected copy failure')
+        monkeypatch.setattr(sw.shutil,'copyfile',fail)
+&gt;       with pytest.raises(OSError,match='injected'): sw.prepare(*args,approval)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_close35_d02_switch.py:100: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+app/recovery_switch.py:99: in prepare
+    shutil.copytree(src/code_name, slot/'code')
+/usr/lib/python3.13/shutil.py:593: in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+/usr/lib/python3.13/shutil.py:533: in _copytree
+    copy_function(srcobj, dstname)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+src = &lt;DirEntry 'app.py'&gt;
+dst = '/tmp/pytest-of-root/pytest-12/test_partial_prepare_not_ready0/switch/old/code/app.py'
+
+    def copy2(src, dst, *, follow_symlinks=True):
+        """Copy data and metadata. Return the file's destination.
+    
+        Metadata is copied with copystat(). Please see the copystat function
+        for more information.
+    
+        The destination may be a directory.
+    
+        If follow_symlinks is false, symlinks won't be followed. This
+        resembles GNU's "cp -P src dst".
+        """
+        if os.path.isdir(dst):
+            dst = os.path.join(dst, os.path.basename(src))
+    
+        if hasattr(_winapi, "CopyFile2"):
+            src_ = os.fsdecode(src)
+            dst_ = os.fsdecode(dst)
+            flags = _winapi.COPY_FILE_ALLOW_DECRYPTED_DESTINATION # for compat
+            if not follow_symlinks:
+                flags |= _winapi.COPY_FILE_COPY_SYMLINK
+            try:
+                _winapi.CopyFile2(src_, dst_, flags)
+                return dst
+            except OSError as exc:
+                if (exc.winerror == _winapi.ERROR_PRIVILEGE_NOT_HELD
+                    and not follow_symlinks):
+                    # Likely encountered a symlink we aren't allowed to create.
+                    # Fall back on the old code
+                    pass
+                elif exc.winerror == _winapi.ERROR_ACCESS_DENIED:
+                    # Possibly encountered a hidden or readonly file we can't
+                    # overwrite. Fall back on old code
+                    pass
+                else:
+                    raise
+    
+&gt;       copyfile(src, dst, follow_symlinks=follow_symlinks)
+E       TypeError: test_partial_prepare_not_ready.&lt;locals&gt;.fail() got an unexpected keyword argument 'follow_symlinks'
+
+/usr/lib/python3.13/shutil.py:468: TypeError</failure></testcase><testcase classname="tests.test_close35_d02_switch" name="test_missing_history_denied" time="0.157" /><testcase classname="tests.test_close35_d02_switch" name="test_active_sidecar_denied" time="0.242" /></testsuite></testsuites>

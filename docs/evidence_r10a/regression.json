@@ -1,0 +1,75 @@
+{
+  "version": "R10A",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "collected": 565,
+  "unique_passed": 167,
+  "new_tests_passed": 12,
+  "subtests_passed_stdout": 6,
+  "failed": 0,
+  "skipped": 0,
+  "not_rerun": 398,
+  "tested_identity_matched": true,
+  "batches": {
+    "core": {
+      "passed": 20,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10a/core.xml"
+    },
+    "flow": {
+      "passed": 30,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10a/flow.xml"
+    },
+    "base": {
+      "passed": 103,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10a/base.xml"
+    },
+    "legacy": {
+      "passed": 14,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10a/legacy.xml"
+    }
+  },
+  "python_compile_files": 269,
+  "javascript_syntax": true,
+  "strict_preflight_exit": 1,
+  "strict_preflight_blockers": [
+    "python_3_12_required",
+    "dependencies_not_ready"
+  ],
+  "http_smoke": [
+    {
+      "run": 1,
+      "unauthenticated_status": 401,
+      "authenticated_status": 200,
+      "health": {
+        "status": "ok",
+        "version": "10.0.0-rc1"
+      },
+      "snapshots": 0
+    },
+    {
+      "run": 2,
+      "unauthenticated_status": 401,
+      "authenticated_status": 200,
+      "health": {
+        "status": "ok",
+        "version": "10.0.0-rc1"
+      },
+      "snapshots": 1
+    }
+  ],
+  "http_real_linux": true,
+  "windows_verified": false,
+  "powershell_executed": false,
+  "actual_pip_install_tested": false,
+  "docker_verified": false,
+  "ollama_verified": false,
+  "production_ready": false,
+  "original_issues": 35,
+  "fully_closed": 0,
+  "notes": "Current 167 tests only, no carry-forward. Linux HTTP smoke was executed with temporary runtime before installer-only changes; app.serve unchanged thereafter. pytest 9.0.2 and Python 3.13.5 outside intended range; Ruff missing. No actual pip install, browser login or Windows workflow."
+}

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="3" time="5.639" timestamp="2026-12-16T00:41:50.262361+00:00" hostname="94461c1f73a1"><testcase classname="tests.test_v60" name="test_readiness_is_authenticated_and_not_production" time="0.184" /><testcase classname="tests.test_v60" name="test_legacy_task_migration_twice" time="0.153"><failure message="subprocess.CalledProcessError: Command '['/usr/bin/python3', '-c', 'from app.migrations import run_forward_migrations; run_forward_migrations()']' returned non-zero exit status 1.">tmp_path = PosixPath('/tmp/pytest-of-root/pytest-38/test_legacy_task_migration_twi0')
+
+    def test_legacy_task_migration_twice(tmp_path):
+        data = tmp_path / 'data'; data.mkdir()
+        path = data / 'udf.db'
+        with sqlite3.connect(path) as db:
+            db.execute('CREATE TABLE tasks (id INTEGER PRIMARY KEY, title TEXT)')
+            db.execute("INSERT INTO tasks VALUES (1, 'legacy task')")
+        env = dict(os.environ, UDF_RUNTIME_ROOT=str(tmp_path))
+        for _ in range(2):
+&gt;           subprocess.run([sys.executable, '-c', 'from app.migrations import run_forward_migrations; run_forward_migrations()'], cwd=Path(__file__).resolve().parents[1], env=env, check=True, timeout=30)
+
+tests/test_v60.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = 30, check = True
+popenargs = (['/usr/bin/python3', '-c', 'from app.migrations import run_forward_migrations; run_forward_migrations()'],)
+kwargs = {'cwd': PosixPath('/mnt/data/r03_build/UDF_V10_RC1_累计整合25'), 'env': {'ACE_TOOLS_FEATURE_SET': 'chatgpt-applied', 'ALL_PROXY': '', 'BIN_APPLY_PATCH': '/opt/apply_patch/bin', 'CDP_PORT': '9222', ...}}
+process = &lt;Popen: returncode: 1 args: ['/usr/bin/python3', '-c', 'from app.migrations ...&gt;
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output &amp; stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+&gt;               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/bin/python3', '-c', 'from app.migrations import run_forward_migrations; run_forward_migrations()']' returned non-zero exit status 1.
+
+/usr/lib/python3.13/subprocess.py:577: CalledProcessError</failure></testcase><testcase classname="tests.test_v61" name="test_listing_release_chain" time="1.587"><failure message="AssertionError: {'detail': 'Inspect failure before authorizing existing repair endpoint', 'manual_approval_required': True, 'proposal_id': 1, 'state': 'test_failed'}&#10;assert 'test_failed' == 'awaiting_approval'&#10;  &#10;  - awaiting_approval&#10;  + test_failed">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f06742969e0&gt;
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-38/test_listing_release_chain0')
+
+    def test_listing_release_chain(monkeypatch, tmp_path):
+        p, profile = project_and_profile()
+        pid = p['id']
+        root = main.ROOT / 'projects' / p['slug']
+        root.mkdir(parents=True, exist_ok=True)
+        from app.bootstrap import initialize
+        from app.delivery import git
+        import subprocess, sys, os, zipfile
+        from app.release import export, verify
+        from app.db import DB_PATH
+        from app.version_checkpoint import create, rehearse
+        initialize(root)
+        source = root / 'listing.py'
+        source.write_text('def valid_title(title):\n    return bool(title)\n', encoding='utf-8')
+        (root/'tests/test_listing.py').write_text('from listing import valid_title\ndef test_title():\n    assert valid_title("a"*68) and not valid_title("a"*69) and not valid_title("  ")\n', encoding='utf-8')
+        git(root,'add','.'); git(root,'commit','-m','Trusted fixture')
+        patch = 'diff --git a/listing.py b/listing.py\n--- a/listing.py\n+++ b/listing.py\n@@ -1,2 +1,2 @@\n def valid_title(title):\n-    return bool(title)\n+    return bool(title.strip()) and len(title) &lt;= 68\n'
+        answers = dict(goal='Validate listing titles', users='Owner only', scope='Title validation only; no publishing', data='Synthetic title text', security='Local only', failure='Reject invalid titles', deployment='Python', acceptance='Reject blank or over 68 characters', model_policy='Mock only')
+        url = f'/api/v33/projects/{pid}/interviews'
+        def post(path, data=None):
+            r = client.post(path, json=data) if data is not None else client.post(path)
+            assert r.status_code == 200, r.text
+            return r.json()
+        req = post(url, dict(project_type='ai', brief='Listing title validator', answers=answers))
+        post(f"{url}/{req['id']}/decision", dict(fingerprint=req['fingerprint'], approved=True))
+        started = post(f'/api/v40/projects/{pid}/workflows', dict(title='Listing validator', interview_id=req['id'], fingerprint=req['fingerprint']))
+        wid = started['workflow_id']
+        w = client.get(f'/api/projects/{pid}/v2/workflows').json()[0]
+        assert w['workflow']['id'] == wid
+        drafts = [dict(requirements=['Reject blank or long titles'], questions=[]), dict(modules=['listing.py'], interfaces=['valid_title']), dict(tasks=['Change validator'], acceptance=['68 character limit']), dict(patch=patch), dict(test_plan=['Boundary and blank title']), dict(blockers=[], recommendations=[])]
+        for step, draft in zip(w['steps'], drafts):
+            async def mock(*args): return json.dumps(dict(summary='Fixture draft', risks=[], **draft))
+            monkeypatch.setattr(main, '_call_ai', mock)
+            sid = step['id']
+            post(f'/api/v2/workflows/{wid}/steps/{sid}/run', dict(profile_id=profile))
+            h = client.get(f'/api/v32/workflows/{wid}/handoffs').json()[-1]
+            if h['state']=='pending':
+                post(f'/api/v32/workflows/{wid}/handoffs/{sid}/decision', dict(fingerprint=h['fingerprint'], approved=True))
+        bridge = f'/api/v34/projects/{pid}/workflows/{wid}'
+        preview = client.get(bridge+'/proposal-preview')
+        assert preview.status_code==200, preview.text
+        assert preview.json()['test_evidence'] is False
+        # Replace ONLY the Docker command in this test with a real local pytest run.
+        # The patch and tests are hardcoded trusted fixtures; never use this for AI code.
+        monkeypatch.setattr(main, '_docker_test_command', lambda workspace: [sys.executable,'-B','-m','pytest','-q','-p','no:cacheprovider'])
+        result = post(f'/api/v43/projects/{pid}/workflows/{wid}/validation', dict(fingerprint=preview.json()['fingerprint']))
+&gt;       assert result['state']=='awaiting_approval', result
+E       AssertionError: {'detail': 'Inspect failure before authorizing existing repair endpoint', 'manual_approval_required': True, 'proposal_id': 1, 'state': 'test_failed'}
+E       assert 'test_failed' == 'awaiting_approval'
+E         
+E         - awaiting_approval
+E         + test_failed
+
+tests/test_v61.py:53: AssertionError</failure></testcase></testsuite></testsuites>

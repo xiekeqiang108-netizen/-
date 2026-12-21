@@ -1,0 +1,28 @@
+{
+  "platform": "Linux",
+  "python": "3.12.16",
+  "code": "126fb0e5da5a7e93703cf2c528c388316866be46e86802e4fecc13dec0a45812",
+  "build": "UDF-R13B-close35-20-workflow",
+  "verified": true,
+  "unchanged": true,
+  "groups": {
+    "status": "passed",
+    "collected": 1081,
+    "passed": 1081,
+    "skipped": 0,
+    "batches": 10,
+    "inventory_ok": true,
+    "inventory": "f1cb6b1fa45cbeabd48c60d3848c49bddacb63b85cf1fdeb2e53e457065de1b7",
+    "evidence": "ebebe0cd918de092ddaee359ec8e7a970c3a1cc361162e7d9703fcd3a33c2caa"
+  },
+  "whole": {
+    "status": "passed",
+    "collected": 1081,
+    "passed": 1081,
+    "skipped": 0,
+    "batches": 1,
+    "inventory_ok": true,
+    "inventory": "f1cb6b1fa45cbeabd48c60d3848c49bddacb63b85cf1fdeb2e53e457065de1b7",
+    "evidence": "a77b0139bed51d575f53c5942dd0603c5329595ed49ea5cd7fbc79ea71d96ac2"
+  }
+}

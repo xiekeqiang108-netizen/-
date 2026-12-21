@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="5" time="7.011" timestamp="2026-12-16T00:42:01.335674+00:00" hostname="94461c1f73a1"><testcase classname="tests.test_v93" name="test_source_context_real_workflow" time="1.714" /><testcase classname="tests.test_v93" name="test_source_path_and_secret_guard" time="0.013" /><testcase classname="tests.test_v94" name="test_real_fixture_repair_review_and_retest" time="0.994"><failure message="AssertionError: {'child_id': 2, 'id': 1, 'number': 1, 'parent_id': 1, ...}&#10;assert 'failed' == 'passed'&#10;  &#10;  - passed&#10;  + failed">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7fd66c0b3360&gt;
+
+    def test_real_fixture_repair_review_and_retest(monkeypatch):
+        pid,author,root,rid,base,patch=fixture(monkeypatch)
+        _,reviewer=project_and_profile()
+        with SessionLocal() as db:
+            db.get(AIProfile,reviewer).model='independent-v94'; db.commit()
+        original=manifest(root)
+        async def fix(*args): return json.dumps(dict(analysis='Add title length bound',patch_text=patch('bool(title.strip()) and len(title)&lt;=68')))
+        monkeypatch.setattr(api,'_call_ai',fix)
+        result=client.post(f'{base}/{rid}/repair',json=dict(approved=True,profile_id=author,max_attempts=1))
+        assert result.status_code==200, result.text
+&gt;       a=result.json()['attempts'][0]; assert a['status']=='passed',a
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: {'child_id': 2, 'id': 1, 'number': 1, 'parent_id': 1, ...}
+E       assert 'failed' == 'passed'
+E         
+E         - passed
+E         + failed
+
+tests/test_v94.py:43: AssertionError</failure></testcase><testcase classname="tests.test_v94" name="test_stale_failure_during_model_call" time="0.580" /><testcase classname="tests.test_v94" name="test_new_runner_failure_blocks_old_passing_evidence" time="0.464"><failure message="assert 1 == 0">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7fd66d2c7350&gt;
+
+    def test_new_runner_failure_blocks_old_passing_evidence(monkeypatch):
+        pid,author,root,rid,base,patch=fixture(monkeypatch)
+        r=client.post(base,json=dict(title='Correct',summary='',patch_text=patch('bool(title.strip()) and len(title)&lt;=68')))
+        url=f'{base}/{r.json()["id"]}'
+        assert client.post(url+'/stage').status_code==200
+&gt;       assert client.post(url+'/run-tests').json()['test_run']['exit_code']==0
+E       assert 1 == 0
+
+tests/test_v94.py:75: AssertionError</failure></testcase></testsuite></testsuites>

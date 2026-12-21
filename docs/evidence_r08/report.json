@@ -1,0 +1,53 @@
+{
+  "build": "R08",
+  "base_sha256": "bbb8eac36a876fbd2e188991e6a95822fb8a95c3b258d86d41111274882ff6d8",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "pytest": "9.0.2"
+  },
+  "groups": {
+    "linked": {
+      "passed": 36,
+      "subtests": 0,
+      "seconds": 12.113,
+      "xml_identity_matched": true
+    },
+    "model": {
+      "passed": 35,
+      "subtests": 0,
+      "seconds": 7.94,
+      "xml_identity_matched": true
+    },
+    "core": {
+      "passed": 100,
+      "subtests": 6,
+      "seconds": 7.777,
+      "xml_identity_matched": true
+    },
+    "import": {
+      "passed": 43,
+      "subtests": 0,
+      "seconds": 7.17,
+      "xml_identity_matched": true
+    },
+    "extra": {
+      "passed": 5,
+      "subtests": 0,
+      "seconds": 2.16,
+      "xml_identity_matched": true
+    }
+  },
+  "unique_passed": 219,
+  "subtests": 6,
+  "collected": 509,
+  "not_rerun": 290,
+  "new_tests_passed": 12,
+  "full_suite_passed": false,
+  "compiled_python_files": 255,
+  "javascript_syntax_checked": true,
+  "real_docker_execution": false,
+  "real_model_inference": false,
+  "windows_verified": false,
+  "production_ready": false
+}

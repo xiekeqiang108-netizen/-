@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "windows": false,
+    "python": "3.13.5",
+    "python_target": false,
+    "git": true,
+    "docker_cli": false,
+    "docker_engine": "not_requested",
+    "local_model_catalog": "not_requested",
+    "database": "missing",
+    "free_disk_bytes": 30593720320,
+    "dependencies": {
+      "fastapi": "0.128.2",
+      "uvicorn": "0.48.0",
+      "sqlalchemy": "2.0.50",
+      "pydantic": "2.13.5",
+      "httpx": "0.28.1",
+      "pytest": "9.0.2",
+      "psutil": "7.2.2"
+    },
+    "resources": {
+      "cpu_percent": 0.0,
+      "memory_available_bytes": 4824215552
+    },
+    "gpu_query": "unavailable"
+  },
+  "production_ready": false,
+  "pending": [
+    "windows_workflow",
+    "model_generation",
+    "docker_isolated_execution",
+    "scheduler_lifecycle",
+    "browser",
+    "historical_database_upgrade",
+    "long_run",
+    "security_review"
+  ],
+  "release": "8.1.0",
+  "regression": "not_requested"
+}

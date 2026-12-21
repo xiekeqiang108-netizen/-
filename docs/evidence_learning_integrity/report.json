@@ -1,0 +1,222 @@
+{
+  "status": "passed",
+  "baseline": "10.0.0-rc1",
+  "remediation": "learning-integrity-L03-L04-01",
+  "collected": 204,
+  "passed": 204,
+  "failed": 0,
+  "skipped": 0,
+  "batches": [
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 13.634,
+      "log": "batch-01.log",
+      "expected": 26,
+      "passed": 26,
+      "identity": true,
+      "files": [
+        "tests/test_api.py",
+        "tests/test_learning_integrity.py",
+        "tests/test_test_supervisor.py",
+        "tests/test_v100.py",
+        "tests/test_v11.py",
+        "tests/test_v15.py",
+        "tests/test_v20.py",
+        "tests/test_v21.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.671,
+      "log": "batch-02.log",
+      "expected": 29,
+      "passed": 29,
+      "identity": true,
+      "files": [
+        "tests/test_v22.py",
+        "tests/test_v23.py",
+        "tests/test_v24.py",
+        "tests/test_v25.py",
+        "tests/test_v26.py",
+        "tests/test_v27.py",
+        "tests/test_v28.py",
+        "tests/test_v29.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.573,
+      "log": "batch-03.log",
+      "expected": 10,
+      "passed": 10,
+      "identity": true,
+      "files": [
+        "tests/test_v30.py",
+        "tests/test_v31.py",
+        "tests/test_v311.py",
+        "tests/test_v32.py",
+        "tests/test_v33.py",
+        "tests/test_v34.py",
+        "tests/test_v35.py",
+        "tests/test_v36.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.684,
+      "log": "batch-04.log",
+      "expected": 21,
+      "passed": 21,
+      "identity": true,
+      "files": [
+        "tests/test_v37.py",
+        "tests/test_v38.py",
+        "tests/test_v39.py",
+        "tests/test_v40.py",
+        "tests/test_v41.py",
+        "tests/test_v42.py",
+        "tests/test_v43.py",
+        "tests/test_v44.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.139,
+      "log": "batch-05.log",
+      "expected": 24,
+      "passed": 24,
+      "identity": true,
+      "files": [
+        "tests/test_v45.py",
+        "tests/test_v46.py",
+        "tests/test_v47.py",
+        "tests/test_v48.py",
+        "tests/test_v49.py",
+        "tests/test_v50.py",
+        "tests/test_v51.py",
+        "tests/test_v52.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 6.392,
+      "log": "batch-06.log",
+      "expected": 12,
+      "passed": 12,
+      "identity": true,
+      "files": [
+        "tests/test_v53.py",
+        "tests/test_v54.py",
+        "tests/test_v55.py",
+        "tests/test_v56.py",
+        "tests/test_v57.py",
+        "tests/test_v58.py",
+        "tests/test_v59.py",
+        "tests/test_v60.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 9.825,
+      "log": "batch-07.log",
+      "expected": 16,
+      "passed": 16,
+      "identity": true,
+      "files": [
+        "tests/test_v61.py",
+        "tests/test_v62.py",
+        "tests/test_v63.py",
+        "tests/test_v64.py",
+        "tests/test_v65.py",
+        "tests/test_v66.py",
+        "tests/test_v67.py",
+        "tests/test_v68.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 9.556,
+      "log": "batch-08.log",
+      "expected": 15,
+      "passed": 15,
+      "identity": true,
+      "files": [
+        "tests/test_v69.py",
+        "tests/test_v70.py",
+        "tests/test_v71.py",
+        "tests/test_v72.py",
+        "tests/test_v73.py",
+        "tests/test_v74.py",
+        "tests/test_v75.py",
+        "tests/test_v76.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.478,
+      "log": "batch-09.log",
+      "expected": 19,
+      "passed": 19,
+      "identity": true,
+      "files": [
+        "tests/test_v77.py",
+        "tests/test_v78.py",
+        "tests/test_v79.py",
+        "tests/test_v80.py",
+        "tests/test_v81.py",
+        "tests/test_v82.py",
+        "tests/test_v83.py",
+        "tests/test_v84.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.73,
+      "log": "batch-10.log",
+      "expected": 16,
+      "passed": 16,
+      "identity": true,
+      "files": [
+        "tests/test_v85.py",
+        "tests/test_v86.py",
+        "tests/test_v87.py",
+        "tests/test_v88.py",
+        "tests/test_v89.py",
+        "tests/test_v90.py",
+        "tests/test_v91.py",
+        "tests/test_v92.py"
+      ]
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 11.642,
+      "log": "batch-11.log",
+      "expected": 16,
+      "passed": 16,
+      "identity": true,
+      "files": [
+        "tests/test_v93.py",
+        "tests/test_v94.py",
+        "tests/test_v95.py",
+        "tests/test_v96.py",
+        "tests/test_v97.py",
+        "tests/test_v98.py",
+        "tests/test_v99.py"
+      ]
+    }
+  ],
+  "seconds": 77.324,
+  "reproduction_before": "5 failed (see log)",
+  "environment": "development container; synthetic runner metadata; no live model or Docker"
+}

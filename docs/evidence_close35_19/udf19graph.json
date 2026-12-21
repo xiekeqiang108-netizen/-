@@ -1,0 +1,50 @@
+{
+  "networkx": "3.6.1",
+  "current": {
+    "modules": 47,
+    "edges": 185,
+    "groups": [
+      [
+        "authorization",
+        "business_oracle",
+        "cumulative_repair",
+        "cumulative_test",
+        "failure_repair",
+        "independent_acceptance",
+        "integration_review",
+        "isolated_runner",
+        "iteration",
+        "local_repair_model",
+        "modular_generation",
+        "new_project_draft",
+        "new_project_model",
+        "primary_workspace",
+        "remediation_control",
+        "remediation_learning",
+        "repair_draft",
+        "review_experience",
+        "review_knowledge",
+        "revision_merge",
+        "router",
+        "run_diagnostics",
+        "run_stop"
+      ]
+    ],
+    "incoming": {
+      "local_repair_model": [
+        "model_center",
+        "modular_generation",
+        "new_project_model"
+      ],
+      "iteration": [
+        "cumulative_repair",
+        "guided_progress",
+        "local_repair_model"
+      ],
+      "primary_workspace": [
+        "router"
+      ]
+    }
+  },
+  "synthetic_matches": 100
+}

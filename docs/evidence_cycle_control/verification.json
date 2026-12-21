@@ -1,0 +1,11 @@
+{
+  "collected": 276,
+  "passed": 276,
+  "batches": 13,
+  "supervisor_exit_code": 0,
+  "identity_verified": true,
+  "seconds": 103.111,
+  "compile_ok": true,
+  "javascript_syntax_ok": true,
+  "production_ready": false
+}

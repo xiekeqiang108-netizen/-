@@ -1,0 +1,11 @@
+{
+  "tables": 88,
+  "migration_rehearsed": true,
+  "backup_restored": true,
+  "safety_copy_checked": true,
+  "old_database_unchanged": true,
+  "fixture": "20G AliasDemo synthetic",
+  "browser": "Linux Chromium",
+  "restored_symbol_analysis": true,
+  "startup_snapshot_verified": true
+}

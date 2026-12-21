@@ -1,0 +1,21 @@
+{
+  "group": "model_workspace",
+  "exit_code": 0,
+  "seconds": 20.253,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_udf25_authorization.py",
+    "tests/test_udf25_legacy_migration.py",
+    "tests/test_udf25_r05.py",
+    "tests/test_udf25_r06.py",
+    "tests/test_udf25_r06b.py",
+    "tests/test_udf25_r06c.py",
+    "tests/test_udf25_r06d.py",
+    "tests/test_udf25_r06e.py",
+    "tests/test_udf25_workspace_api.py",
+    "--junitxml=docs/evidence_r08c/model_workspace.xml"
+  ]
+}

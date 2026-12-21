@@ -1,0 +1,60 @@
+--- V23/app/baseline.py
++++ V24/app/baseline.py
+@@ -19,8 +19,11 @@
+     fingerprint:str
+     title:str=Field(min_length=2,max_length=200)
+ 
+ def verify(db,wid):
++    from .import_issues import require_development
++    workflow = db.get(WorkflowRun,wid)
++    if workflow is not None: require_development(db,workflow.project_id)
+     binding=db.get(BaselineRun,wid)
+     if not binding: return
+     run=db.get(WorkflowRun,wid)
+     req=db.get(Interview,binding.interview_id)
+@@ -28,8 +31,10 @@
+         raise HTTPException(409,'Invalid requirement baseline')
+ 
+ @router.post('/workflows')
+ def start(pid:int,p:Start,db:Session=Depends(get_db)):
++    from .import_issues import require_development
++    require_development(db,pid)
+     from .main import ensure_v20_roles
+     req=lookup(db,pid,p.interview_id)
+     if req.state!='approved' or req.fingerprint!=p.fingerprint or hash_body(req.body)!=p.fingerprint or report(json.loads(req.body)):
+         raise HTTPException(409,'Approved complete baseline required')
+--- V23/app/main.py
++++ V24/app/main.py
+@@ -72,8 +72,9 @@
+ from .draft_recovery import DraftCheckpoint
+ from .project_import import router as project_import_router
+ from .import_issues import router as import_issues_router, require_development
+ from .import_issue_review import router as import_issue_review_router
++from .import_tasks import router as import_tasks_router
+ from .import_architecture import router as import_architecture_router
+ from .import_architecture_issues import router as architecture_issues_router
+ Base.metadata.create_all(bind=engine)
+ run_forward_migrations()
+@@ -102,8 +103,9 @@
+ app.include_router(project_inspection_router)
+ app.include_router(project_import_router)
+ app.include_router(import_issues_router)
+ app.include_router(import_issue_review_router)
++app.include_router(import_tasks_router)
+ app.include_router(import_architecture_router)
+ app.include_router(architecture_issues_router)
+ app.include_router(members_router)
+ app.include_router(knowledge_router)
+--- V23/app/static/workbench.js
++++ V24/app/static/workbench.js
+@@ -24,8 +24,10 @@
+   button(root,'预览架构补充台账',async()=>{const path='/project-inspection/projects/'+pid()+'/architecture-issues';const x=await api(path+'-preview');imported.replaceChildren();el('p','只登记循环依赖和歧义导入线索；不会覆盖原台账或执行代码。',imported);show(imported,x);button(imported,'批准登记架构线索',async()=>{if(confirm('确认登记待复核架构线索？'))show(imported,await api(path,'POST',{fingerprint:x.approval_fingerprint}))})});
+   button(root,'查询架构补充台账',async()=>{imported.replaceChildren();show(imported,await api('/project-inspection/projects/'+pid()+'/architecture-issues'))});
+   button(root,'查询已保存整改台账',async()=>{imported.replaceChildren();show(imported,await api('/project-inspection/projects/'+pid()+'/issues'))});
+   button(root,'逐条复核整改问题',async()=>{const p=pid(),path='/project-inspection/projects/'+p+'/issue-reviews';const x=await api(path);imported.replaceChildren();el('p','复核仅记录人工判断及验收条件，不会关闭问题或执行研发。',imported);for(const row of x.issues){const a=el('article',`${row.issue.code} · ${row.issue.path||'项目级'} · ${row.issue.line||'-'} · ${row.status}`,imported);show(a,row);const decision=field(a,'复核决定','select');for(const [v,t] of Object.entries({confirmed:'确认问题',dismissed:'标记误报或不适用',needs_review:'重新待复核'}))el('option',t,decision).value=v;const priority=field(a,'优先级','select');for(const v of ['P0','P1','P2','P3'])el('option',v,priority).value=v;const rationale=field(a,'复核理由','textarea'),acceptance=field(a,'验收条件（确认问题必填）','textarea');const preview=el('div','',a);button(a,'预览复核决定',async()=>{const body={decision:decision.value,priority:decision.value==='confirmed'?priority.value:null,rationale:rationale.value,acceptance:decision.value==='confirmed'?acceptance.value:''};const target=path+'/'+row.issue.issue_id;const plan=await api(target+'/preview','POST',body);preview.replaceChildren();show(preview,plan);button(preview,'批准保存复核',async()=>{if(!confirm('确认保存人工复核？不执行代码。'))return;const saved=await api(target,'POST',{...body,fingerprint:plan.approval_fingerprint});preview.replaceChildren();show(preview,saved);el('p','已保存，请重新查询最新复核记录。',preview)})})}});
++  button(root,'登记已确认问题的整改任务',async()=>{const p=pid(),base='/project-inspection/projects/'+p;const x=await api(base+'/issue-reviews');imported.replaceChildren();el('p','任务仅为已批准的整改规格，不开放执行。',imported);for(const row of x.issues.filter(r=>r.status==='confirmed')){const a=el('article',row.issue.code+' · '+(row.issue.path||'项目级'),imported);const path=base+'/remediation-tasks/'+row.issue.issue_id;button(a,'预览整改任务',async()=>{const plan=await api(path+'/preview');show(a,plan);button(a,'批准登记任务',async()=>{if(confirm('确认登记任务规格？不会执行代码。'))show(a,await api(path,'POST',{fingerprint:plan.approval_fingerprint}))})})}});
++  button(root,'查询整改任务及有效状态',async()=>{imported.replaceChildren();show(imported,await api('/project-inspection/projects/'+pid()+'/remediation-tasks'))});
+   const labels={TODO_COMMENT_REVIEW:'待办注释需复核',EMPTY_FUNCTION_REVIEW:'疑似空实现',EMPTY_TEST_REVIEW:'疑似空测试',NOT_IMPLEMENTED_REVIEW:'未实现异常需复核',COMMENT_SCAN_INCOMPLETE:'注释扫描不完整',SENSITIVE_PATH:'疑似敏感文件（已跳过）',POSSIBLE_SENSITIVE_CONTENT:'疑似敏感文本',PYTHON_PARSE_ERROR:'Python 语法解析失败',DYNAMIC_EXECUTION_REVIEW:'动态执行需审核',RISKY_CALL_REVIEW:'潜在高风险调用需人工复核',BARE_EXCEPT_REVIEW:'裸 except 需复核',NO_PYTHON_TEST_FILE_DETECTED:'未检测到常规 Python 测试文件'};
+   button(root,'开始只读检查',async()=>{const f=file.files[0];if(!f||f.size>25000000)throw Error('请选择不超过25 MB的ZIP');if(!confirm('确认仅检查此本地源码包？'))return;result.replaceChildren();const r=await fetch('/api/project-inspection/preview',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/zip'},body:f});const x=await r.json();if(!r.ok)throw Error(JSON.stringify(x.detail||x));el('h3','静态检查结果',result);el('p',`Python 文件：${x.python_files_analyzed}；测试文件：${x.python_test_files_detected}；发现：${x.findings.length}；跳过：${x.skipped.length}`,result);for(const item of x.findings)el('p',`${labels[item.code]||item.code}：${item.path||'项目级'}${item.line?' 第'+item.line+'行':''}`,result);for(const line of x.limitations)el('p',line,result);show(result,x);button(result,'下载诊断报告 JSON',()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(x,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='udf-project-inspection.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)})});return true;
+  }
+ 

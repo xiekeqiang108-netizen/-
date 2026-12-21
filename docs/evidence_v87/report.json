@@ -1,0 +1,66 @@
+{
+  "passed": 166,
+  "seconds": 45.65,
+  "batches": [
+    {
+      "batch": 1,
+      "passed": 24,
+      "seconds": 8.68,
+      "exit_code": 0
+    },
+    {
+      "batch": 2,
+      "passed": 22,
+      "seconds": 1.05,
+      "exit_code": 0
+    },
+    {
+      "batch": 3,
+      "passed": 11,
+      "seconds": 1.0,
+      "exit_code": 0
+    },
+    {
+      "batch": 4,
+      "passed": 23,
+      "seconds": 1.96,
+      "exit_code": 0
+    },
+    {
+      "batch": 5,
+      "passed": 23,
+      "seconds": 8.94,
+      "exit_code": 0
+    },
+    {
+      "batch": 6,
+      "passed": 10,
+      "seconds": 11.3,
+      "exit_code": 0
+    },
+    {
+      "batch": 7,
+      "passed": 17,
+      "seconds": 1.61,
+      "exit_code": 0
+    },
+    {
+      "batch": 8,
+      "passed": 15,
+      "seconds": 8.68,
+      "exit_code": 0
+    },
+    {
+      "batch": 9,
+      "passed": 20,
+      "seconds": 2.23,
+      "exit_code": 0
+    },
+    {
+      "batch": 10,
+      "passed": 1,
+      "seconds": 0.2,
+      "exit_code": 0
+    }
+  ]
+}

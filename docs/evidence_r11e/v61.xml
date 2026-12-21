@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="16.104" timestamp="2026-12-16T11:20:05.065076+00:00" hostname="4c7d43679cb4"><testcase classname="tests.test_v61" name="test_listing_release_chain" time="14.433" /></testsuite></testsuites>

@@ -1,0 +1,13 @@
+{
+  "system": "Linux",
+  "python": "3.12.16",
+  "production_ready": false,
+  "build": "UDF-R13B-20P-core",
+  "checks": {
+    "python312_x64": true,
+    "pip_check": true,
+    "unit_tests": true,
+    "utf8_cli": true
+  },
+  "offline_verified": true
+}

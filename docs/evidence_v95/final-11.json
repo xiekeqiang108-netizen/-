@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 2.272,
+  "log": "final-11.log",
+  "passed": 1,
+  "expected": 1,
+  "files": [
+    "tests/test_v95.py"
+  ]
+}

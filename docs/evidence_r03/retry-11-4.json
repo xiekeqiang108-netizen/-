@@ -1,0 +1,17 @@
+{
+  "group": "11-4",
+  "files": [
+    "tests/test_v55.py"
+  ],
+  "exit_code": 0,
+  "seconds": 6.76,
+  "cases": [
+    {
+      "class": "tests.test_v55",
+      "name": "test_budget_reservation",
+      "passed": true
+    }
+  ],
+  "passed": 1,
+  "verified": true
+}

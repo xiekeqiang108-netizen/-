@@ -1,0 +1,150 @@
+{
+  "build": "R08D",
+  "base_sha256": "1dd53c2d5c885ef00c440b3a8b128282b2c7755fb4e006d8e3d263cc7d2aef39",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "pytest": "9.0.2"
+  },
+  "groups": {
+    "core": {
+      "passed": 100,
+      "exit_code": 0,
+      "xml_file": "r08d_core.xml",
+      "seconds": 6.558
+    },
+    "group1": {
+      "passed": 36,
+      "exit_code": 0,
+      "xml_file": "r08d_group1.xml",
+      "seconds": 11.812
+    },
+    "group2a": {
+      "passed": 36,
+      "exit_code": 0,
+      "xml_file": "r08d_group2a.xml",
+      "seconds": 10.387
+    },
+    "group2b": {
+      "passed": 29,
+      "exit_code": 0,
+      "xml_file": "r08d_group2b.xml",
+      "seconds": 7.497
+    },
+    "import": {
+      "passed": 40,
+      "exit_code": 0,
+      "xml_file": "r08d_import.xml",
+      "seconds": 12.829
+    },
+    "learning": {
+      "passed": 27,
+      "exit_code": 0,
+      "xml_file": "r08d_learning.xml",
+      "seconds": 7.688
+    },
+    "old_a": {
+      "passed": 38,
+      "exit_code": 0,
+      "xml_file": "r08d_old_a.xml",
+      "seconds": 3.35
+    },
+    "old_b": {
+      "passed": 50,
+      "exit_code": 0,
+      "xml_file": "r08d_old_b.xml",
+      "seconds": 19.046
+    },
+    "old_c1a": {
+      "passed": 16,
+      "exit_code": 0,
+      "xml_file": "r08d_old_c1a.xml",
+      "seconds": 6.799
+    },
+    "old_c1b1": {
+      "passed": 8,
+      "exit_code": 0,
+      "xml_file": "r08d_old_c1b1.xml",
+      "seconds": 13.099
+    },
+    "old_c1b2": {
+      "passed": 1,
+      "exit_code": 0,
+      "xml_file": "r08d_old_c1b2.xml",
+      "seconds": 19.987
+    },
+    "old_c2": {
+      "passed": 27,
+      "exit_code": 0,
+      "xml_file": "r08d_old_c2.xml",
+      "seconds": 21.516
+    },
+    "old_d1": {
+      "passed": 29,
+      "exit_code": 0,
+      "xml_file": "r08d_old_d1.xml",
+      "seconds": 5.459
+    },
+    "old_d2a1": {
+      "passed": 8,
+      "exit_code": 0,
+      "xml_file": "r08d_old_d2a1.xml",
+      "seconds": 3.426
+    },
+    "old_d2a2": {
+      "passed": 6,
+      "exit_code": 0,
+      "xml_file": "r08d_old_d2a2.xml",
+      "seconds": 21.495
+    },
+    "old_d2b": {
+      "passed": 12,
+      "exit_code": 0,
+      "xml_file": "r08d_old_d2b.xml",
+      "seconds": 12.283
+    },
+    "paired_a": {
+      "passed": 20,
+      "exit_code": 0,
+      "xml_file": "r08d_paired_a.xml",
+      "seconds": 6.461
+    },
+    "paired_b": {
+      "passed": 27,
+      "exit_code": 0,
+      "xml_file": "r08d_paired_b.xml",
+      "seconds": 13.525
+    },
+    "workspace": {
+      "passed": 29,
+      "exit_code": 0,
+      "xml_file": "r08d_workspace.xml",
+      "seconds": 6.011
+    }
+  },
+  "unique_passed": 539,
+  "collected": 539,
+  "identity_matched": true,
+  "subtests_passed_stdout": 6,
+  "subtests_separate_xml": false,
+  "new_tests_passed": 8,
+  "failed_final": 0,
+  "skipped_final": 0,
+  "not_rerun": 0,
+  "full_suite_passed_in_batches": true,
+  "single_process_full_suite_verified": false,
+  "initial_combined_batch": {
+    "failed": 2,
+    "passed": 63,
+    "exit_code": 1,
+    "reason": "suspected shared test database daily model quota; split reruns 36 and 29 passed, original failure preserved and excluded",
+    "production_quota_changed": false
+  },
+  "compiled_python_files": 261,
+  "javascript_syntax_checked": true,
+  "real_docker_execution": false,
+  "real_model_inference": false,
+  "windows_verified": false,
+  "independent_business_verified": false,
+  "production_ready": false
+}

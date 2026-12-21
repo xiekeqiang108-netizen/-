@@ -1,0 +1,21 @@
+{
+  "collected": 149,
+  "passed": 149,
+  "batch_counts": [
+    49,
+    45,
+    17,
+    16,
+    22
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "supervisor_interrupted": true,
+  "unique_xml_cases": 149,
+  "python": "3.13.5"
+}

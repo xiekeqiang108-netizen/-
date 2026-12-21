@@ -1,0 +1,6 @@
+const test=require('node:test'),assert=require('node:assert/strict'),impact=require('../app/static/project_impact.js');
+const report={dependency_index:{schema:1,nodes:['a.py','b.py','tests/test_a.py','other.py'],edges:[['a.py','b.py'],['b.py','a.py'],['tests/test_a.py','a.py']],partial:false},graph_partial:false,skipped_total:0};
+test('cycle and transitive tests',()=>{const r=impact(report,['b.py']);assert.deepEqual(r.affected,[{path:'a.py',distance:1},{path:'tests/test_a.py',distance:2}]);assert.deepEqual(r.test_candidates,['tests/test_a.py']);assert.equal(r.execution_allowed,false);assert.equal(r.requires_full_regression,true)});
+test('unknown and multiple roots',()=>{const r=impact(report,['missing','a.py','b.py','a.py']);assert.deepEqual(r.unknown,['missing']);assert.deepEqual(r.affected,[{path:'tests/test_a.py',distance:1}])});
+test('partial defaults fail conservative',()=>{assert.equal(impact({dependency_index:report.dependency_index},['a.py']).report_graph_partial,true)});
+test('malformed inputs',()=>{for(const e of [['a.py','missing'],['a.py'], 'ab'])assert.throws(()=>impact({...report,dependency_index:{...report.dependency_index,edges:[e]}},['a.py']));assert.throws(()=>impact(report,[]));assert.throws(()=>impact(report,['\u0000']))});

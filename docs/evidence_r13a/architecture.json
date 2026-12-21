@@ -1,0 +1,3157 @@
+{
+  "routes": [
+    {
+      "path": "/openapi.json",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "name": "openapi"
+    },
+    {
+      "path": "/docs",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "name": "swagger_ui_html"
+    },
+    {
+      "path": "/docs/oauth2-redirect",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "name": "swagger_ui_redirect"
+    },
+    {
+      "path": "/redoc",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "name": "redoc_html"
+    },
+    {
+      "path": "/api/project-inspection/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/project-inspection/import-preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "import_preview"
+    },
+    {
+      "path": "/api/project-inspection/register",
+      "methods": [
+        "POST"
+      ],
+      "name": "register"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/baseline",
+      "methods": [
+        "GET"
+      ],
+      "name": "baseline"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/snapshot",
+      "methods": [
+        "GET"
+      ],
+      "name": "download"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/issues-preview",
+      "methods": [
+        "GET"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/issues",
+      "methods": [
+        "POST"
+      ],
+      "name": "register"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/issues",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_issues"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/issue-reviews",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_reviews"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/issue-reviews/{issue_id}/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/issue-reviews/{issue_id}",
+      "methods": [
+        "POST"
+      ],
+      "name": "commit"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue_id}/preview",
+      "methods": [
+        "GET"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue_id}",
+      "methods": [
+        "POST"
+      ],
+      "name": "register"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_tasks"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/remediation-tasks/{issue_id}/workspace/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview_workspace"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/remediation-tasks/{issue_id}/workspace",
+      "methods": [
+        "POST"
+      ],
+      "name": "save_workspace"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/remediation-tasks/{issue_id}/workspace",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_workspace"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/remediation-tasks/{issue_id}/workspace/{revision}",
+      "methods": [
+        "GET"
+      ],
+      "name": "download_workspace"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/workspace-authorization/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/workspace-authorization",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/workspace-authorization/{grant_id}/approve",
+      "methods": [
+        "POST"
+      ],
+      "name": "approve"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/workspace-authorization/{grant_id}/revoke",
+      "methods": [
+        "POST"
+      ],
+      "name": "revoke"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/workspace-authorization/{grant_id}/claim-preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview_claim"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/workspace-authorization/{grant_id}/claim",
+      "methods": [
+        "POST"
+      ],
+      "name": "claim"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/repair-draft/context",
+      "methods": [
+        "POST"
+      ],
+      "name": "export_context"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/repair-draft/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/repair-draft/save",
+      "methods": [
+        "POST"
+      ],
+      "name": "save"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/repair-model/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/repair-model",
+      "methods": [
+        "GET"
+      ],
+      "name": "history"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/repair-model/{ident}/run",
+      "methods": [
+        "POST"
+      ],
+      "name": "run"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/repair-iteration",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_iterations"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/repair-iteration/context",
+      "methods": [
+        "POST"
+      ],
+      "name": "export_context"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/repair-iteration/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/repair-iteration/save",
+      "methods": [
+        "POST"
+      ],
+      "name": "save"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/workspace-authorization/{grant_id}/run-result",
+      "methods": [
+        "GET"
+      ],
+      "name": "run_result"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/workspace-authorization/{grant_id}/run-diagnosis",
+      "methods": [
+        "GET"
+      ],
+      "name": "run_diagnosis"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/control",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_control"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/control",
+      "methods": [
+        "POST"
+      ],
+      "name": "transition"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/control/quality",
+      "methods": [
+        "GET"
+      ],
+      "name": "quality"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/learning/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/learning",
+      "methods": [
+        "POST"
+      ],
+      "name": "approve"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/learning",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/learning/{grant}/withdraw",
+      "methods": [
+        "POST"
+      ],
+      "name": "withdraw"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/independent-acceptance",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/independent-acceptance/plan-preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "plan_preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/independent-acceptance/plan",
+      "methods": [
+        "POST"
+      ],
+      "name": "plan_save"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/independent-acceptance/evidence-preview",
+      "methods": [
+        "GET"
+      ],
+      "name": "evidence_preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/independent-acceptance/evidence",
+      "methods": [
+        "POST"
+      ],
+      "name": "evidence_save"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/business-acceptance",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/business-acceptance/spec-preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "spec_preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/business-acceptance/spec",
+      "methods": [
+        "POST"
+      ],
+      "name": "spec_save"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/business-acceptance/attest-preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "attest_preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/business-acceptance/attest",
+      "methods": [
+        "POST"
+      ],
+      "name": "attest_save"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/business-acceptance/export-preview",
+      "methods": [
+        "GET"
+      ],
+      "name": "export_preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/business-acceptance/export",
+      "methods": [
+        "POST"
+      ],
+      "name": "export"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/guided-progress",
+      "methods": [
+        "GET"
+      ],
+      "name": "progress"
+    },
+    {
+      "path": "/api/project-inspection/projects/{pid}/remediation-tasks/{issue}/guided-progress/files",
+      "methods": [
+        "GET"
+      ],
+      "name": "files"
+    },
+    {
+      "path": "/api/r10b/models",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/r10b/models/local-check",
+      "methods": [
+        "POST"
+      ],
+      "name": "local_check"
+    },
+    {
+      "path": "/api/r10b/models/projects/{pid}/profiles/{profile_id}/probe-preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/r10b/models/projects/{pid}/profiles/{profile_id}/probe/{ident}",
+      "methods": [
+        "POST"
+      ],
+      "name": "run_probe"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/context",
+      "methods": [
+        "POST"
+      ],
+      "name": "export_context"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/save",
+      "methods": [
+        "POST"
+      ],
+      "name": "save"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/download",
+      "methods": [
+        "GET"
+      ],
+      "name": "download"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/model",
+      "methods": [
+        "GET"
+      ],
+      "name": "history"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/model/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/model/{ident}/run",
+      "methods": [
+        "POST"
+      ],
+      "name": "run"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/modules/plan/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview_plan"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/modules/plan/freeze",
+      "methods": [
+        "POST"
+      ],
+      "name": "freeze"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/modules",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/modules/batch/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview_batch"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/modules/batch/{ident}/run",
+      "methods": [
+        "POST"
+      ],
+      "name": "run"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/modules/assemble",
+      "methods": [
+        "GET"
+      ],
+      "name": "assemble"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/modules/architecture/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview_arch"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/modules/architecture/{ident}/run",
+      "methods": [
+        "POST"
+      ],
+      "name": "run_arch"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/modules/architecture/{ident}",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_arch"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/integration/static",
+      "methods": [
+        "GET"
+      ],
+      "name": "review"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/integration/handoff",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/integration/handoff/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/integration/handoff/confirm",
+      "methods": [
+        "POST"
+      ],
+      "name": "confirm"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/revisions",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/revisions/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/revisions/confirm",
+      "methods": [
+        "POST"
+      ],
+      "name": "confirm"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/revisions/{revision}",
+      "methods": [
+        "GET"
+      ],
+      "name": "download"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/cumulative-tests/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/cumulative-tests/{ident}/approve",
+      "methods": [
+        "POST"
+      ],
+      "name": "approve"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/cumulative-tests/{ident}/revoke",
+      "methods": [
+        "POST"
+      ],
+      "name": "revoke"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/cumulative-tests",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/development-flow",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/development-flow/prepare",
+      "methods": [
+        "POST"
+      ],
+      "name": "prepare"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/cumulative-tests/{ident}/repair-options",
+      "methods": [
+        "GET"
+      ],
+      "name": "options"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/business-oracle/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/business-oracle/freeze",
+      "methods": [
+        "POST"
+      ],
+      "name": "freeze"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/business-oracle",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/review-experiences/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/review-experiences/approve",
+      "methods": [
+        "POST"
+      ],
+      "name": "approve"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/review-experiences",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/review-experiences/{ident}/withdraw",
+      "methods": [
+        "POST"
+      ],
+      "name": "withdraw"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/review-knowledge/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/review-knowledge/approve",
+      "methods": [
+        "POST"
+      ],
+      "name": "approve"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/review-knowledge",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/new-project-draft/{iid}/review-knowledge/{ident}/revoke",
+      "methods": [
+        "POST"
+      ],
+      "name": "revoke"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/review-knowledge",
+      "methods": [
+        "GET"
+      ],
+      "name": "available"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/architecture",
+      "methods": [
+        "GET"
+      ],
+      "name": "architecture"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/architecture-issues-preview",
+      "methods": [
+        "GET"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/architecture-issues",
+      "methods": [
+        "POST"
+      ],
+      "name": "register"
+    },
+    {
+      "path": "/api/project-inspection/projects/{project_id}/architecture-issues",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_supplement"
+    },
+    {
+      "path": "/api/v85/admin/members",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_member"
+    },
+    {
+      "path": "/api/v85/admin/members/{mid}/projects/{pid}",
+      "methods": [
+        "PUT"
+      ],
+      "name": "grant"
+    },
+    {
+      "path": "/api/v85/admin/members/{mid}/projects/{pid}",
+      "methods": [
+        "DELETE"
+      ],
+      "name": "revoke"
+    },
+    {
+      "path": "/api/v85/admin/members/{mid}/disable",
+      "methods": [
+        "POST"
+      ],
+      "name": "disable"
+    },
+    {
+      "path": "/api/v85/member/projects",
+      "methods": [
+        "GET"
+      ],
+      "name": "projects"
+    },
+    {
+      "path": "/api/v85/member/projects/{pid}/tasks",
+      "methods": [
+        "GET"
+      ],
+      "name": "tasks"
+    },
+    {
+      "path": "/api/projects/{pid}/knowledge",
+      "methods": [
+        "POST"
+      ],
+      "name": "create"
+    },
+    {
+      "path": "/api/projects/{pid}/knowledge/{kid}/decision",
+      "methods": [
+        "POST"
+      ],
+      "name": "decide"
+    },
+    {
+      "path": "/api/projects/{pid}/knowledge",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/projects/{pid}/knowledge/context",
+      "methods": [
+        "GET"
+      ],
+      "name": "context"
+    },
+    {
+      "path": "/api/learning-usage/projects/{pid}/workflows/{wid}",
+      "methods": [
+        "GET"
+      ],
+      "name": "report"
+    },
+    {
+      "path": "/api/learning-usage/projects/{pid}/candidates/{kid}",
+      "methods": [
+        "GET"
+      ],
+      "name": "candidates"
+    },
+    {
+      "path": "/api/v27/policy",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_policy"
+    },
+    {
+      "path": "/api/v27/usage",
+      "methods": [
+        "GET"
+      ],
+      "name": "usage"
+    },
+    {
+      "path": "/api/v27/recommend",
+      "methods": [
+        "GET"
+      ],
+      "name": "recommend"
+    },
+    {
+      "path": "/api/projects/{pid}/acceptance/criteria",
+      "methods": [
+        "POST"
+      ],
+      "name": "create"
+    },
+    {
+      "path": "/api/projects/{pid}/acceptance/criteria/{cid}/verdicts",
+      "methods": [
+        "POST"
+      ],
+      "name": "decide"
+    },
+    {
+      "path": "/api/projects/{pid}/acceptance",
+      "methods": [
+        "GET"
+      ],
+      "name": "report"
+    },
+    {
+      "path": "/api/v29/diagnostics",
+      "methods": [
+        "GET"
+      ],
+      "name": "diagnostics"
+    },
+    {
+      "path": "/api/v30/queue",
+      "methods": [
+        "POST"
+      ],
+      "name": "enqueue"
+    },
+    {
+      "path": "/api/v30/queue",
+      "methods": [
+        "GET"
+      ],
+      "name": "queue"
+    },
+    {
+      "path": "/api/v30/queue/{wid}/{action}",
+      "methods": [
+        "POST"
+      ],
+      "name": "transition"
+    },
+    {
+      "path": "/api/v30/advance/{wid}",
+      "methods": [
+        "POST"
+      ],
+      "name": "advance"
+    },
+    {
+      "path": "/api/v31/schedule/{wid}",
+      "methods": [
+        "POST"
+      ],
+      "name": "authorize"
+    },
+    {
+      "path": "/api/v31/schedule",
+      "methods": [
+        "GET"
+      ],
+      "name": "schedules"
+    },
+    {
+      "path": "/api/v31/schedule/{wid}/retry",
+      "methods": [
+        "POST"
+      ],
+      "name": "retry"
+    },
+    {
+      "path": "/api/v32/workflows/{wid}/enable",
+      "methods": [
+        "POST"
+      ],
+      "name": "enable"
+    },
+    {
+      "path": "/api/v32/schemas",
+      "methods": [
+        "GET"
+      ],
+      "name": "schemas"
+    },
+    {
+      "path": "/api/v32/workflows/{wid}/handoffs",
+      "methods": [
+        "GET"
+      ],
+      "name": "handoffs"
+    },
+    {
+      "path": "/api/v32/workflows/{wid}/handoffs/{sid}/decision",
+      "methods": [
+        "POST"
+      ],
+      "name": "decision"
+    },
+    {
+      "path": "/api/v33/projects/{pid}/interviews",
+      "methods": [
+        "POST"
+      ],
+      "name": "create"
+    },
+    {
+      "path": "/api/v33/projects/{pid}/interviews",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/v33/projects/{pid}/interviews/{iid}/decision",
+      "methods": [
+        "POST"
+      ],
+      "name": "decide"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/business-templates",
+      "methods": [
+        "GET"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/business-templates/listing-us-home-v1",
+      "methods": [
+        "POST"
+      ],
+      "name": "instantiate"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/business-templates/sku-offline-inventory-v1",
+      "methods": [
+        "GET"
+      ],
+      "name": "preview_sku"
+    },
+    {
+      "path": "/api/v91/projects/{pid}/business-templates/sku-offline-inventory-v1",
+      "methods": [
+        "POST"
+      ],
+      "name": "instantiate_sku"
+    },
+    {
+      "path": "/api/v40/projects/{pid}/workflows",
+      "methods": [
+        "POST"
+      ],
+      "name": "start"
+    },
+    {
+      "path": "/api/v40/projects/{pid}/workflows",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/v41/workflows/{wid}/authorize",
+      "methods": [
+        "POST"
+      ],
+      "name": "authorize"
+    },
+    {
+      "path": "/api/v41/workflows",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/v41/workflows/{wid}/cancel",
+      "methods": [
+        "POST"
+      ],
+      "name": "cancel"
+    },
+    {
+      "path": "/api/v63/workflows/{wid}/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v63/workflows/{wid}/authorize",
+      "methods": [
+        "POST"
+      ],
+      "name": "authorize"
+    },
+    {
+      "path": "/api/v64/projects/{pid}/strategies",
+      "methods": [
+        "POST"
+      ],
+      "name": "create"
+    },
+    {
+      "path": "/api/v64/projects/{pid}/strategies",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/v64/projects/{pid}/strategies/{sid}/approve",
+      "methods": [
+        "POST"
+      ],
+      "name": "approve"
+    },
+    {
+      "path": "/api/v64/projects/{pid}/strategies/roles/{role}/activate",
+      "methods": [
+        "POST"
+      ],
+      "name": "activate"
+    },
+    {
+      "path": "/api/v43/projects/{pid}/workflows/{wid}/validation",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/v43/projects/{pid}/workflows/{wid}/validation",
+      "methods": [
+        "POST"
+      ],
+      "name": "validate"
+    },
+    {
+      "path": "/api/v71/projects/{pid}/workflows/{wid}/pipeline",
+      "methods": [
+        "POST"
+      ],
+      "name": "authorize"
+    },
+    {
+      "path": "/api/v71/projects/{pid}/workflows/{wid}/pipeline",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/v71/projects/{pid}/workflows/{wid}/pipeline/cancel",
+      "methods": [
+        "POST"
+      ],
+      "name": "cancel"
+    },
+    {
+      "path": "/api/v72/projects/{pid}/workflows/{wid}/repair-flow",
+      "methods": [
+        "POST"
+      ],
+      "name": "authorize"
+    },
+    {
+      "path": "/api/v72/projects/{pid}/workflows/{wid}/repair-flow",
+      "methods": [
+        "GET"
+      ],
+      "name": "status"
+    },
+    {
+      "path": "/api/v52/projects/{pid}/proposals/{proposal_id}/review",
+      "methods": [
+        "GET"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v52/projects/{pid}/proposals/{proposal_id}/review",
+      "methods": [
+        "POST"
+      ],
+      "name": "approve"
+    },
+    {
+      "path": "/api/v62/projects/{pid}/proposals/{proposal_id}/review",
+      "methods": [
+        "POST"
+      ],
+      "name": "review"
+    },
+    {
+      "path": "/api/v57/projects/{pid}/overview",
+      "methods": [
+        "GET"
+      ],
+      "name": "overview"
+    },
+    {
+      "path": "/api/v95/projects/{pid}/workflows/{wid}/efficiency",
+      "methods": [
+        "GET"
+      ],
+      "name": "efficiency"
+    },
+    {
+      "path": "/api/v34/projects/{pid}/index",
+      "methods": [
+        "GET"
+      ],
+      "name": "code_index"
+    },
+    {
+      "path": "/api/v34/projects/{pid}/workflows/{wid}/proposal-preview",
+      "methods": [
+        "GET"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v34/projects/{pid}/workflows/{wid}/proposal",
+      "methods": [
+        "POST"
+      ],
+      "name": "create"
+    },
+    {
+      "path": "/api/v83/projects/{pid}/proposals/{proposal_id}/impact",
+      "methods": [
+        "GET"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v93/projects/{pid}/source-context/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v93/projects/{pid}/source-context/authorize",
+      "methods": [
+        "POST"
+      ],
+      "name": "authorize"
+    },
+    {
+      "path": "/api/v35/projects/{pid}/lessons",
+      "methods": [
+        "POST"
+      ],
+      "name": "create"
+    },
+    {
+      "path": "/api/v35/projects/{pid}/lessons",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/v35/projects/{pid}/lessons/{lid}/approve",
+      "methods": [
+        "POST"
+      ],
+      "name": "approve"
+    },
+    {
+      "path": "/api/v35/projects/{pid}/lessons/{lid}/withdraw",
+      "methods": [
+        "POST"
+      ],
+      "name": "withdraw"
+    },
+    {
+      "path": "/api/v46/projects/{pid}/learning/tests/{tid}/extract",
+      "methods": [
+        "POST"
+      ],
+      "name": "extract"
+    },
+    {
+      "path": "/api/learning-analysis/projects/{pid}/failures/{tid}/preview",
+      "methods": [
+        "GET"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/learning-analysis/projects/{pid}/failures/{tid}/analyze",
+      "methods": [
+        "POST"
+      ],
+      "name": "analyze"
+    },
+    {
+      "path": "/api/learning-analysis/projects/{pid}/compare/{a}/{b}/preview",
+      "methods": [
+        "GET"
+      ],
+      "name": "compare_preview"
+    },
+    {
+      "path": "/api/learning-analysis/projects/{pid}/compare/{a}/{b}",
+      "methods": [
+        "POST"
+      ],
+      "name": "compare"
+    },
+    {
+      "path": "/api/learning-analysis/projects/{pid}/reports",
+      "methods": [
+        "GET"
+      ],
+      "name": "reports"
+    },
+    {
+      "path": "/api/learning-analysis/projects/{pid}/reports/{rid}/lesson-draft",
+      "methods": [
+        "POST"
+      ],
+      "name": "lesson_draft"
+    },
+    {
+      "path": "/api/v56/projects/{pid}/lessons/{lid}/feedback",
+      "methods": [
+        "POST"
+      ],
+      "name": "record"
+    },
+    {
+      "path": "/api/v56/projects/{pid}/lessons/{lid}/feedback",
+      "methods": [
+        "GET"
+      ],
+      "name": "summary"
+    },
+    {
+      "path": "/api/v36/capabilities/{pid}",
+      "methods": [
+        "PUT"
+      ],
+      "name": "configure"
+    },
+    {
+      "path": "/api/v36/recommend",
+      "methods": [
+        "POST"
+      ],
+      "name": "recommend"
+    },
+    {
+      "path": "/api/v36/usage-summary",
+      "methods": [
+        "GET"
+      ],
+      "name": "summary"
+    },
+    {
+      "path": "/api/v73/projects/{pid}/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v74/projects/{pid}/strategy-insights/{role}",
+      "methods": [
+        "GET"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v74/projects/{pid}/strategy-insights/{role}/draft",
+      "methods": [
+        "POST"
+      ],
+      "name": "draft"
+    },
+    {
+      "path": "/api/v75/projects/{pid}/components",
+      "methods": [
+        "POST"
+      ],
+      "name": "create"
+    },
+    {
+      "path": "/api/v75/projects/{pid}/components",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/v75/projects/{pid}/components/{cid}",
+      "methods": [
+        "GET"
+      ],
+      "name": "inspect"
+    },
+    {
+      "path": "/api/v75/projects/{pid}/components/{cid}/approve",
+      "methods": [
+        "POST"
+      ],
+      "name": "approve"
+    },
+    {
+      "path": "/api/v75/projects/{pid}/components/{cid}/grant",
+      "methods": [
+        "POST"
+      ],
+      "name": "grant"
+    },
+    {
+      "path": "/api/v75/projects/{pid}/components/{cid}/revoke",
+      "methods": [
+        "POST"
+      ],
+      "name": "revoke"
+    },
+    {
+      "path": "/api/v75/projects/{pid}/components/{cid}/withdraw",
+      "methods": [
+        "POST"
+      ],
+      "name": "withdraw"
+    },
+    {
+      "path": "/api/v75/projects/{pid}/components/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v84/projects/{pid}/packages",
+      "methods": [
+        "POST"
+      ],
+      "name": "create"
+    },
+    {
+      "path": "/api/v84/projects/{pid}/packages",
+      "methods": [
+        "GET"
+      ],
+      "name": "listing"
+    },
+    {
+      "path": "/api/v84/projects/{pid}/packages/{cid}",
+      "methods": [
+        "GET"
+      ],
+      "name": "inspect"
+    },
+    {
+      "path": "/api/v84/projects/{pid}/packages/{cid}/approve",
+      "methods": [
+        "POST"
+      ],
+      "name": "approve"
+    },
+    {
+      "path": "/api/v84/projects/{pid}/packages/{cid}/grant",
+      "methods": [
+        "POST"
+      ],
+      "name": "grant"
+    },
+    {
+      "path": "/api/v84/projects/{pid}/packages/{cid}/revoke",
+      "methods": [
+        "POST"
+      ],
+      "name": "revoke"
+    },
+    {
+      "path": "/api/v84/projects/{pid}/packages/{cid}/withdraw",
+      "methods": [
+        "POST"
+      ],
+      "name": "withdraw"
+    },
+    {
+      "path": "/api/v84/projects/{pid}/packages/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/v45/evaluate/{pid}",
+      "methods": [
+        "POST"
+      ],
+      "name": "evaluate"
+    },
+    {
+      "path": "/api/v45/evaluations/{pid}",
+      "methods": [
+        "GET"
+      ],
+      "name": "history"
+    },
+    {
+      "path": "/api/v82/projects/{project_id}/benchmark/{profile_id}",
+      "methods": [
+        "POST"
+      ],
+      "name": "run"
+    },
+    {
+      "path": "/api/v82/projects/{project_id}/benchmark/{profile_id}",
+      "methods": [
+        "GET"
+      ],
+      "name": "history"
+    },
+    {
+      "path": "/api/v86/projects/{pid}/experiments",
+      "methods": [
+        "POST"
+      ],
+      "name": "run"
+    },
+    {
+      "path": "/api/v86/projects/{pid}/experiments",
+      "methods": [
+        "GET"
+      ],
+      "name": "history"
+    },
+    {
+      "path": "/api/knowledge-experiments/projects/{pid}/cases",
+      "methods": [
+        "GET"
+      ],
+      "name": "cases"
+    },
+    {
+      "path": "/api/knowledge-experiments/projects/{pid}/preview",
+      "methods": [
+        "POST"
+      ],
+      "name": "preview"
+    },
+    {
+      "path": "/api/knowledge-experiments/projects/{pid}",
+      "methods": [
+        "POST"
+      ],
+      "name": "run"
+    },
+    {
+      "path": "/api/knowledge-experiments/projects/{pid}",
+      "methods": [
+        "GET"
+      ],
+      "name": "history"
+    },
+    {
+      "path": "/api/v60/readiness",
+      "methods": [
+        "GET"
+      ],
+      "name": "readiness"
+    },
+    {
+      "path": "/api/v78/resources",
+      "methods": [
+        "GET"
+      ],
+      "name": "resources"
+    },
+    {
+      "path": "/static",
+      "methods": [],
+      "name": "static"
+    },
+    {
+      "path": "/",
+      "methods": [
+        "GET"
+      ],
+      "name": "home"
+    },
+    {
+      "path": "/api/health",
+      "methods": [
+        "GET"
+      ],
+      "name": "health"
+    },
+    {
+      "path": "/api/projects",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_projects"
+    },
+    {
+      "path": "/api/projects",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_project"
+    },
+    {
+      "path": "/api/projects/{project_id}/clone-template",
+      "methods": [
+        "POST"
+      ],
+      "name": "clone_template"
+    },
+    {
+      "path": "/api/projects/{project_id}/requirements",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_requirements"
+    },
+    {
+      "path": "/api/projects/{project_id}/requirements",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_requirement"
+    },
+    {
+      "path": "/api/projects/{project_id}/tasks",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_tasks"
+    },
+    {
+      "path": "/api/projects/{project_id}/tasks",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_task"
+    },
+    {
+      "path": "/api/projects/{project_id}/decisions",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_decision"
+    },
+    {
+      "path": "/api/logs",
+      "methods": [
+        "GET"
+      ],
+      "name": "logs"
+    },
+    {
+      "path": "/api/backups",
+      "methods": [
+        "POST"
+      ],
+      "name": "backup"
+    },
+    {
+      "path": "/api/backups",
+      "methods": [
+        "GET"
+      ],
+      "name": "backups"
+    },
+    {
+      "path": "/api/backups/{filename}/restore",
+      "methods": [
+        "POST"
+      ],
+      "name": "restore"
+    },
+    {
+      "path": "/api/projects/{project_id}/checkpoint",
+      "methods": [
+        "POST"
+      ],
+      "name": "checkpoint"
+    },
+    {
+      "path": "/api/ai-profiles",
+      "methods": [
+        "GET"
+      ],
+      "name": "ai_profiles"
+    },
+    {
+      "path": "/api/ai-profiles",
+      "methods": [
+        "POST"
+      ],
+      "name": "save_ai_profile"
+    },
+    {
+      "path": "/api/ai-profiles/{profile_id}/test",
+      "methods": [
+        "POST"
+      ],
+      "name": "test_ai_profile"
+    },
+    {
+      "path": "/api/projects/{project_id}/modules",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_modules"
+    },
+    {
+      "path": "/api/projects/{project_id}/modules",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_module"
+    },
+    {
+      "path": "/api/projects/{project_id}/tasks/{task_id}/dependencies",
+      "methods": [
+        "POST"
+      ],
+      "name": "add_task_dependency"
+    },
+    {
+      "path": "/api/projects/{project_id}/task-dependencies",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_task_dependencies"
+    },
+    {
+      "path": "/api/projects/{project_id}/settings",
+      "methods": [
+        "GET"
+      ],
+      "name": "get_project_settings"
+    },
+    {
+      "path": "/api/projects/{project_id}/settings",
+      "methods": [
+        "PUT"
+      ],
+      "name": "set_project_setting"
+    },
+    {
+      "path": "/api/projects/{project_id}/change-requests",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_change_requests"
+    },
+    {
+      "path": "/api/projects/{project_id}/change-requests",
+      "methods": [
+        "POST"
+      ],
+      "name": "create_change_request"
+    },
+    {
+      "path": "/api/projects/{project_id}/change-requests/{change_id}/decision",
+      "methods": [
+        "POST"
+      ],
+      "name": "decide_change_request"
+    },
+    {
+      "path": "/api/projects/{project_id}/template-export",
+      "methods": [
+        "GET"
+      ],
+      "name": "export_project_template"
+    },
+    {
+      "path": "/api/projects/template-import",
+      "methods": [
+        "POST"
+      ],
+      "name": "import_project_template"
+    },
+    {
+      "path": "/api/projects/{project_id}/artifacts",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_artifacts"
+    },
+    {
+      "path": "/api/projects/{project_id}/ai/{work_type}",
+      "methods": [
+        "POST"
+      ],
+      "name": "ai_project_work"
+    },
+    {
+      "path": "/api/projects/{project_id}/artifacts/{artifact_id}/decision",
+      "methods": [
+        "POST"
+      ],
+      "name": "decide_artifact"
+    },
+    {
+      "path": "/api/v2/roles",
+      "methods": [
+        "GET"
+      ],
+      "name": "v20_list_roles"
+    },
+    {
+      "path": "/api/v2/roles/{role_id}/profile",
+      "methods": [
+        "PUT"
+      ],
+      "name": "v20_bind_role_profile"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/workflows",
+      "methods": [
+        "POST"
+      ],
+      "name": "v20_create_workflow"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/workflows",
+      "methods": [
+        "GET"
+      ],
+      "name": "v20_list_workflows"
+    },
+    {
+      "path": "/api/v2/workflows/{workflow_id}/steps/{step_id}/run",
+      "methods": [
+        "POST"
+      ],
+      "name": "v20_run_step"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/proposals",
+      "methods": [
+        "POST"
+      ],
+      "name": "v20_create_proposal"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/proposals",
+      "methods": [
+        "GET"
+      ],
+      "name": "v20_list_proposals"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/proposals/{proposal_id}/decision",
+      "methods": [
+        "POST"
+      ],
+      "name": "v20_decide_proposal"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/test-runs",
+      "methods": [
+        "POST"
+      ],
+      "name": "v20_record_test_run"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/test-runs",
+      "methods": [
+        "GET"
+      ],
+      "name": "v20_list_test_runs"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/proposals/{proposal_id}/stage",
+      "methods": [
+        "POST"
+      ],
+      "name": "v21_stage_proposal"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/proposals/{proposal_id}/validate",
+      "methods": [
+        "POST"
+      ],
+      "name": "v21_validate_staged_proposal"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/proposals/{proposal_id}/stages",
+      "methods": [
+        "GET"
+      ],
+      "name": "v21_list_stages"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/proposals/{proposal_id}/run-tests",
+      "methods": [
+        "POST"
+      ],
+      "name": "v22_run_isolated_tests"
+    },
+    {
+      "path": "/api/v2/sandbox/status",
+      "methods": [
+        "GET"
+      ],
+      "name": "v22_sandbox_status"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/proposals/{proposal_id}/repairs",
+      "methods": [
+        "GET"
+      ],
+      "name": "list_repairs"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/proposals/{proposal_id}/repair",
+      "methods": [
+        "POST"
+      ],
+      "name": "repair_loop"
+    },
+    {
+      "path": "/api/projects/{project_id}/v2/proposals/{proposal_id}/quality",
+      "methods": [
+        "GET"
+      ],
+      "name": "quality_report"
+    }
+  ],
+  "route_count": 277,
+  "openapi_paths": 238,
+  "duplicate_method_paths": [],
+  "table_count": 88,
+  "tables": [
+    {
+      "name": "acceptance_criteria",
+      "columns": [
+        "id",
+        "requirement_id",
+        "text",
+        "baseline",
+        "task_id"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "acceptance_plan_r08d",
+      "columns": [
+        "project_id",
+        "issue",
+        "binding",
+        "payload",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "project_id",
+        "issue",
+        "binding"
+      ]
+    },
+    {
+      "name": "acceptance_static_r08d",
+      "columns": [
+        "project_id",
+        "issue",
+        "binding",
+        "fingerprint",
+        "payload"
+      ],
+      "primary_key": [
+        "project_id",
+        "issue",
+        "binding",
+        "fingerprint"
+      ]
+    },
+    {
+      "name": "acceptance_verdicts",
+      "columns": [
+        "id",
+        "criterion_id",
+        "passed",
+        "note",
+        "test_id",
+        "baseline"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "active_strategy_v64",
+      "columns": [
+        "project_id",
+        "role",
+        "strategy_id"
+      ],
+      "primary_key": [
+        "project_id",
+        "role"
+      ]
+    },
+    {
+      "name": "agent_roles",
+      "columns": [
+        "id",
+        "code",
+        "name",
+        "description",
+        "system_prompt",
+        "profile_id",
+        "enabled"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "ai_profiles",
+      "columns": [
+        "id",
+        "name",
+        "provider",
+        "base_url",
+        "model",
+        "api_key_env",
+        "created_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "ai_reviews_v62",
+      "columns": [
+        "proposal_id",
+        "fingerprint",
+        "profile_id",
+        "approved",
+        "findings"
+      ],
+      "primary_key": [
+        "proposal_id"
+      ]
+    },
+    {
+      "name": "applied_strategy_v64",
+      "columns": [
+        "step_id",
+        "strategy_id",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "step_id"
+      ]
+    },
+    {
+      "name": "architecture_issue_ledgers_r23",
+      "columns": [
+        "project_id",
+        "payload",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "project_id"
+      ]
+    },
+    {
+      "name": "audit_logs",
+      "columns": [
+        "id",
+        "action",
+        "target",
+        "detail",
+        "created_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "autoflow_v41",
+      "columns": [
+        "workflow_id",
+        "profile_id",
+        "profile_hash",
+        "state"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "baseline_runs_v40",
+      "columns": [
+        "workflow_id",
+        "interview_id",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "benchmark_v82",
+      "columns": [
+        "id",
+        "project_id",
+        "profile_id",
+        "identity",
+        "report"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "budget_reservation_v55",
+      "columns": [
+        "id",
+        "day",
+        "project_id",
+        "micros"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "business_acceptance_r08e",
+      "columns": [
+        "project_id",
+        "issue",
+        "binding",
+        "kind",
+        "fingerprint",
+        "payload"
+      ],
+      "primary_key": [
+        "project_id",
+        "issue",
+        "binding",
+        "kind",
+        "fingerprint"
+      ]
+    },
+    {
+      "name": "candidate_runs_r07",
+      "columns": [
+        "intent_id",
+        "project_id",
+        "task",
+        "start",
+        "start_hash",
+        "state",
+        "result",
+        "result_hash"
+      ],
+      "primary_key": [
+        "intent_id"
+      ]
+    },
+    {
+      "name": "candidate_stop_r10c",
+      "columns": [
+        "intent_id",
+        "payload",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "intent_id"
+      ]
+    },
+    {
+      "name": "candidate_test_claims_r05",
+      "columns": [
+        "intent_id",
+        "payload",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "intent_id"
+      ]
+    },
+    {
+      "name": "candidate_test_intents_r04",
+      "columns": [
+        "id",
+        "project_id",
+        "task",
+        "payload",
+        "fingerprint",
+        "state",
+        "state_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "candidate_workspace_r25",
+      "columns": [
+        "project_id",
+        "task",
+        "binding",
+        "revision",
+        "baseline",
+        "snapshot",
+        "actor"
+      ],
+      "primary_key": [
+        "project_id",
+        "task",
+        "binding",
+        "revision"
+      ]
+    },
+    {
+      "name": "change_requests",
+      "columns": [
+        "id",
+        "project_id",
+        "code",
+        "title",
+        "reason",
+        "impact_analysis",
+        "status",
+        "decision_note",
+        "created_at",
+        "decided_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "cloud_probe_r10b",
+      "columns": [
+        "id",
+        "project_id",
+        "profile_id",
+        "plan",
+        "fingerprint",
+        "state"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "component_grants_v75",
+      "columns": [
+        "component_id",
+        "target_id",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "component_id",
+        "target_id"
+      ]
+    },
+    {
+      "name": "component_packages_v84",
+      "columns": [
+        "id",
+        "project_id",
+        "name",
+        "version",
+        "files",
+        "dependencies",
+        "fingerprint",
+        "status"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "components_v75",
+      "columns": [
+        "id",
+        "project_id",
+        "name",
+        "version",
+        "source",
+        "dependencies",
+        "fingerprint",
+        "status"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "coordinator_queue",
+      "columns": [
+        "workflow_id",
+        "priority",
+        "state"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "decisions",
+      "columns": [
+        "id",
+        "project_id",
+        "title",
+        "rationale",
+        "created_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "dispatch_v63",
+      "columns": [
+        "workflow_id",
+        "body"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "draft_checkpoints_v98",
+      "columns": [
+        "workflow_id",
+        "step_id",
+        "profile_id",
+        "profile_hash"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "evaluation_v45",
+      "columns": [
+        "id",
+        "profile_id",
+        "identity",
+        "report"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "execution_proposals",
+      "columns": [
+        "id",
+        "project_id",
+        "workflow_id",
+        "title",
+        "summary",
+        "patch_text",
+        "status",
+        "decision_note",
+        "created_at",
+        "decided_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "experiments_v86",
+      "columns": [
+        "id",
+        "project_id",
+        "report"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "feedback_v56",
+      "columns": [
+        "id",
+        "project_id",
+        "lesson_id",
+        "test_id",
+        "outcome",
+        "evidence_hash",
+        "evidence_level"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "handoffs_v32",
+      "columns": [
+        "step_id",
+        "body",
+        "fingerprint",
+        "state"
+      ],
+      "primary_key": [
+        "step_id"
+      ]
+    },
+    {
+      "name": "import_issue_ledgers_r20",
+      "columns": [
+        "project_id",
+        "baseline_fingerprint",
+        "issues_json",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "project_id"
+      ]
+    },
+    {
+      "name": "import_issue_reviews_r21",
+      "columns": [
+        "project_id",
+        "issue_id",
+        "revision",
+        "payload",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "project_id",
+        "issue_id",
+        "revision"
+      ]
+    },
+    {
+      "name": "import_tasks_r24",
+      "columns": [
+        "project_id",
+        "issue_id",
+        "review_fingerprint",
+        "payload",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "project_id",
+        "issue_id",
+        "review_fingerprint"
+      ]
+    },
+    {
+      "name": "imported_baselines_r19",
+      "columns": [
+        "project_id",
+        "plan_json",
+        "fingerprint",
+        "snapshot"
+      ],
+      "primary_key": [
+        "project_id"
+      ]
+    },
+    {
+      "name": "interviews_v33",
+      "columns": [
+        "id",
+        "project_id",
+        "parent_id",
+        "body",
+        "fingerprint",
+        "state"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "knowledge_experiment_integrity",
+      "columns": [
+        "id",
+        "project_id",
+        "report"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "knowledge_usage_integrity",
+      "columns": [
+        "id",
+        "project_id",
+        "workflow_id",
+        "step_id",
+        "profile_id",
+        "model_identity",
+        "sources",
+        "outcome"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "knowledge_v26",
+      "columns": [
+        "id",
+        "project_id",
+        "previous_id",
+        "kind",
+        "title",
+        "body",
+        "source",
+        "status"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "learning_analysis_integrity",
+      "columns": [
+        "id",
+        "project_id",
+        "kind",
+        "profile_id",
+        "model_identity",
+        "source",
+        "result"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "lessons_v35",
+      "columns": [
+        "id",
+        "project_id",
+        "test_id",
+        "fingerprint",
+        "evidence_hash",
+        "evidence_level",
+        "title",
+        "body",
+        "status",
+        "knowledge_id"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "members_v85",
+      "columns": [
+        "id",
+        "name",
+        "token_hash",
+        "enabled"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "memberships_v85",
+      "columns": [
+        "member_id",
+        "project_id",
+        "role"
+      ],
+      "primary_key": [
+        "member_id",
+        "project_id"
+      ]
+    },
+    {
+      "name": "model_capability_v36",
+      "columns": [
+        "profile_id",
+        "identity",
+        "config"
+      ],
+      "primary_key": [
+        "profile_id"
+      ]
+    },
+    {
+      "name": "model_usage_v27",
+      "columns": [
+        "id",
+        "day",
+        "profile_id",
+        "status",
+        "prompt_tokens",
+        "completion_tokens",
+        "cloud"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "new_project_batch_r11b",
+      "columns": [
+        "attempt_id",
+        "artifact"
+      ],
+      "primary_key": [
+        "attempt_id"
+      ]
+    },
+    {
+      "name": "new_project_business_oracle_r12c",
+      "columns": [
+        "project_id",
+        "interview_id",
+        "payload",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "project_id",
+        "interview_id"
+      ]
+    },
+    {
+      "name": "new_project_handoff_r11c",
+      "columns": [
+        "project_id",
+        "interview_id",
+        "imported_id",
+        "record"
+      ],
+      "primary_key": [
+        "project_id",
+        "interview_id"
+      ]
+    },
+    {
+      "name": "new_project_model_r11",
+      "columns": [
+        "id",
+        "project_id",
+        "interview_id",
+        "plan",
+        "fingerprint",
+        "state",
+        "reserved_at",
+        "receipt"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "new_project_module_plan_r11b",
+      "columns": [
+        "project_id",
+        "interview_id",
+        "plan",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "project_id",
+        "interview_id"
+      ]
+    },
+    {
+      "name": "new_project_review_experience_r12d",
+      "columns": [
+        "id",
+        "project_id",
+        "interview_id",
+        "payload",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "new_project_review_knowledge_r12e",
+      "columns": [
+        "id",
+        "project_id",
+        "interview_id",
+        "target_project_id",
+        "payload",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "new_project_revision_r11d",
+      "columns": [
+        "project_id",
+        "interview_id",
+        "sequence",
+        "record",
+        "snapshot"
+      ],
+      "primary_key": [
+        "project_id",
+        "interview_id",
+        "sequence"
+      ]
+    },
+    {
+      "name": "new_project_snapshot_r10e",
+      "columns": [
+        "project_id",
+        "interview_id",
+        "requirement_hash",
+        "record",
+        "snapshot"
+      ],
+      "primary_key": [
+        "project_id",
+        "interview_id"
+      ]
+    },
+    {
+      "name": "new_project_test_r11e",
+      "columns": [
+        "id",
+        "project_id",
+        "interview_id",
+        "events",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "package_grants_v84",
+      "columns": [
+        "component_id",
+        "target_id",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "component_id",
+        "target_id"
+      ]
+    },
+    {
+      "name": "pipeline_v71",
+      "columns": [
+        "workflow_id",
+        "project_id",
+        "state",
+        "detail"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "project_artifacts",
+      "columns": [
+        "id",
+        "project_id",
+        "artifact_type",
+        "title",
+        "content",
+        "status",
+        "model_name",
+        "created_at",
+        "approved_at",
+        "approved_by"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "project_modules",
+      "columns": [
+        "id",
+        "project_id",
+        "code",
+        "name",
+        "description",
+        "status",
+        "created_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "project_settings",
+      "columns": [
+        "id",
+        "project_id",
+        "key",
+        "value",
+        "updated_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "projects",
+      "columns": [
+        "id",
+        "name",
+        "slug",
+        "description",
+        "status",
+        "created_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "proposal_bridge_v34",
+      "columns": [
+        "workflow_id",
+        "proposal_id",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "quality_evidence",
+      "columns": [
+        "id",
+        "proposal_id",
+        "test_id",
+        "fingerprint",
+        "source_fingerprint",
+        "patch_fingerprint"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "remediation_control_r08b",
+      "columns": [
+        "project_id",
+        "issue",
+        "history",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "project_id",
+        "issue"
+      ]
+    },
+    {
+      "name": "remediation_observations_r08c",
+      "columns": [
+        "intent_id",
+        "knowledge_id",
+        "payload",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "intent_id"
+      ]
+    },
+    {
+      "name": "repair_attempts",
+      "columns": [
+        "id",
+        "root_id",
+        "parent_id",
+        "child_id",
+        "number",
+        "status",
+        "report"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "repair_flow_v72",
+      "columns": [
+        "workflow_id",
+        "project_id",
+        "root_id",
+        "author_id",
+        "reviewer_id",
+        "config",
+        "limit",
+        "state",
+        "child_id"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "repair_iteration_chain_r06d",
+      "columns": [
+        "project_id",
+        "task",
+        "binding",
+        "history",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "project_id",
+        "task",
+        "binding"
+      ]
+    },
+    {
+      "name": "repair_model_attempts_r06c",
+      "columns": [
+        "id",
+        "project_id",
+        "issue",
+        "plan",
+        "fingerprint",
+        "state",
+        "reserved_at",
+        "receipt"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "repair_models_v62",
+      "columns": [
+        "attempt_id",
+        "profile_id",
+        "identity"
+      ],
+      "primary_key": [
+        "attempt_id"
+      ]
+    },
+    {
+      "name": "repair_reviews_v52",
+      "columns": [
+        "proposal_id",
+        "fingerprint",
+        "note"
+      ],
+      "primary_key": [
+        "proposal_id"
+      ]
+    },
+    {
+      "name": "requirements",
+      "columns": [
+        "id",
+        "project_id",
+        "code",
+        "title",
+        "description",
+        "priority",
+        "status",
+        "created_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "scheduler_v31",
+      "columns": [
+        "workflow_id",
+        "profile_id",
+        "state",
+        "claimed_at"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "source_grants_v93",
+      "columns": [
+        "project_id",
+        "files",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "project_id"
+      ]
+    },
+    {
+      "name": "step_metrics_v95",
+      "columns": [
+        "id",
+        "step_id",
+        "profile_id",
+        "elapsed_ms",
+        "input_chars",
+        "output_chars",
+        "outcome"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "strategies_v64",
+      "columns": [
+        "id",
+        "project_id",
+        "role",
+        "body",
+        "fingerprint",
+        "approved"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "strategy_origins_integrity",
+      "columns": [
+        "strategy_id",
+        "snapshot",
+        "fingerprint"
+      ],
+      "primary_key": [
+        "strategy_id"
+      ]
+    },
+    {
+      "name": "structured_runs_v32",
+      "columns": [
+        "workflow_id"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "task_dependencies",
+      "columns": [
+        "id",
+        "task_id",
+        "depends_on_task_id",
+        "created_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "tasks",
+      "columns": [
+        "id",
+        "project_id",
+        "module_id",
+        "code",
+        "title",
+        "description",
+        "status",
+        "priority",
+        "created_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "test_runs",
+      "columns": [
+        "id",
+        "project_id",
+        "workflow_id",
+        "proposal_id",
+        "test_name",
+        "command",
+        "status",
+        "exit_code",
+        "output",
+        "created_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "validation_runs_v43",
+      "columns": [
+        "workflow_id",
+        "project_id",
+        "proposal_id",
+        "state",
+        "detail"
+      ],
+      "primary_key": [
+        "workflow_id"
+      ]
+    },
+    {
+      "name": "workflow_runs",
+      "columns": [
+        "id",
+        "project_id",
+        "title",
+        "input_text",
+        "status",
+        "created_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "workflow_steps",
+      "columns": [
+        "id",
+        "workflow_id",
+        "role_code",
+        "title",
+        "instructions",
+        "status",
+        "input_text",
+        "output_text",
+        "model_name",
+        "created_at",
+        "completed_at"
+      ],
+      "primary_key": [
+        "id"
+      ]
+    }
+  ],
+  "app_python_files": 139,
+  "identical_python_groups": [],
+  "production_ready": false
+}

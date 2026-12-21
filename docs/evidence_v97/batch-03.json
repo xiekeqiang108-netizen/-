@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 2.673,
+  "log": "batch-03.log",
+  "expected": 11,
+  "files": [
+    "tests/test_v311.py",
+    "tests/test_v32.py",
+    "tests/test_v33.py",
+    "tests/test_v34.py",
+    "tests/test_v35.py",
+    "tests/test_v36.py",
+    "tests/test_v37.py",
+    "tests/test_v38.py"
+  ],
+  "passed": 11,
+  "identity_verified": true
+}

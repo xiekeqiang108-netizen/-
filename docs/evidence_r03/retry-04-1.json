@@ -1,0 +1,88 @@
+{
+  "group": "04-1",
+  "files": [
+    "tests/test_project_import.py",
+    "tests/test_project_inspection.py"
+  ],
+  "exit_code": 0,
+  "seconds": 9.93,
+  "cases": [
+    {
+      "class": "tests.test_project_import",
+      "name": "test_register_filtered_snapshot_and_report",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_import",
+      "name": "test_changed_archive_or_identity_rejected",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_import",
+      "name": "test_denied_and_empty",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_import",
+      "name": "test_snapshot_tamper_rejected",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_import",
+      "name": "test_transaction_rolls_back_on_snapshot_insert_failure",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_inspection",
+      "name": "test_inspects_without_executing_or_disclosing",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_inspection",
+      "name": "test_rejects_unsafe_names[names0]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_inspection",
+      "name": "test_rejects_unsafe_names[names1]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_inspection",
+      "name": "test_rejects_unsafe_names[names2]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_inspection",
+      "name": "test_rejects_unsafe_names[names3]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_inspection",
+      "name": "test_rejects_unsafe_names[names4]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_inspection",
+      "name": "test_rejects_unsafe_names[names5]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_inspection",
+      "name": "test_rejects_unsafe_names[names6]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_inspection",
+      "name": "test_rejects_link_and_size",
+      "passed": true
+    },
+    {
+      "class": "tests.test_project_inspection",
+      "name": "test_owner_api_and_no_store",
+      "passed": true
+    }
+  ],
+  "passed": 15,
+  "verified": true
+}

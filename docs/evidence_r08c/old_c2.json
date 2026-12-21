@@ -1,0 +1,24 @@
+{
+  "group": "old_c2",
+  "exit_code": 0,
+  "seconds": 24.207,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_v65.py",
+    "tests/test_v66.py",
+    "tests/test_v67.py",
+    "tests/test_v68.py",
+    "tests/test_v69.py",
+    "tests/test_v70.py",
+    "tests/test_v71.py",
+    "tests/test_v72.py",
+    "tests/test_v73.py",
+    "tests/test_v74.py",
+    "tests/test_v75.py",
+    "tests/test_v76.py",
+    "--junitxml=docs/evidence_r08c/old_c2.xml"
+  ]
+}

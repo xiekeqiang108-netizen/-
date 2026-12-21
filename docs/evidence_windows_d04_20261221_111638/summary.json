@@ -1,0 +1,11 @@
+﻿{
+    "timestamp":  "2026-12-21T11:16:52.9592571+08:00",
+    "python_exit":  0,
+    "pip_check_exit":  0,
+    "focused_test_exit":  0,
+    "windows_probe_exit":  0,
+    "focused_xml":  "test-test-supervisor.xml",
+    "probe_report":  "probe/report.json",
+    "production_ready":  false,
+    "d04_closed":  false
+}

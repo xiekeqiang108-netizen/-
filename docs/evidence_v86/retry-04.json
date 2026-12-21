@@ -1,0 +1,13 @@
+{
+  "files": [
+    "tests/test_v69.py",
+    "tests/test_v70.py",
+    "tests/test_v71.py",
+    "tests/test_v72.py",
+    "tests/test_v73.py",
+    "tests/test_v74.py"
+  ],
+  "exit_code": 0,
+  "passed": 8,
+  "seconds": 10.135
+}

@@ -1,0 +1,45 @@
+{
+  "build": "R07",
+  "base_sha256": "90169349dcef1e00378e788536b79a66f6f0581c9c4c8dae0a22fe78d4c97ac9",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "pytest": "9.0.2",
+    "sqlalchemy": "2.0.50",
+    "fastapi": "0.128.2"
+  },
+  "new_tests_passed": 14,
+  "groups": {
+    "core": {
+      "independent_passed": 178,
+      "xml_tests_attribute": 184,
+      "seconds": 23.952,
+      "exit_code": 0
+    },
+    "import": {
+      "independent_passed": 26,
+      "xml_tests_attribute": 26,
+      "seconds": 2.847,
+      "exit_code": 0
+    },
+    "runner_legacy": {
+      "independent_passed": 5,
+      "xml_tests_attribute": 5,
+      "seconds": 6.371,
+      "exit_code": 0
+    }
+  },
+  "unique_passed": 209,
+  "subtests_reported": 6,
+  "collected": 487,
+  "not_verified_this_build": 278,
+  "full_suite_passed": false,
+  "broad_regression": "attempt timed out; incomplete XML not counted; first attempt wrong file name, corrected",
+  "compiled_python_files": 250,
+  "javascript_files_checked": 1,
+  "docker_cli_available": false,
+  "real_docker_execution": false,
+  "windows_verified": false,
+  "production_ready": false,
+  "policy": "local explicitly enabled CLI only; daemon-reported configuration verified; control-plane doubles, no real container; exit 0 never acceptance"
+}

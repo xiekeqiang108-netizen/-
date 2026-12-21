@@ -1,0 +1,122 @@
+{
+  "networkx": "3.7",
+  "current": {
+    "modules": 47,
+    "edges": 185,
+    "groups": [
+      [
+        "authorization",
+        "business_oracle",
+        "cumulative_repair",
+        "cumulative_test",
+        "failure_repair",
+        "independent_acceptance",
+        "integration_review",
+        "isolated_runner",
+        "iteration",
+        "local_repair_model",
+        "modular_generation",
+        "new_project_draft",
+        "new_project_model",
+        "primary_workspace",
+        "remediation_control",
+        "remediation_learning",
+        "repair_draft",
+        "review_experience",
+        "review_knowledge",
+        "revision_merge",
+        "router",
+        "run_diagnostics",
+        "run_stop"
+      ]
+    ],
+    "incoming": {
+      "local_repair_model": [
+        "model_center",
+        "modular_generation",
+        "new_project_model"
+      ],
+      "iteration": [
+        "cumulative_repair",
+        "guided_progress",
+        "local_repair_model"
+      ],
+      "primary_workspace": [
+        "router"
+      ]
+    }
+  },
+  "previous": {
+    "modules": 44,
+    "edges": 176,
+    "groups": [
+      [
+        "authorization",
+        "business_oracle",
+        "cumulative_repair",
+        "cumulative_test",
+        "failure_repair",
+        "independent_acceptance",
+        "integration_review",
+        "isolated_runner",
+        "iteration",
+        "local_repair_model",
+        "modular_generation",
+        "new_project_draft",
+        "new_project_model",
+        "primary_workspace",
+        "remediation_control",
+        "remediation_learning",
+        "repair_draft",
+        "review_experience",
+        "review_knowledge",
+        "revision_merge",
+        "router",
+        "run_diagnostics",
+        "run_stop"
+      ]
+    ],
+    "incoming": {
+      "local_repair_model": [
+        "cumulative_repair",
+        "cumulative_test",
+        "failure_repair",
+        "iteration",
+        "model_center",
+        "modular_generation",
+        "new_project_model",
+        "remediation_control",
+        "revision_merge"
+      ],
+      "iteration": [
+        "cumulative_repair",
+        "guided_progress",
+        "independent_acceptance",
+        "isolated_runner",
+        "local_repair_model",
+        "remediation_control",
+        "remediation_learning",
+        "revision_merge",
+        "run_diagnostics"
+      ],
+      "primary_workspace": [
+        "authorization",
+        "business_acceptance",
+        "cumulative_test",
+        "development_flow",
+        "guided_progress",
+        "independent_acceptance",
+        "isolated_runner",
+        "iteration",
+        "legacy_migration",
+        "recovery_pair",
+        "remediation_control",
+        "repair_draft",
+        "revision_merge",
+        "router",
+        "run_diagnostics"
+      ]
+    }
+  },
+  "synthetic_matches": 100
+}

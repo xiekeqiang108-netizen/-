@@ -1,0 +1,53 @@
+{
+  "version": "R10C",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "collected": 599,
+  "passed": 317,
+  "not_rerun": 282,
+  "failed_final_batches": 0,
+  "skipped_final_batches": 0,
+  "subtests_terminal_reported": 6,
+  "new_specialty_passed": 16,
+  "groups": {
+    "1": {
+      "passed": 52,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10c/group1.xml"
+    },
+    "2": {
+      "passed": 44,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10c/group2.xml"
+    },
+    "3": {
+      "passed": 43,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10c/group3.xml"
+    },
+    "4": {
+      "passed": 121,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10c/group4.xml"
+    },
+    "5": {
+      "passed": 57,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10c/group5.xml"
+    }
+  },
+  "python_compile_files": 274,
+  "javascript_syntax": true,
+  "docker_available": false,
+  "actual_preflight_status": "local_engine_or_image_unverified",
+  "actual_preflight_exit_code": 2,
+  "real_docker_verified": false,
+  "real_stop_verified": false,
+  "windows_verified": false,
+  "browser_verified": false,
+  "real_ollama_verified": false,
+  "production_ready": false,
+  "original_issues": 35,
+  "fully_closed": 0,
+  "notes": "Control-plane substitutes only. New grant tested after confirmed cleanup and expiry. Unknown execution remains blocked. Cooperative CLI lock, not OS-wide. Grouped subset only; 282 tests not rerun. Python and pytest outside target range."
+}

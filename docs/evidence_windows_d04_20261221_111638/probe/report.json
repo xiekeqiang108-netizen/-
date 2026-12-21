@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "purpose": "D04 Windows process-tree cleanup diagnostic only",
+  "platform": "win32",
+  "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+  "timeout_seconds": 5,
+  "supervisor": {
+    "status": "timeout",
+    "exit_code": null,
+    "seconds": 5.031,
+    "log": "supervisor.log",
+    "cleanup_scope": "windows_job_object",
+    "cleanup_confirmed": true,
+    "live_group_detected": true,
+    "scratch_removed": true,
+    "retained_scratch": null
+  },
+  "processes_after_supervisor": {
+    "root_alive": false,
+    "child_alive": false,
+    "root_pid": 21400,
+    "child_pid": 29720
+  },
+  "diagnostic_cleanup": {
+    "root_cleaned": true,
+    "child_cleaned": true,
+    "confirmed": true,
+    "supervisor_scratch_removed_after_observation": true,
+    "probe_directory_removed": true
+  },
+  "supervisor_tree_verified": true,
+  "conclusion": "windows_process_tree_cleanup_verified_for_probe",
+  "production_ready": false,
+  "d04_closed": false
+}

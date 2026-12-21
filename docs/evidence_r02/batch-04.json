@@ -1,0 +1,20 @@
+{
+  "batch": 4,
+  "files": [
+    "tests/test_project_import.py",
+    "tests/test_project_inspection.py",
+    "tests/test_runner_cleanup.py",
+    "tests/test_runner_output.py",
+    "tests/test_test_supervisor.py",
+    "tests/test_udf25_acceptance.py",
+    "tests/test_udf25_commands.py"
+  ],
+  "expected": 55,
+  "exit_code": null,
+  "seconds": 18.02,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 0,
+  "identity_match": false,
+  "verified": false
+}

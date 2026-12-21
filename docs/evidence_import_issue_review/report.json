@@ -1,0 +1,122 @@
+{
+  "collected": 301,
+  "passed": 301,
+  "batches": [
+    {
+      "batch": 1,
+      "passed": 34,
+      "expected": 34,
+      "exit_code": 0,
+      "seconds": 4.998,
+      "verified": true
+    },
+    {
+      "batch": 2,
+      "passed": 38,
+      "expected": 38,
+      "exit_code": 0,
+      "seconds": 6.957,
+      "verified": true
+    },
+    {
+      "batch": 3,
+      "passed": 40,
+      "expected": 40,
+      "exit_code": 0,
+      "seconds": 22.62,
+      "verified": true
+    },
+    {
+      "batch": 4,
+      "passed": 27,
+      "expected": 27,
+      "exit_code": 0,
+      "seconds": 4.434,
+      "verified": true
+    },
+    {
+      "batch": 5,
+      "passed": 18,
+      "expected": 18,
+      "exit_code": 0,
+      "seconds": 4.451,
+      "verified": true
+    },
+    {
+      "batch": 6,
+      "passed": 10,
+      "expected": 10,
+      "exit_code": 0,
+      "seconds": 4.543,
+      "verified": true
+    },
+    {
+      "batch": 7,
+      "passed": 25,
+      "expected": 25,
+      "exit_code": 0,
+      "seconds": 5.95,
+      "verified": true
+    },
+    {
+      "batch": 8,
+      "passed": 21,
+      "expected": 21,
+      "exit_code": 0,
+      "seconds": 12.692,
+      "verified": true
+    },
+    {
+      "batch": 9,
+      "passed": 10,
+      "expected": 10,
+      "exit_code": 0,
+      "seconds": 17.584,
+      "verified": true
+    },
+    {
+      "batch": 10,
+      "passed": 18,
+      "expected": 18,
+      "exit_code": 0,
+      "seconds": 14.287,
+      "verified": true
+    },
+    {
+      "batch": 11,
+      "passed": 16,
+      "expected": 16,
+      "exit_code": 0,
+      "seconds": 5.375,
+      "verified": true
+    },
+    {
+      "batch": 12,
+      "passed": 18,
+      "expected": 18,
+      "exit_code": 0,
+      "seconds": 5.051,
+      "verified": true
+    },
+    {
+      "batch": 13,
+      "passed": 18,
+      "expected": 18,
+      "exit_code": 0,
+      "seconds": 15.221,
+      "verified": true
+    },
+    {
+      "batch": 14,
+      "passed": 8,
+      "expected": 8,
+      "exit_code": 0,
+      "seconds": 5.767,
+      "verified": true
+    }
+  ],
+  "sum_batch_seconds": 129.93,
+  "status": "passed",
+  "production_ready": false,
+  "note": "Batches run up to 3 in parallel; sum of batch durations is not wall-clock time."
+}

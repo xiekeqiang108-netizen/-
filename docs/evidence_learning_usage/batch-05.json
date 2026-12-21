@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 11.348,
+  "log": "batch-05.log",
+  "files": [
+    "tests/test_v43.py",
+    "tests/test_v44.py",
+    "tests/test_v45.py",
+    "tests/test_v46.py",
+    "tests/test_v47.py",
+    "tests/test_v48.py",
+    "tests/test_v49.py",
+    "tests/test_v50.py"
+  ],
+  "expected": 27,
+  "passed": 27,
+  "identity_ok": true
+}

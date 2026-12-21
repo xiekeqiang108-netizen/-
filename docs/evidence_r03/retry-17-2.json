@@ -1,0 +1,38 @@
+{
+  "group": "17-2",
+  "files": [
+    "tests/test_v93.py",
+    "tests/test_v94.py"
+  ],
+  "exit_code": 0,
+  "seconds": 26.58,
+  "cases": [
+    {
+      "class": "tests.test_v93",
+      "name": "test_source_context_real_workflow",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v93",
+      "name": "test_source_path_and_secret_guard",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v94",
+      "name": "test_real_fixture_repair_review_and_retest",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v94",
+      "name": "test_stale_failure_during_model_call",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v94",
+      "name": "test_new_runner_failure_blocks_old_passing_evidence",
+      "passed": true
+    }
+  ],
+  "passed": 5,
+  "verified": true
+}

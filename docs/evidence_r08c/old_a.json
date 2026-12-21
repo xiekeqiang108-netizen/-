@@ -1,0 +1,23 @@
+{
+  "group": "old_a",
+  "exit_code": 0,
+  "seconds": 7.756,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_api.py",
+    "tests/test_v11.py",
+    "tests/test_v15.py",
+    "tests/test_v20.py",
+    "tests/test_v21.py",
+    "tests/test_v22.py",
+    "tests/test_v23.py",
+    "tests/test_v24.py",
+    "tests/test_v25.py",
+    "tests/test_v26.py",
+    "tests/test_v27.py",
+    "--junitxml=docs/evidence_r08c/old_a.xml"
+  ]
+}

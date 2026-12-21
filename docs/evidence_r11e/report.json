@@ -1,0 +1,159 @@
+{
+  "build": "UDF-10.0.0-rc1-cumulative-25-R11E",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "collected": 660,
+  "passed": 660,
+  "failed": 0,
+  "skipped": 0,
+  "not_rerun": 0,
+  "extra_subtests_passed": 6,
+  "identity_match": true,
+  "full_suite_single_process": false,
+  "batches": {
+    "core": {
+      "passed": 100,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/core.xml"
+    },
+    "environment": {
+      "passed": 33,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/environment.xml"
+    },
+    "import": {
+      "passed": 40,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/import.xml"
+    },
+    "learning": {
+      "passed": 27,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/learning.xml"
+    },
+    "merge-quality": {
+      "passed": 63,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/merge-quality.xml"
+    },
+    "modular": {
+      "passed": 11,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/modular.xml"
+    },
+    "newproject": {
+      "passed": 16,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/newproject.xml"
+    },
+    "paired1": {
+      "passed": 20,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/paired1.xml"
+    },
+    "paired2": {
+      "passed": 27,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/paired2.xml"
+    },
+    "repair": {
+      "passed": 64,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/repair.xml"
+    },
+    "runner": {
+      "passed": 52,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/runner.xml"
+    },
+    "specialty": {
+      "passed": 12,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/specialty.xml"
+    },
+    "v100": {
+      "passed": 4,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v100.xml"
+    },
+    "v11-27": {
+      "passed": 38,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v11-27.xml"
+    },
+    "v28-49": {
+      "passed": 50,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v28-49.xml"
+    },
+    "v50-59": {
+      "passed": 19,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v50-59.xml"
+    },
+    "v60": {
+      "passed": 2,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v60.xml"
+    },
+    "v61": {
+      "passed": 1,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v61.xml"
+    },
+    "v62": {
+      "passed": 1,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v62.xml"
+    },
+    "v63-64": {
+      "passed": 2,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v63-64.xml"
+    },
+    "v65-76": {
+      "passed": 27,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v65-76.xml"
+    },
+    "v77-90": {
+      "passed": 29,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v77-90.xml"
+    },
+    "v91-96": {
+      "passed": 14,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v91-96.xml"
+    },
+    "v97-98": {
+      "passed": 3,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v97-98.xml"
+    },
+    "v99": {
+      "passed": 5,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11e/v99.xml"
+    }
+  },
+  "initial_timeout": [
+    "v60-62"
+  ],
+  "timeout_rerun": [
+    "v60",
+    "v61",
+    "v62"
+  ],
+  "new_specialty": 12,
+  "python_compile_count": 290,
+  "javascript_syntax": true,
+  "actual_docker": false,
+  "actual_ollama": false,
+  "windows": false,
+  "browser": false,
+  "production_ready": false,
+  "independent_business_verified": false,
+  "notes": "Candidate-controlled pytest, Docker substitutes only; old independent business acceptance remains required. Python/pytest versions differ from declared target."
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="4.780" timestamp="2026-12-16T00:42:05.980082+00:00" hostname="94461c1f73a1"><testcase classname="tests.test_v95" name="test_attempt_metrics_and_project_boundary" time="0.369" /><testcase classname="tests.test_v96" name="test_matrix_missing_conflict_and_batch" time="0.001" /><testcase classname="tests.test_v96" name="test_independent_excel_and_formula_safety" time="0.060"><failure message="AssertionError: Traceback (most recent call last):&#10;    File &quot;/mnt/data/r03_build/UDF_V10_RC1_累计整合25/examples/sku_inventory/inventory.py&quot;, line 110, in &lt;module&gt;&#10;      main()&#10;      ~~~~^^&#10;    File &quot;/mnt/data/r03_build/UDF_V10_RC1_累计整合25/examples/sku_inventory/inventory.py&quot;, line 105, in main&#10;      export_xlsx(rows, args.output)&#10;      ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^&#10;    File &quot;/mnt/data/r03_build/UDF_V10_RC1_累计整合25/examples/sku_inventory/inventory.py&quot;, line 63, in export_xlsx&#10;      from openpyxl import Workbook&#10;  ModuleNotFoundError: No module named 'openpyxl'&#10;  &#10;assert 1 == 0&#10; +  where 1 = CompletedProcess(args=['/usr/bin/python3', '-I', '/mnt/data/r03_build/UDF_V10_RC1_累计整合25/examples/sku_inventory/invent....py&quot;, line 63, in export_xlsx\n    from openpyxl import Workbook\nModuleNotFoundError: No module named \'openpyxl\'\n').returncode">tmp_path = PosixPath('/tmp/pytest-of-root/pytest-44/test_independent_excel_and_for0')
+
+    def test_independent_excel_and_formula_safety(tmp_path):
+        data = sample()
+        data[0]['product_id'] = '=1+1'
+        source = tmp_path / 'input.json'
+        source.write_text(json.dumps(data))
+        output = tmp_path / 'output.xlsx'
+        cmd = [sys.executable, '-I', str(BASE/'inventory.py'), str(source), str(output)]
+        completed = subprocess.run(cmd, capture_output=True, text=True, timeout=15)
+&gt;       assert completed.returncode == 0, completed.stderr
+E       AssertionError: Traceback (most recent call last):
+E           File "/mnt/data/r03_build/UDF_V10_RC1_累计整合25/examples/sku_inventory/inventory.py", line 110, in &lt;module&gt;
+E             main()
+E             ~~~~^^
+E           File "/mnt/data/r03_build/UDF_V10_RC1_累计整合25/examples/sku_inventory/inventory.py", line 105, in main
+E             export_xlsx(rows, args.output)
+E             ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+E           File "/mnt/data/r03_build/UDF_V10_RC1_累计整合25/examples/sku_inventory/inventory.py", line 63, in export_xlsx
+E             from openpyxl import Workbook
+E         ModuleNotFoundError: No module named 'openpyxl'
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['/usr/bin/python3', '-I', '/mnt/data/r03_build/UDF_V10_RC1_累计整合25/examples/sku_inventory/invent....py", line 63, in export_xlsx\n    from openpyxl import Workbook\nModuleNotFoundError: No module named \'openpyxl\'\n').returncode
+
+tests/test_v96.py:40: AssertionError</failure></testcase></testsuite></testsuites>

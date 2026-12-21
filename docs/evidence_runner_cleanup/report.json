@@ -1,0 +1,8 @@
+{
+  "collected": 237,
+  "targeted_passed": 15,
+  "before_failed": 2,
+  "full_regression": "not_run",
+  "docker_real": "not_run",
+  "production_ready": false
+}

@@ -1,0 +1,48 @@
+{
+  "group": "04-2",
+  "files": [
+    "tests/test_runner_cleanup.py",
+    "tests/test_runner_output.py"
+  ],
+  "exit_code": 0,
+  "seconds": 23.19,
+  "cases": [
+    {
+      "class": "tests.test_runner_cleanup",
+      "name": "test_timeout_targets_only_own_container",
+      "passed": true
+    },
+    {
+      "class": "tests.test_runner_cleanup",
+      "name": "test_cleanup_failure_is_not_success",
+      "passed": true
+    },
+    {
+      "class": "tests.test_runner_output",
+      "name": "test_real_combined_output_is_bounded",
+      "passed": true
+    },
+    {
+      "class": "tests.test_runner_output",
+      "name": "test_real_overflow_rejected_even_if_child_would_exit_zero",
+      "passed": true
+    },
+    {
+      "class": "tests.test_runner_output",
+      "name": "test_real_timeout_keeps_bounded_partial",
+      "passed": true
+    },
+    {
+      "class": "tests.test_runner_output",
+      "name": "test_pair_overflow_blocks_second_arm",
+      "passed": true
+    },
+    {
+      "class": "tests.test_runner_output",
+      "name": "test_api_overflow_invalidates_previous_pass",
+      "passed": true
+    }
+  ],
+  "passed": 7,
+  "verified": true
+}

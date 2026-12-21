@@ -1,0 +1,38 @@
+{
+  "group": "06-3",
+  "files": [
+    "tests/test_v15.py",
+    "tests/test_v20.py"
+  ],
+  "exit_code": 0,
+  "seconds": 11.56,
+  "cases": [
+    {
+      "class": "tests.test_v15",
+      "name": "test_ai_draft_requires_human_decision",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v15",
+      "name": "test_ai_work_rejects_unknown_work_type",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v15",
+      "name": "test_artifact_cannot_be_decided_twice",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v20",
+      "name": "test_v20_workflow_steps_are_sequential_and_manual",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v20",
+      "name": "test_v20_proposal_requires_passed_test_before_approval",
+      "passed": true
+    }
+  ],
+  "passed": 5,
+  "verified": true
+}

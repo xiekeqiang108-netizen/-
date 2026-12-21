@@ -1,0 +1,175 @@
+{
+  "version": "R09",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "collected": 547,
+  "unique_passed": 547,
+  "new_pytest_tests": 0,
+  "subtests_passed_stdout": 6,
+  "failed": 0,
+  "skipped": 0,
+  "not_rerun": 0,
+  "identity_matched": true,
+  "batches": {
+    "r09_acceptance": {
+      "passed": 38,
+      "xml_report": "r09_acceptance.xml",
+      "log": "r09_acceptance.log",
+      "exit_code": 0
+    },
+    "r09_approval": {
+      "passed": 16,
+      "xml_report": "r09_approval.xml",
+      "log": "r09_approval.log",
+      "exit_code": 0
+    },
+    "r09_base": {
+      "passed": 94,
+      "xml_report": "r09_base.xml",
+      "log": "r09_base.log",
+      "exit_code": 0
+    },
+    "r09_core": {
+      "passed": 6,
+      "xml_report": "r09_core.xml",
+      "log": "r09_core.log",
+      "exit_code": 0
+    },
+    "r09_import": {
+      "passed": 13,
+      "xml_report": "r09_import.xml",
+      "log": "r09_import.log",
+      "exit_code": 0
+    },
+    "r09_import_initial": {
+      "passed": 36,
+      "xml_report": "r09_import_initial.xml",
+      "log": "r09_import_initial.log",
+      "exit_code": 0
+    },
+    "r09_learning": {
+      "passed": 27,
+      "xml_report": "r09_learning.xml",
+      "log": "r09_learning.log",
+      "exit_code": 0
+    },
+    "r09_models": {
+      "passed": 35,
+      "xml_report": "r09_models.xml",
+      "log": "r09_models.log",
+      "exit_code": 0
+    },
+    "r09_old_a": {
+      "passed": 38,
+      "xml_report": "r09_old_a.xml",
+      "log": "r09_old_a.log",
+      "exit_code": 0
+    },
+    "r09_old_b": {
+      "passed": 50,
+      "xml_report": "r09_old_b.xml",
+      "log": "r09_old_b.log",
+      "exit_code": 0
+    },
+    "r09_old_c1a": {
+      "passed": 16,
+      "xml_report": "r09_old_c1a.xml",
+      "log": "r09_old_c1a.log",
+      "exit_code": 0
+    },
+    "r09_old_c1b1": {
+      "passed": 8,
+      "xml_report": "r09_old_c1b1.xml",
+      "log": "r09_old_c1b1.log",
+      "exit_code": 0
+    },
+    "r09_old_c1b2": {
+      "passed": 1,
+      "xml_report": "r09_old_c1b2.xml",
+      "log": "r09_old_c1b2.log",
+      "exit_code": 0
+    },
+    "r09_old_c2": {
+      "passed": 27,
+      "xml_report": "r09_old_c2.xml",
+      "log": "r09_old_c2.log",
+      "exit_code": 0
+    },
+    "r09_old_d1": {
+      "passed": 29,
+      "xml_report": "r09_old_d1.xml",
+      "log": "r09_old_d1.log",
+      "exit_code": 0
+    },
+    "r09_old_d2a1": {
+      "passed": 8,
+      "xml_report": "r09_old_d2a1.xml",
+      "log": "r09_old_d2a1.log",
+      "exit_code": 0
+    },
+    "r09_old_d2a2": {
+      "passed": 6,
+      "xml_report": "r09_old_d2a2.xml",
+      "log": "r09_old_d2a2.log",
+      "exit_code": 0
+    },
+    "r09_old_d2b": {
+      "passed": 12,
+      "xml_report": "r09_old_d2b.xml",
+      "log": "r09_old_d2b.log",
+      "exit_code": 0
+    },
+    "r09_paired_a": {
+      "passed": 20,
+      "xml_report": "r09_paired_a.xml",
+      "log": "r09_paired_a.log",
+      "exit_code": 0
+    },
+    "r09_paired_b": {
+      "passed": 27,
+      "xml_report": "r09_paired_b.xml",
+      "log": "r09_paired_b.log",
+      "exit_code": 0
+    },
+    "r09_runner": {
+      "passed": 36,
+      "xml_report": "r09_runner.xml",
+      "log": "r09_runner.log",
+      "exit_code": 0
+    },
+    "r09_workspace": {
+      "passed": 4,
+      "xml_report": "r09_workspace.xml",
+      "log": "r09_workspace.log",
+      "exit_code": 0
+    }
+  },
+  "full_suite_passed_in_batches": true,
+  "single_process_full_suite_verified": false,
+  "compiled_python_files": 264,
+  "javascript_syntax_checked": true,
+  "browser_smoke": {
+    "passed": [
+      "empty_home_create_to_interview",
+      "import_preview_register_select",
+      "freeze_acceptance_via_fields",
+      "freeze_external_spec_and_static_evidence",
+      "review_only_download",
+      "failure_diagnosis_learning_entry"
+    ],
+    "browser": "144.0.7559.96",
+    "transport": "Chromium in-memory DOM + explicit test fetch bridge -> real ASGI TestClient",
+    "page_errors": [],
+    "real_docker": false,
+    "real_model": false,
+    "business_results_synthetic": true
+  },
+  "browser_http_verified": false,
+  "real_docker_execution": false,
+  "real_model_inference": false,
+  "windows_verified": false,
+  "external_business_verified": false,
+  "production_ready": false,
+  "notes": "22 separate normal-exit pytest runs; two combined tool batches timed out, then affected groups rerun. Initial browser HTTP and offline route navigation blocked by administrator; in-memory DOM test bridge only. One import XML was overwritten during regrouping and the original 36-case batch was rerun with a new filename. pytest 9.0.2 outside declared <9 range."
+}

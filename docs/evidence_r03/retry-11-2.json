@@ -1,0 +1,38 @@
+{
+  "group": "11-2",
+  "files": [
+    "tests/test_v51.py",
+    "tests/test_v52.py"
+  ],
+  "exit_code": 0,
+  "seconds": 11.6,
+  "cases": [
+    {
+      "class": "tests.test_v51",
+      "name": "test_lock_cross_process",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v51",
+      "name": "test_lock_released_after_kill",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v51",
+      "name": "test_interruption_report_read_only",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v52",
+      "name": "test_repair_review_gate",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v52",
+      "name": "test_untrusted_failure_cannot_trigger_repair",
+      "passed": true
+    }
+  ],
+  "passed": 5,
+  "verified": true
+}

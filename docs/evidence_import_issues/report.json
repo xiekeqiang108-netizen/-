@@ -1,0 +1,152 @@
+{
+  "status": "passed",
+  "collected": 298,
+  "passed": 298,
+  "batches": [
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 4.437,
+      "log": "batch-01.log",
+      "batch": 1,
+      "expected": 38,
+      "passed": 38,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 5.134,
+      "log": "batch-02.log",
+      "batch": 2,
+      "expected": 37,
+      "passed": 37,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 22.191,
+      "log": "batch-03.log",
+      "batch": 3,
+      "expected": 37,
+      "passed": 37,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.445,
+      "log": "batch-04.log",
+      "batch": 4,
+      "expected": 26,
+      "passed": 26,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.18,
+      "log": "batch-05.log",
+      "batch": 5,
+      "expected": 17,
+      "passed": 17,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.778,
+      "log": "batch-06.log",
+      "batch": 6,
+      "expected": 10,
+      "passed": 10,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 11.099,
+      "log": "batch-07.log",
+      "batch": 7,
+      "expected": 30,
+      "passed": 30,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 4.692,
+      "log": "batch-08.log",
+      "batch": 8,
+      "expected": 16,
+      "passed": 16,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 15.509,
+      "log": "batch-09.log",
+      "batch": 9,
+      "expected": 12,
+      "passed": 12,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 11.57,
+      "log": "batch-10.log",
+      "batch": 10,
+      "expected": 16,
+      "passed": 16,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 4.231,
+      "log": "batch-11.log",
+      "batch": 11,
+      "expected": 17,
+      "passed": 17,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.728,
+      "log": "batch-12.log",
+      "batch": 12,
+      "expected": 18,
+      "passed": 18,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 14.19,
+      "log": "batch-13.log",
+      "batch": 13,
+      "expected": 18,
+      "passed": 18,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.329,
+      "log": "batch-14.log",
+      "batch": 14,
+      "expected": 6,
+      "passed": 6,
+      "verified": true
+    }
+  ],
+  "seconds": 110.513,
+  "limitations": [
+    "Batch 11 interrupted by tool timeout and rerun independently; only verified successful run counted.",
+    "Full Windows/browser/Docker/real-model acceptance not performed."
+  ]
+}

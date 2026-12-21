@@ -1,0 +1,108 @@
+{
+  "group": "04-3",
+  "files": [
+    "tests/test_test_supervisor.py",
+    "tests/test_udf25_acceptance.py"
+  ],
+  "exit_code": 0,
+  "seconds": 21.1,
+  "cases": [
+    {
+      "class": "tests.test_test_supervisor",
+      "name": "test_supervisor_exit_and_timeout",
+      "passed": true
+    },
+    {
+      "class": "tests.test_test_supervisor",
+      "name": "test_supervisor_batches",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_bad_hash",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_cross_project",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_cross_revision",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_cross_task",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_dependency",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_duplicate",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_duplicate_cases",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_empty_cases",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_failed",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_invalid_revision",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_missing",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_no_human",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_not_run",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_reappeared",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_self_dependency",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_stale_approval",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_acceptance.GateTests",
+      "name": "test_success",
+      "passed": true
+    }
+  ],
+  "passed": 19,
+  "verified": true
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="27" time="15.834" timestamp="2026-12-16T10:11:13.756257+00:00" hostname="4c7d43679cb4"><testcase classname="tests.test_udf25_r10e" name="test_new_project_draft_roundtrip" time="0.573" /><testcase classname="tests.test_udf25_r10e" name="test_path_and_content_guards" time="0.512" /><testcase classname="tests.test_udf25_r10e" name="test_stale_approval_and_requirement" time="0.272" /><testcase classname="tests.test_udf25_r10e" name="test_auth_and_import_boundary" time="0.181" /><testcase classname="tests.test_udf25_r10e" name="test_concurrent_save_and_tamper" time="0.208" /><testcase classname="tests.test_udf25_r10e" name="test_history_deletion_cannot_reset" time="0.120" /><testcase classname="tests.test_udf25_r10e" name="test_audit_failure_rolls_back" time="0.154" /><testcase classname="tests.test_udf25_r11" name="test_model_roundtrip_real_loopback" time="0.818" /><testcase classname="tests.test_udf25_r11" name="test_disabled_and_approval_binding" time="0.325" /><testcase classname="tests.test_udf25_r11" name="test_invalid_or_timeout_consumes_attempt" time="0.275" /><testcase classname="tests.test_udf25_r11" name="test_new_requirement_during_call" time="0.276" /><testcase classname="tests.test_udf25_r11" name="test_shared_budget_and_concurrent_reserve" time="0.357" /><testcase classname="tests.test_udf25_r11" name="test_receipt_history_tamper" time="0.432" /><testcase classname="tests.test_udf25_r11" name="test_deleted_history_blocks_budget" time="0.362" /><testcase classname="tests.test_udf25_r11" name="test_shared_budget_with_repair_record" time="0.451" /><testcase classname="tests.test_udf25_r11" name="test_history_and_reservation_tamper" time="0.458" /><testcase classname="tests.test_udf25_r11b" name="test_roundtrip_persist_merge" time="0.634" /><testcase classname="tests.test_udf25_r11b" name="test_bad_plan_and_approval" time="0.378" /><testcase classname="tests.test_udf25_r11b" name="test_invalid_retry_and_route_separation" time="0.448" /><testcase classname="tests.test_udf25_r11b" name="test_concurrent_and_cross_project" time="0.510" /><testcase classname="tests.test_udf25_r11b" name="test_artifact_tamper_and_missing" time="0.281" /><testcase classname="tests.test_udf25_r11b" name="test_requirement_change_and_disabled" time="0.196" /><testcase classname="tests.test_udf25_r11b" name="test_no_execution_and_saved_tamper" time="0.450" /><testcase classname="tests.test_udf25_r11b" name="test_model_architecture_proposal_and_freeze" time="0.819" /><testcase classname="tests.test_udf25_r11b" name="test_invalid_architecture_and_shared_attempt_limit" time="0.301" /><testcase classname="tests.test_udf25_r11b" name="test_loopback_architecture_and_two_batches" time="0.619"><failure message="KeyError: 'id'">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f190cd329d0&gt;
+enabled = None
+
+    def test_loopback_architecture_and_two_batches(monkeypatch,enabled):
+        import threading
+        from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+        _,_,url=setup();requests=[]
+        class Handler(BaseHTTPRequestHandler):
+            def do_POST(self):
+                body=json.loads(self.rfile.read(int(self.headers['Content-Length'])));requests.append(body)
+                ctx=json.loads(body['messages'][1]['content']);fp=ctx['context_fingerprint'];payload=ctx['context']
+                if payload['protocol']==mg.ARCH: result={'context_fingerprint':fp,**plan()}
+                else:
+                    texts={'core.py':'def total(x):\n    return x+1\n','main.py':'from core import total\nprint(total(2))\n','README.md':'Review before manual run.','requirements.txt':''}
+                    result={'context_fingerprint':fp,'files':[{'path':path,'content':texts[path]} for path in payload['module']['paths']]}
+                raw=json.dumps(envelope(result)).encode();self.send_response(200);self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
+            def log_message(self,*args):pass
+        server=ThreadingHTTPServer(('127.0.0.1',0),Handler);thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
+        try:
+            monkeypatch.setattr(lm,'ENDPOINT',f'http://127.0.0.1:{server.server_port}/api/chat')
+            p=client.post(url+'/modules/architecture/preview').json();assert not requests
+&gt;           r=client.post(url+'/modules/architecture/'+p['id']+'/run',json={'fingerprint':p['fingerprint'],'confirmed':True});assert r.status_code==200,r.text
+                                                       ^^^^^^^
+E           KeyError: 'id'
+
+tests/test_udf25_r11b.py:177: KeyError</failure></testcase><testcase classname="tests.test_udf25_r11b" name="test_batch_unknown_retry_and_budget" time="0.237"><failure message="AssertionError: {&quot;detail&quot;:&quot;模块计划、依赖、源码、模型额度或历史证据未通过校验&quot;}&#10;assert 409 == 200&#10; +  where 409 = &lt;Response [409 Conflict]&gt;.status_code">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f190c37cbd0&gt;
+enabled = None
+
+    def test_batch_unknown_retry_and_budget(monkeypatch,enabled):
+        import httpx
+        from sqlalchemy import select,func
+        from app.udf25 import new_project_model as nm
+&gt;       _,_,url=setup();freeze(url);p=preview(url,'core')
+                                      ^^^^^^^^^^^^^^^^^^^
+
+tests/test_udf25_r11b.py:191: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+url = '/api/v91/projects/33/new-project-draft/33', mid = 'core'
+
+    def preview(url,mid):
+&gt;       r=client.post(url+'/modules/batch/preview',json={'module_id':mid});assert r.status_code==200,r.text
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: {"detail":"模块计划、依赖、源码、模型额度或历史证据未通过校验"}
+E       assert 409 == 200
+E        +  where 409 = &lt;Response [409 Conflict]&gt;.status_code
+
+tests/test_udf25_r11b.py:26: AssertionError</failure></testcase></testsuite></testsuites>

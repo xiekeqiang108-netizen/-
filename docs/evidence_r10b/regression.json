@@ -1,0 +1,57 @@
+{
+  "version": "R10B",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "collected": 583,
+  "passed": 294,
+  "not_rerun": 289,
+  "failed_final_batches": 0,
+  "skipped_final_batches": 0,
+  "subtests_terminal_reported": 6,
+  "new_specialty_passed": 18,
+  "groups": {
+    "base": {
+      "passed": 121,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10b/base.xml"
+    },
+    "execution": {
+      "passed": 36,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10b/execution.xml"
+    },
+    "gateway": {
+      "passed": 28,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10b/gateway.xml"
+    },
+    "new": {
+      "passed": 18,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10b/new.xml"
+    },
+    "quality": {
+      "passed": 38,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10b/quality.xml"
+    },
+    "repair": {
+      "passed": 53,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10b/repair.xml"
+    }
+  },
+  "python_compile_files": 271,
+  "javascript_syntax": true,
+  "local_http_test_service_verified": true,
+  "cloud_transport_substitute_verified": true,
+  "real_ollama_verified": false,
+  "real_cloud_verified": false,
+  "browser_verified": false,
+  "windows_verified": false,
+  "docker_verified": false,
+  "production_ready": false,
+  "fully_closed": 0,
+  "original_issues": 35,
+  "notes": "Current version grouped subset only. Initial collection error fixed TestClient auth. Test substitutes not actual model inference. Python and pytest versions outside target dependency range."
+}

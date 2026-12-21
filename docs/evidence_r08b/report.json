@@ -1,0 +1,115 @@
+{
+  "build": "R08B",
+  "base_sha256": "981ea6627136fd414e074279de9d29a8a65ef4038f1f3ab315cd7082e6f6e00c",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "pytest": "9.0.2"
+  },
+  "groups": {
+    "core": {
+      "passed": 100,
+      "xml_file": "core.xml",
+      "seconds": 6.383,
+      "exit_code": 0
+    },
+    "import": {
+      "passed": 40,
+      "xml_file": "import.xml",
+      "seconds": 12.489,
+      "exit_code": 0
+    },
+    "learning": {
+      "passed": 27,
+      "xml_file": "learning.xml",
+      "seconds": 6.894,
+      "exit_code": 0
+    },
+    "model_workspace": {
+      "passed": 64,
+      "xml_file": "model_workspace.xml",
+      "seconds": 12.701,
+      "exit_code": 0
+    },
+    "old_a": {
+      "passed": 38,
+      "xml_file": "old_a.xml",
+      "seconds": 3.478,
+      "exit_code": 0
+    },
+    "old_b": {
+      "passed": 50,
+      "xml_file": "old_b.xml",
+      "seconds": 17.738,
+      "exit_code": 0
+    },
+    "old_c1": {
+      "passed": 25,
+      "xml_file": "old_c1.xml",
+      "seconds": 25.995,
+      "exit_code": 0
+    },
+    "old_c2": {
+      "passed": 27,
+      "xml_file": "old_c2.xml",
+      "seconds": 17.86,
+      "exit_code": 0
+    },
+    "old_d1": {
+      "passed": 29,
+      "xml_file": "old_d1.xml",
+      "seconds": 4.881,
+      "exit_code": 0
+    },
+    "old_d2a": {
+      "passed": 14,
+      "xml_file": "old_d2a.xml",
+      "seconds": 23.379,
+      "exit_code": 0
+    },
+    "old_d2b": {
+      "passed": 12,
+      "xml_file": "old_d2b.xml",
+      "seconds": 9.995,
+      "exit_code": 0
+    },
+    "paired_a": {
+      "passed": 20,
+      "xml_file": "paired_a.xml",
+      "seconds": 6.54,
+      "exit_code": 0
+    },
+    "paired_b": {
+      "passed": 27,
+      "xml_file": "paired_b.xml",
+      "seconds": 14.467,
+      "exit_code": 0
+    },
+    "runner": {
+      "passed": 44,
+      "xml_file": "runner.xml",
+      "seconds": 14.146,
+      "exit_code": 0
+    }
+  },
+  "unique_passed": 517,
+  "collected": 517,
+  "identity_matched": true,
+  "subtests_passed": 6,
+  "new_tests_passed": 8,
+  "failed": 0,
+  "skipped": 0,
+  "not_rerun": 0,
+  "full_suite_passed_in_batches": true,
+  "single_process_full_suite_verified": false,
+  "timed_out_batches": [
+    "v50-v76 first combined attempt",
+    "v91-v100 first combined attempt"
+  ],
+  "compiled_python_files": 257,
+  "javascript_syntax_checked": true,
+  "real_docker_execution": false,
+  "real_model_inference": false,
+  "windows_verified": false,
+  "production_ready": false
+}

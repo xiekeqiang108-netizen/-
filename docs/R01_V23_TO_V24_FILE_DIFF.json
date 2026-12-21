@@ -1,0 +1,72 @@
+{
+  "added": [
+    "app/import_tasks.py",
+    "docs/IMPORT_TASKS_R24.md",
+    "docs/evidence_import_tasks/batch-01.json",
+    "docs/evidence_import_tasks/batch-01.log",
+    "docs/evidence_import_tasks/batch-01.xml",
+    "docs/evidence_import_tasks/batch-02.json",
+    "docs/evidence_import_tasks/batch-02.log",
+    "docs/evidence_import_tasks/batch-02.xml",
+    "docs/evidence_import_tasks/batch-03.json",
+    "docs/evidence_import_tasks/batch-03.log",
+    "docs/evidence_import_tasks/batch-03.xml",
+    "docs/evidence_import_tasks/batch-04.json",
+    "docs/evidence_import_tasks/batch-04.log",
+    "docs/evidence_import_tasks/batch-04.xml",
+    "docs/evidence_import_tasks/batch-05.json",
+    "docs/evidence_import_tasks/batch-05.log",
+    "docs/evidence_import_tasks/batch-05.xml",
+    "docs/evidence_import_tasks/batch-06.json",
+    "docs/evidence_import_tasks/batch-06.log",
+    "docs/evidence_import_tasks/batch-06.xml",
+    "docs/evidence_import_tasks/batch-07.json",
+    "docs/evidence_import_tasks/batch-07.log",
+    "docs/evidence_import_tasks/batch-07.xml",
+    "docs/evidence_import_tasks/batch-08.json",
+    "docs/evidence_import_tasks/batch-08.log",
+    "docs/evidence_import_tasks/batch-08.xml",
+    "docs/evidence_import_tasks/batch-09.json",
+    "docs/evidence_import_tasks/batch-09.log",
+    "docs/evidence_import_tasks/batch-09.xml",
+    "docs/evidence_import_tasks/batch-10.json",
+    "docs/evidence_import_tasks/batch-10.log",
+    "docs/evidence_import_tasks/batch-10.xml",
+    "docs/evidence_import_tasks/batch-11.json",
+    "docs/evidence_import_tasks/batch-11.log",
+    "docs/evidence_import_tasks/batch-11.xml",
+    "docs/evidence_import_tasks/batch-12.json",
+    "docs/evidence_import_tasks/batch-12.log",
+    "docs/evidence_import_tasks/batch-12.xml",
+    "docs/evidence_import_tasks/batch-13.json",
+    "docs/evidence_import_tasks/batch-13.log",
+    "docs/evidence_import_tasks/batch-13.xml",
+    "docs/evidence_import_tasks/batch-14.json",
+    "docs/evidence_import_tasks/batch-14.log",
+    "docs/evidence_import_tasks/batch-14.xml",
+    "docs/evidence_import_tasks/collection.log",
+    "docs/evidence_import_tasks/groups.json",
+    "docs/evidence_import_tasks/report.json",
+    "docs/evidence_import_tasks/special.log",
+    "docs/整改台账_整改任务24.md",
+    "tests/test_import_tasks.py"
+  ],
+  "removed": [],
+  "modified": [
+    {
+      "path": "app/baseline.py",
+      "v23_bytes": 2686,
+      "v24_bytes": 2932
+    },
+    {
+      "path": "app/main.py",
+      "v23_bytes": 69114,
+      "v24_bytes": 69210
+    },
+    {
+      "path": "app/static/workbench.js",
+      "v23_bytes": 28123,
+      "v24_bytes": 29033
+    }
+  ]
+}

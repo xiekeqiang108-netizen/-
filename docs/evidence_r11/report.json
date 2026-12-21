@@ -1,0 +1,53 @@
+{
+  "version": "R11",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "collected": 618,
+  "passed": 227,
+  "not_rerun": 391,
+  "failed_final_batches": 0,
+  "skipped_final_batches": 0,
+  "identity_matched": true,
+  "full_suite_passed_in_batches": false,
+  "subtests_terminal_reported": 6,
+  "new_specialty_passed": 9,
+  "groups": {
+    "new_final": {
+      "passed": 16,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11/new_final.xml"
+    },
+    "repair": {
+      "passed": 23,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11/repair.xml"
+    },
+    "learning": {
+      "passed": 34,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11/learning.xml"
+    },
+    "env": {
+      "passed": 33,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11/env.xml"
+    },
+    "base": {
+      "passed": 121,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11/base.xml"
+    }
+  },
+  "python_compile_files": 280,
+  "javascript_syntax": true,
+  "real_loopback_http_stub_verified": true,
+  "real_model_verified": false,
+  "real_docker_verified": false,
+  "windows_verified": false,
+  "browser_verified": false,
+  "original_issues": 35,
+  "fully_closed": 0,
+  "production_ready": false,
+  "notes": "New ordinary project local generation, exact receipt and source binding; real HTTP stub, no actual model inference. 391 tests not rerun. Python/pytest outside target. Preliminary new.xml and old.xml retained but not counted. No browser run."
+}

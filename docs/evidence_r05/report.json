@@ -1,0 +1,21 @@
+{
+  "build": "R05",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "pytest": "9.0.2",
+    "sqlalchemy": "2.0.50",
+    "fastapi": "0.128.2"
+  },
+  "focused_passed": 16,
+  "combined_passed": 156,
+  "subtests_reported": 6,
+  "unique_passed": 156,
+  "collected": 438,
+  "not_rerun": 282,
+  "full_suite_passed": false,
+  "compiled_python_files": 238,
+  "js_syntax": true,
+  "production_ready": false,
+  "policy": "review reservation only; no runner; recovery to separate directory only"
+}

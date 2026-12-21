@@ -1,0 +1,62 @@
+{
+  "build": "R07B",
+  "base_sha256": "a5aa630c1098beebf8b198079456315f2fb40058ae01012295993d1177fb2f19",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "pytest": "9.0.2",
+    "sqlalchemy": "2.0.50",
+    "fastapi": "0.128.2"
+  },
+  "groups": {
+    "linked": {
+      "independent_passed": 88,
+      "xml_tests": 88,
+      "seconds": 20.649,
+      "identity_match": true,
+      "exit_code": 0
+    },
+    "other": {
+      "independent_passed": 100,
+      "xml_tests": 106,
+      "seconds": 7.582,
+      "identity_match": true,
+      "exit_code": 0
+    },
+    "import": {
+      "independent_passed": 33,
+      "xml_tests": 33,
+      "seconds": 3.002,
+      "identity_match": true,
+      "exit_code": 0
+    },
+    "legacy": {
+      "independent_passed": 7,
+      "xml_tests": 7,
+      "seconds": 10.721,
+      "identity_match": true,
+      "exit_code": 0
+    },
+    "special": {
+      "independent_passed": 24,
+      "xml_tests": 24,
+      "seconds": 7.316,
+      "identity_match": true,
+      "exit_code": 0
+    }
+  },
+  "unique_passed": 228,
+  "subtests_reported": 6,
+  "new_tests_passed": 10,
+  "collected": 497,
+  "not_verified_this_build": 269,
+  "full_suite_passed": false,
+  "compiled_python_files": 253,
+  "javascript_files_checked": 1,
+  "broad_regression": "timed out, not counted; split into four verified nonoverlapping groups",
+  "docker_cli_available": false,
+  "real_docker_execution": false,
+  "real_model_inference": false,
+  "windows_verified": false,
+  "production_ready": false
+}

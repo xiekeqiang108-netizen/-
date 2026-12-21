@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 11.067,
+  "log": "batch-01.log",
+  "expected": 24,
+  "passed": 24,
+  "identity": true
+}

@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "collected": 286,
+  "passed": 286,
+  "batches": [
+    {
+      "batch": 1,
+      "expected": 38,
+      "passed": 38,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 6.144
+    },
+    {
+      "batch": 2,
+      "expected": 46,
+      "passed": 46,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 5.893
+    },
+    {
+      "batch": 3,
+      "expected": 24,
+      "passed": 24,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 19.242
+    },
+    {
+      "batch": 4,
+      "expected": 29,
+      "passed": 29,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 3.178
+    },
+    {
+      "batch": 5,
+      "expected": 10,
+      "passed": 10,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 3.175
+    },
+    {
+      "batch": 6,
+      "expected": 21,
+      "passed": 21,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 4.635
+    },
+    {
+      "batch": 7,
+      "expected": 24,
+      "passed": 24,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 11.144
+    },
+    {
+      "batch": 8,
+      "expected": 12,
+      "passed": 12,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 7.684
+    },
+    {
+      "batch": 9,
+      "expected": 16,
+      "passed": 16,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 11.875
+    },
+    {
+      "batch": 10,
+      "expected": 15,
+      "passed": 15,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 12.029
+    },
+    {
+      "batch": 11,
+      "expected": 19,
+      "passed": 19,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 4.295
+    },
+    {
+      "batch": 12,
+      "expected": 16,
+      "passed": 16,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 4.639
+    },
+    {
+      "batch": 13,
+      "expected": 16,
+      "passed": 16,
+      "verified": true,
+      "exit_code": 0,
+      "seconds": 12.931
+    }
+  ],
+  "seconds": 106.864,
+  "scope": "Linux container, batch pytest; no real model, Docker, Windows or browser verification"
+}

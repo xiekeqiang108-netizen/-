@@ -1,0 +1,16 @@
+{
+  "group": "paired_a",
+  "exit_code": 0,
+  "seconds": 11.501,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_paired_execution.py",
+    "tests/test_paired_recovery.py",
+    "tests/test_paired_repair.py",
+    "tests/test_paired_workspace.py",
+    "--junitxml=docs/evidence_r08c/paired_a.xml"
+  ]
+}

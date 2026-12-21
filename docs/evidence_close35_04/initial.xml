@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="5" skipped="0" tests="12" time="12.872" timestamp="2026-12-17T13:56:15.727040+00:00" hostname="a900d236f625"><testcase classname="tests.test_windows_job_contract" name="test_launch_order[True]" time="0.005" /><testcase classname="tests.test_windows_job_contract" name="test_launch_order[False]" time="0.002" /><testcase classname="tests.test_windows_job_contract" name="test_cleanup_contract[0-0-False-False-expected0]" time="0.002"><failure message="NameError: name 'active' is not defined">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7fa2ad4e8cb0&gt;
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-5/test_cleanup_contract_0_0_Fals0')
+code = 0, active = 0, error = False, timeout = False
+expected = ('passed', 0, True, False)
+
+    @pytest.mark.parametrize('code,active,error,timeout,expected',[
+        (0,0,False,False,('passed',0,True,False)),
+        (0,1,False,False,('passed',0,True,True)),
+        (7,0,False,False,('failed',7,True,False)),
+        (0,0,True,False,('passed',0,False,False)),
+        (0,2,False,True,('timeout',None,True,True)),
+    ])
+    def test_cleanup_contract(monkeypatch,tmp_path,code,active,error,timeout,expected):
+        events=[]
+&gt;       class Job:
+
+tests/test_windows_job_contract.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    class Job:
+&gt;       count=active
+              ^^^^^^
+E       NameError: name 'active' is not defined
+
+tests/test_windows_job_contract.py:48: NameError</failure></testcase><testcase classname="tests.test_windows_job_contract" name="test_cleanup_contract[0-1-False-False-expected1]" time="0.002"><failure message="NameError: name 'active' is not defined">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7fa2ad5cbac0&gt;
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-5/test_cleanup_contract_0_1_Fals0')
+code = 0, active = 1, error = False, timeout = False
+expected = ('passed', 0, True, True)
+
+    @pytest.mark.parametrize('code,active,error,timeout,expected',[
+        (0,0,False,False,('passed',0,True,False)),
+        (0,1,False,False,('passed',0,True,True)),
+        (7,0,False,False,('failed',7,True,False)),
+        (0,0,True,False,('passed',0,False,False)),
+        (0,2,False,True,('timeout',None,True,True)),
+    ])
+    def test_cleanup_contract(monkeypatch,tmp_path,code,active,error,timeout,expected):
+        events=[]
+&gt;       class Job:
+
+tests/test_windows_job_contract.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    class Job:
+&gt;       count=active
+              ^^^^^^
+E       NameError: name 'active' is not defined
+
+tests/test_windows_job_contract.py:48: NameError</failure></testcase><testcase classname="tests.test_windows_job_contract" name="test_cleanup_contract[7-0-False-False-expected2]" time="0.001"><failure message="NameError: name 'active' is not defined">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7fa2ad5cbdf0&gt;
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-5/test_cleanup_contract_7_0_Fals0')
+code = 7, active = 0, error = False, timeout = False
+expected = ('failed', 7, True, False)
+
+    @pytest.mark.parametrize('code,active,error,timeout,expected',[
+        (0,0,False,False,('passed',0,True,False)),
+        (0,1,False,False,('passed',0,True,True)),
+        (7,0,False,False,('failed',7,True,False)),
+        (0,0,True,False,('passed',0,False,False)),
+        (0,2,False,True,('timeout',None,True,True)),
+    ])
+    def test_cleanup_contract(monkeypatch,tmp_path,code,active,error,timeout,expected):
+        events=[]
+&gt;       class Job:
+
+tests/test_windows_job_contract.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    class Job:
+&gt;       count=active
+              ^^^^^^
+E       NameError: name 'active' is not defined
+
+tests/test_windows_job_contract.py:48: NameError</failure></testcase><testcase classname="tests.test_windows_job_contract" name="test_cleanup_contract[0-0-True-False-expected3]" time="0.002"><failure message="NameError: name 'active' is not defined">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7fa2ad44a750&gt;
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-5/test_cleanup_contract_0_0_True0')
+code = 0, active = 0, error = True, timeout = False
+expected = ('passed', 0, False, False)
+
+    @pytest.mark.parametrize('code,active,error,timeout,expected',[
+        (0,0,False,False,('passed',0,True,False)),
+        (0,1,False,False,('passed',0,True,True)),
+        (7,0,False,False,('failed',7,True,False)),
+        (0,0,True,False,('passed',0,False,False)),
+        (0,2,False,True,('timeout',None,True,True)),
+    ])
+    def test_cleanup_contract(monkeypatch,tmp_path,code,active,error,timeout,expected):
+        events=[]
+&gt;       class Job:
+
+tests/test_windows_job_contract.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    class Job:
+&gt;       count=active
+              ^^^^^^
+E       NameError: name 'active' is not defined
+
+tests/test_windows_job_contract.py:48: NameError</failure></testcase><testcase classname="tests.test_windows_job_contract" name="test_cleanup_contract[0-2-False-True-expected4]" time="0.002"><failure message="NameError: name 'active' is not defined">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7fa2ad44b650&gt;
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-5/test_cleanup_contract_0_2_Fals0')
+code = 0, active = 2, error = False, timeout = True
+expected = ('timeout', None, True, True)
+
+    @pytest.mark.parametrize('code,active,error,timeout,expected',[
+        (0,0,False,False,('passed',0,True,False)),
+        (0,1,False,False,('passed',0,True,True)),
+        (7,0,False,False,('failed',7,True,False)),
+        (0,0,True,False,('passed',0,False,False)),
+        (0,2,False,True,('timeout',None,True,True)),
+    ])
+    def test_cleanup_contract(monkeypatch,tmp_path,code,active,error,timeout,expected):
+        events=[]
+&gt;       class Job:
+
+tests/test_windows_job_contract.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    class Job:
+&gt;       count=active
+              ^^^^^^
+E       NameError: name 'active' is not defined
+
+tests/test_windows_job_contract.py:48: NameError</failure></testcase><testcase classname="tests.test_test_supervisor" name="test_supervisor_exit_and_timeout" time="5.424" /><testcase classname="tests.test_test_supervisor" name="test_supervisor_batches" time="4.150" /><testcase classname="tests.test_test_supervisor" name="test_supervisor_rejects_mismatched_xml" time="0.003" /><testcase classname="tests.test_test_supervisor" name="test_supervisor_timeout_cleans_group_and_temp" time="3.061" /><testcase classname="tests.test_test_supervisor" name="test_supervisor_rejects_success_with_live_group" time="0.036" /></testsuite></testsuites>

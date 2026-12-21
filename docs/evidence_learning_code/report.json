@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "collected": 229,
+  "passed": 229,
+  "batches": [
+    {
+      "batch": 1,
+      "passed": 36,
+      "expected": 36,
+      "exit_code": 0,
+      "seconds": 17.198,
+      "verified": true
+    },
+    {
+      "batch": 2,
+      "passed": 27,
+      "expected": 27,
+      "exit_code": 0,
+      "seconds": 7.105,
+      "verified": true
+    },
+    {
+      "batch": 3,
+      "passed": 21,
+      "expected": 21,
+      "exit_code": 0,
+      "seconds": 3.48,
+      "verified": true
+    },
+    {
+      "batch": 4,
+      "passed": 10,
+      "expected": 10,
+      "exit_code": 0,
+      "seconds": 3.738,
+      "verified": true
+    },
+    {
+      "batch": 5,
+      "passed": 25,
+      "expected": 25,
+      "exit_code": 0,
+      "seconds": 4.485,
+      "verified": true
+    },
+    {
+      "batch": 6,
+      "passed": 21,
+      "expected": 21,
+      "exit_code": 0,
+      "seconds": 13.374,
+      "verified": true
+    },
+    {
+      "batch": 7,
+      "passed": 10,
+      "expected": 10,
+      "exit_code": 0,
+      "seconds": 18.828,
+      "verified": true
+    },
+    {
+      "batch": 8,
+      "passed": 17,
+      "expected": 17,
+      "exit_code": 0,
+      "seconds": 13.102,
+      "verified": true
+    },
+    {
+      "batch": 9,
+      "passed": 16,
+      "expected": 16,
+      "exit_code": 0,
+      "seconds": 4.394,
+      "verified": true
+    },
+    {
+      "batch": 10,
+      "passed": 19,
+      "expected": 19,
+      "exit_code": 0,
+      "seconds": 3.981,
+      "verified": true
+    },
+    {
+      "batch": 11,
+      "passed": 17,
+      "expected": 17,
+      "exit_code": 0,
+      "seconds": 14.29,
+      "verified": true
+    },
+    {
+      "batch": 12,
+      "passed": 10,
+      "expected": 10,
+      "exit_code": 0,
+      "seconds": 6.459,
+      "verified": true
+    }
+  ],
+  "seconds": 110.434,
+  "runner": "independent pytest batches; XML identity verified",
+  "timeout_note": "batch 7 interrupted by outer tool timeout; independently rerun with normal exit",
+  "specialized": "16 passed in 1.65s",
+  "real_model": false,
+  "real_docker": false,
+  "windows": false,
+  "production_ready": false
+}

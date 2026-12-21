@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 13.631,
+  "log": "final-06.log",
+  "passed": 10,
+  "expected": 10,
+  "files": [
+    "tests/test_v55.py",
+    "tests/test_v56.py",
+    "tests/test_v57.py",
+    "tests/test_v58.py",
+    "tests/test_v59.py",
+    "tests/test_v60.py",
+    "tests/test_v61.py",
+    "tests/test_v62.py"
+  ]
+}

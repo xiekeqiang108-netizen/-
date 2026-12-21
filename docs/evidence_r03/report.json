@@ -1,0 +1,317 @@
+{
+  "collected": 422,
+  "r02_previously_verified": 269,
+  "r03_retested_previous_incomplete": 149,
+  "r03_new_migration_passed": 4,
+  "r03_combined_workspace_migration_passed": 13,
+  "groups": [
+    {
+      "group": "04-1",
+      "files": [
+        "tests/test_project_import.py",
+        "tests/test_project_inspection.py"
+      ],
+      "expected": 15,
+      "passed": 15,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "04-2",
+      "files": [
+        "tests/test_runner_cleanup.py",
+        "tests/test_runner_output.py"
+      ],
+      "expected": 7,
+      "passed": 7,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "native"
+    },
+    {
+      "group": "04-3",
+      "files": [
+        "tests/test_test_supervisor.py",
+        "tests/test_udf25_acceptance.py"
+      ],
+      "expected": 19,
+      "passed": 19,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "native"
+    },
+    {
+      "group": "04-4",
+      "files": [
+        "tests/test_udf25_commands.py"
+      ],
+      "expected": 14,
+      "passed": 14,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "06-1",
+      "files": [
+        "tests/test_udf25_workspace.py",
+        "tests/test_udf25_workspace_api.py"
+      ],
+      "expected": 20,
+      "passed": 20,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "06-2",
+      "files": [
+        "tests/test_v100.py",
+        "tests/test_v11.py"
+      ],
+      "expected": 7,
+      "passed": 7,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "native"
+    },
+    {
+      "group": "06-3",
+      "files": [
+        "tests/test_v15.py",
+        "tests/test_v20.py"
+      ],
+      "expected": 5,
+      "passed": 5,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "06-4",
+      "files": [
+        "tests/test_v21.py"
+      ],
+      "expected": 3,
+      "passed": 3,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "11-1",
+      "files": [
+        "tests/test_v49.py",
+        "tests/test_v50.py"
+      ],
+      "expected": 10,
+      "passed": 10,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "11-2",
+      "files": [
+        "tests/test_v51.py",
+        "tests/test_v52.py"
+      ],
+      "expected": 5,
+      "passed": 5,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "11-3",
+      "files": [
+        "tests/test_v53.py",
+        "tests/test_v54.py"
+      ],
+      "expected": 4,
+      "passed": 4,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "native"
+    },
+    {
+      "group": "11-4",
+      "files": [
+        "tests/test_v55.py"
+      ],
+      "expected": 1,
+      "passed": 1,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "native"
+    },
+    {
+      "group": "12-1",
+      "files": [
+        "tests/test_v56.py",
+        "tests/test_v57.py"
+      ],
+      "expected": 2,
+      "passed": 2,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "12-2",
+      "files": [
+        "tests/test_v58.py",
+        "tests/test_v59.py"
+      ],
+      "expected": 3,
+      "passed": 3,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "12-3",
+      "files": [
+        "tests/test_v60.py",
+        "tests/test_v61.py"
+      ],
+      "expected": 3,
+      "passed": 3,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "native"
+    },
+    {
+      "group": "12-4",
+      "files": [
+        "tests/test_v62.py"
+      ],
+      "expected": 1,
+      "passed": 1,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "14-1",
+      "files": [
+        "tests/test_v70.py",
+        "tests/test_v71.py"
+      ],
+      "expected": 3,
+      "passed": 3,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "native"
+    },
+    {
+      "group": "14-2",
+      "files": [
+        "tests/test_v72.py",
+        "tests/test_v73.py"
+      ],
+      "expected": 3,
+      "passed": 3,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "14-3",
+      "files": [
+        "tests/test_v74.py",
+        "tests/test_v75.py"
+      ],
+      "expected": 2,
+      "passed": 2,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "14-4",
+      "files": [
+        "tests/test_v76.py"
+      ],
+      "expected": 6,
+      "passed": 6,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "17-1",
+      "files": [
+        "tests/test_v91.py",
+        "tests/test_v92.py"
+      ],
+      "expected": 6,
+      "passed": 6,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    },
+    {
+      "group": "17-2",
+      "files": [
+        "tests/test_v93.py",
+        "tests/test_v94.py"
+      ],
+      "expected": 5,
+      "passed": 5,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "native"
+    },
+    {
+      "group": "17-3",
+      "files": [
+        "tests/test_v95.py",
+        "tests/test_v96.py"
+      ],
+      "expected": 3,
+      "passed": 3,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "native"
+    },
+    {
+      "group": "17-4",
+      "files": [
+        "tests/test_v97.py"
+      ],
+      "expected": 2,
+      "passed": 2,
+      "exit_code": 0,
+      "identity_match": true,
+      "verified": true,
+      "interpreter": "system-python-child-override"
+    }
+  ],
+  "full_r03_suite_rerun": false,
+  "production_ready": false
+}

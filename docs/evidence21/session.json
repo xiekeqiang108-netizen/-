@@ -1,0 +1,46 @@
+[
+  {
+    "action": "test",
+    "affected": 233,
+    "budget_bytes": 2600,
+    "context_bytes": 1285,
+    "parsed": 0,
+    "passed": true,
+    "reused": 458,
+    "revision": "5d420bbbf7d1e7d01f4f7aec60e64977498a3c69f266a4272ca7b478128d2266",
+    "seconds": 35.815,
+    "source_bytes": 1999332,
+    "tests": 4,
+    "time": "2026-12-20T15:11:12+00:00",
+    "topic": "receipt"
+  },
+  {
+    "action": "remember",
+    "affected": 233,
+    "budget_bytes": 2600,
+    "context_bytes": 1440,
+    "parsed": 0,
+    "reused": 458,
+    "revision": "5d420bbbf7d1e7d01f4f7aec60e64977498a3c69f266a4272ca7b478128d2266",
+    "seconds": 0.18,
+    "source_bytes": 1999332,
+    "tests": 4,
+    "time": "2026-12-20T15:11:57+00:00",
+    "topic": "receipt"
+  },
+  {
+    "action": "test",
+    "affected": 239,
+    "budget_bytes": 2600,
+    "context_bytes": 1051,
+    "parsed": 0,
+    "passed": true,
+    "reused": 458,
+    "revision": "5d420bbbf7d1e7d01f4f7aec60e64977498a3c69f266a4272ca7b478128d2266",
+    "seconds": 12.067,
+    "source_bytes": 1999332,
+    "tests": 3,
+    "time": "2026-12-20T15:11:58+00:00",
+    "topic": "github"
+  }
+]

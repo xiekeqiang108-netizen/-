@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="4" time="2.582" timestamp="2026-12-16T00:41:41.057683+00:00" hostname="94461c1f73a1"><testcase classname="tests.test_v53" name="test_paired_checkpoint" time="0.358" /><testcase classname="tests.test_v53" name="test_dirty_checkpoint" time="0.083" /><testcase classname="tests.test_v54" name="test_project_grant" time="0.002" /><testcase classname="tests.test_v54" name="test_gateway_project_boundary" time="0.100"><failure message="sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: projects&#10;[SQL: SELECT projects.id AS projects_id, projects.name AS projects_name, projects.slug AS projects_slug, projects.description AS projects_description, projects.status AS projects_status, projects.created_at AS projects_created_at &#10;FROM projects &#10;WHERE projects.id = ?]&#10;[parameters: (13,)]&#10;(Background on this error at: https://sqlalche.me/e/20/e3q8)">self = &lt;sqlalchemy.engine.base.Connection object at 0x7f0c4a683cb0&gt;
+dialect = &lt;sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x7f0c4aee06e0&gt;
+context = &lt;sqlalchemy.dialects.sqlite.base.SQLiteExecutionContext object at 0x7f0c4a5942f0&gt;
+statement = &lt;sqlalchemy.dialects.sqlite.base.SQLiteCompiler object at 0x7f0c4a683e00&gt;
+parameters = [(13,)]
+
+    def _exec_single_context(
+        self,
+        dialect: Dialect,
+        context: ExecutionContext,
+        statement: Union[str, Compiled],
+        parameters: Optional[_AnyMultiExecuteParams],
+    ) -&gt; CursorResult[Any]:
+        """continue the _execute_context() method for a single DBAPI
+        cursor.execute() or cursor.executemany() call.
+    
+        """
+        if dialect.bind_typing is BindTyping.SETINPUTSIZES:
+            generic_setinputsizes = context._prepare_set_input_sizes()
+    
+            if generic_setinputsizes:
+                try:
+                    dialect.do_set_input_sizes(
+                        context.cursor, generic_setinputsizes, context
+                    )
+                except BaseException as e:
+                    self._handle_dbapi_exception(
+                        e, str(statement), parameters, None, context
+                    )
+    
+        cursor, str_statement, parameters = (
+            context.cursor,
+            context.statement,
+            context.parameters,
+        )
+    
+        effective_parameters: Optional[_AnyExecuteParams]
+    
+        if not context.executemany:
+            effective_parameters = parameters[0]
+        else:
+            effective_parameters = parameters
+    
+        if self._has_events or self.engine._has_events:
+            for fn in self.dispatch.before_cursor_execute:
+                str_statement, effective_parameters = fn(
+                    self,
+                    cursor,
+                    str_statement,
+                    effective_parameters,
+                    context,
+                    context.executemany,
+                )
+    
+        if self._echo:
+            self._log_info(str_statement)
+    
+            stats = context._get_cache_stats()
+    
+            if not self.engine.hide_parameters:
+                self._log_info(
+                    "[%s] %r",
+                    stats,
+                    sql_util._repr_params(
+                        effective_parameters,
+                        batches=10,
+                        ismulti=context.executemany,
+                    ),
+                )
+            else:
+                self._log_info(
+                    "[%s] [SQL parameters hidden due to hide_parameters=True]",
+                    stats,
+                )
+    
+        evt_handled: bool = False
+        try:
+            if context.execute_style is ExecuteStyle.EXECUTEMANY:
+                effective_parameters = cast(
+                    "_CoreMultiExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_executemany:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_executemany(
+                        cursor,
+                        str_statement,
+                        effective_parameters,
+                        context,
+                    )
+            elif not effective_parameters and context.no_parameters:
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute_no_params:
+                        if fn(cursor, str_statement, context):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+                    self.dialect.do_execute_no_params(
+                        cursor, str_statement, context
+                    )
+            else:
+                effective_parameters = cast(
+                    "_CoreSingleExecuteParams", effective_parameters
+                )
+                if self.dialect._has_events:
+                    for fn in self.dialect.dispatch.do_execute:
+                        if fn(
+                            cursor,
+                            str_statement,
+                            effective_parameters,
+                            context,
+                        ):
+                            evt_handled = True
+                            break
+                if not evt_handled:
+&gt;                   self.dialect.do_execute(
+                        cursor, str_statement, effective_parameters, context
+                    )
+
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1969: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x7f0c4aee06e0&gt;
+cursor = &lt;sqlite3.Cursor object at 0x7f0c4a3d81c0&gt;
+statement = 'SELECT projects.id AS projects_id, projects.name AS projects_name, projects.slug AS projects_slug, projects.descripti...projects.status AS projects_status, projects.created_at AS projects_created_at \nFROM projects \nWHERE projects.id = ?'
+parameters = (13,)
+context = &lt;sqlalchemy.dialects.sqlite.base.SQLiteExecutionContext object at 0x7f0c4a5942f0&gt;
+
+    def do_execute(self, cursor, statement, parameters, context=None):
+&gt;       cursor.execute(statement, parameters)
+E       sqlite3.OperationalError: no such table: projects
+
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/default.py:952: OperationalError
+
+The above exception was the direct cause of the following exception:
+
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f0c4a751e00&gt;
+
+    def test_gateway_project_boundary(monkeypatch):
+        p=SimpleNamespace(id=7,base_url='https://example.com/v1',model='m',api_key_env='KEY_A')
+        monkeypatch.setenv('KEY_A','dummy')
+        monkeypatch.setenv('UDF_ALLOW_CLOUD','1')
+        monkeypatch.setenv('UDF_DAILY_CLOUD_CALLS','999')
+        monkeypatch.setenv('UDF_MONTHLY_CLOUD_CALLS','999')
+        monkeypatch.setenv('UDF_CLOUD_ENDPOINTS',json.dumps([p.base_url]))
+        monkeypatch.setenv('UDF_CREDENTIAL_BINDINGS',json.dumps({'KEY_A':p.base_url}))
+        monkeypatch.setenv('UDF_PROJECT_MODEL_GRANTS',json.dumps({'12':[{'profile_id':7,'endpoint':p.base_url,'model':'m','credential':'KEY_A','cloud':True}]}))
+        monkeypatch.setenv("UDF_USD_BUDGET",json.dumps({"daily":1,"monthly":10,"projects":{"12":1},"prices":{"7":{"endpoint":p.base_url,"model":p.model,"input":1,"output":1}}}))
+        calls=[]
+        class Client:
+            def __init__(self,**kw): calls.append(1)
+            async def __aenter__(self): return self
+            async def __aexit__(self,*args): pass
+            async def post(self,url,**kw):
+                assert kw['headers']['Authorization']=='Bearer dummy'
+                return g.httpx.Response(200,request=g.httpx.Request('POST',url),json={'choices':[{'message':{'content':'OK'}}]})
+        monkeypatch.setattr(g.httpx,'AsyncClient',Client)
+&gt;       with pytest.raises(RuntimeError): asyncio.run(g.complete(p,[],project_id=13))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_v54.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/lib/python3.13/asyncio/runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/asyncio/runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/lib/python3.13/asyncio/base_events.py:725: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+app/model_gateway.py:73: in complete
+    if blocked(db, project_id):
+       ^^^^^^^^^^^^^^^^^^^^^^^
+app/import_issues.py:24: in blocked
+    project = db.get(Project, project_id)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:3701: in get
+    return self._get_impl(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:3880: in _get_impl
+    return db_load_fn(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/loading.py:695: in load_on_pk_identity
+    session.execute(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2372: in execute
+    return self._execute_internal(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/session.py:2270: in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/context.py:306: in orm_execute_statement
+    result = conn.execute(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1421: in execute
+    return meth(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/sql/elements.py:526: in _execute_on_connection
+    return connection._execute_clauseelement(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1643: in _execute_clauseelement
+    ret = self._execute_context(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1848: in _execute_context
+    return self._exec_single_context(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1988: in _exec_single_context
+    self._handle_dbapi_exception(
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:2365: in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/base.py:1969: in _exec_single_context
+    self.dialect.do_execute(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x7f0c4aee06e0&gt;
+cursor = &lt;sqlite3.Cursor object at 0x7f0c4a3d81c0&gt;
+statement = 'SELECT projects.id AS projects_id, projects.name AS projects_name, projects.slug AS projects_slug, projects.descripti...projects.status AS projects_status, projects.created_at AS projects_created_at \nFROM projects \nWHERE projects.id = ?'
+parameters = (13,)
+context = &lt;sqlalchemy.dialects.sqlite.base.SQLiteExecutionContext object at 0x7f0c4a5942f0&gt;
+
+    def do_execute(self, cursor, statement, parameters, context=None):
+&gt;       cursor.execute(statement, parameters)
+E       sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: projects
+E       [SQL: SELECT projects.id AS projects_id, projects.name AS projects_name, projects.slug AS projects_slug, projects.description AS projects_description, projects.status AS projects_status, projects.created_at AS projects_created_at 
+E       FROM projects 
+E       WHERE projects.id = ?]
+E       [parameters: (13,)]
+E       (Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/default.py:952: OperationalError</failure></testcase></testsuite></testsuites>

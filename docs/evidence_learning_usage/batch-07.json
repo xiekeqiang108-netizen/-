@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 20.516,
+  "log": "batch-07.log",
+  "files": [
+    "tests/test_v59.py",
+    "tests/test_v60.py",
+    "tests/test_v61.py",
+    "tests/test_v62.py",
+    "tests/test_v63.py",
+    "tests/test_v64.py",
+    "tests/test_v65.py",
+    "tests/test_v66.py"
+  ],
+  "expected": 13,
+  "passed": 13,
+  "identity_ok": true
+}

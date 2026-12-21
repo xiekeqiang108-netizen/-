@@ -1,0 +1,23 @@
+{
+  "group": "14-3",
+  "files": [
+    "tests/test_v74.py",
+    "tests/test_v75.py"
+  ],
+  "exit_code": 0,
+  "seconds": 13.07,
+  "cases": [
+    {
+      "class": "tests.test_v74",
+      "name": "test_evidence_bound_strategy_draft",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v75",
+      "name": "test_component_dependency_grants_and_revocation",
+      "passed": true
+    }
+  ],
+  "passed": 2,
+  "verified": true
+}

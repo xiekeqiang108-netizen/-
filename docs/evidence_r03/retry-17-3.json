@@ -1,0 +1,28 @@
+{
+  "group": "17-3",
+  "files": [
+    "tests/test_v95.py",
+    "tests/test_v96.py"
+  ],
+  "exit_code": 0,
+  "seconds": 12.14,
+  "cases": [
+    {
+      "class": "tests.test_v95",
+      "name": "test_attempt_metrics_and_project_boundary",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v96",
+      "name": "test_matrix_missing_conflict_and_batch",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v96",
+      "name": "test_independent_excel_and_formula_safety",
+      "passed": true
+    }
+  ],
+  "passed": 3,
+  "verified": true
+}

@@ -1,0 +1,22 @@
+{
+  "group": "import",
+  "exit_code": 0,
+  "seconds": 17.782,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_architecture_issues.py",
+    "tests/test_import_architecture.py",
+    "tests/test_import_issue_review.py",
+    "tests/test_import_issues.py",
+    "tests/test_import_tasks.py",
+    "tests/test_inspection_debt.py",
+    "tests/test_project_import.py",
+    "tests/test_project_inspection.py",
+    "tests/test_runner_cleanup.py",
+    "tests/test_runner_output.py",
+    "--junitxml=docs/evidence_r08c/import.xml"
+  ]
+}

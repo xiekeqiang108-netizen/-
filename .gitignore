@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+*.pyc
+data/
+backups/
+sandbox_runs/
+
+# UDF local-only runtime and developer artifacts
+/trial20p/
+/projects/
+*.db
+*.db-*
+*.sqlite*
+*.log
+.env.*
+!.env.example
+*.pem
+*.key
+/.udf21/

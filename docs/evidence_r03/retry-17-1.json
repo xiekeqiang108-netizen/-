@@ -1,0 +1,43 @@
+{
+  "group": "17-1",
+  "files": [
+    "tests/test_v91.py",
+    "tests/test_v92.py"
+  ],
+  "exit_code": 0,
+  "seconds": 12.15,
+  "cases": [
+    {
+      "class": "tests.test_v91",
+      "name": "test_listing_template_draft_and_baseline_gate",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v91",
+      "name": "test_template_missing_project_and_authentication",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v92",
+      "name": "test_length_boundaries[title-68]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v92",
+      "name": "test_length_boundaries[bullets-90]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v92",
+      "name": "test_fact_keyword_and_brand_gate",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v92",
+      "name": "test_independent_cli",
+      "passed": true
+    }
+  ],
+  "passed": 6,
+  "verified": true
+}

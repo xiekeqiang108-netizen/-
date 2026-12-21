@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="7" time="6.719" timestamp="2026-12-16T00:41:29.284803+00:00" hostname="94461c1f73a1"><testcase classname="tests.test_runner_cleanup" name="test_timeout_targets_only_own_container" time="0.592" /><testcase classname="tests.test_runner_cleanup" name="test_cleanup_failure_is_not_success" time="0.078" /><testcase classname="tests.test_runner_output" name="test_real_combined_output_is_bounded" time="0.035" /><testcase classname="tests.test_runner_output" name="test_real_overflow_rejected_even_if_child_would_exit_zero" time="0.035" /><testcase classname="tests.test_runner_output" name="test_real_timeout_keeps_bounded_partial" time="2.010" /><testcase classname="tests.test_runner_output" name="test_pair_overflow_blocks_second_arm" time="0.034" /><testcase classname="tests.test_runner_output" name="test_api_overflow_invalidates_previous_pass" time="0.638"><failure message="assert 1 == 0">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7fae96e5d370&gt;
+
+    def test_api_overflow_invalidates_previous_pass(monkeypatch):
+        from app import main as api
+        from test_v94 import fixture, client
+        pid, _, _, _, base, patch = fixture(monkeypatch)
+        created=client.post(base,json=dict(title='Correct',summary='',patch_text=patch('bool(title.strip()) and len(title)&lt;=68')))
+        url=f'{base}/{created.json()["id"]}'
+        assert client.post(url+'/stage').status_code==200
+&gt;       assert client.post(url+'/run-tests').json()['test_run']['exit_code']==0
+E       assert 1 == 0
+
+tests/test_runner_output.py:46: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,4019 @@
+{
+  "build": "UDF-R13B-21ABC-TRAE",
+  "base": "UDF_V10_RC1_整改任务24",
+  "previous_base": "UDF_V10_RC1_架构联动整改23",
+  "base_version": "10.0.0-rc1",
+  "source_archives": {
+    "v23": {
+      "file": "UDF_V10_RC1_架构联动整改23(1).zip",
+      "sha256": "f9b0a4716b1c99d3291fe96e71933bd95368604aec0f1ca0db156bb956c56324",
+      "files": 2026
+    },
+    "v24": {
+      "file": "UDF_V10_RC1_整改任务24(1).zip",
+      "sha256": "30be7777b58a56e9fddbfe0e00ca8a0a40d91e16b3eb610c91c0c4c0d53f7f96",
+      "files": 2076
+    },
+    "v25_candidate": {
+      "file": "UDF_25_consolidated_candidate.zip",
+      "sha256": "9bf8c6e9b9a357efe5ef10f28e22eafb65db4e81fd5b20269dfa4c7baad7fcfa",
+      "files": 35
+    }
+  },
+  "v23_to_v24_diff": {
+    "added_files": 50,
+    "removed_files": 0,
+    "modified_files": 3
+  },
+  "v25_modules_integrated": [
+    "acceptance",
+    "commands",
+    "history",
+    "local_preflight",
+    "preflight",
+    "secured",
+    "storage",
+    "store",
+    "workspace",
+    "udf25 workspace API adapter"
+  ],
+  "execution_policy": "R07 and R11E local CLI experimental opt-in; no HTTP execution or stop, no production activation; actual Docker unverified. R11D review merge only.",
+  "production_ready": false,
+  "validation": {
+    "zip23_crc": "passed",
+    "zip24_crc": "passed",
+    "v23_to_v24": {
+      "added": 50,
+      "removed": 0,
+      "modified": 3
+    },
+    "focused_combined_tests": {
+      "passed": 122,
+      "subtests_passed": 6,
+      "exit_code": 0,
+      "seconds": 40.09
+    },
+    "python_compile": {
+      "passed": true,
+      "source_files": 231
+    },
+    "javascript_syntax": {
+      "passed": true
+    },
+    "full_historical_suite": "not fully rerun; current sandbox child-Python startup hook affects subprocess tests",
+    "production_ready": false
+  },
+  "previous_build": "UDF-R13B-close35-20-model",
+  "r02_validation": {
+    "focused_passed": 12,
+    "collected": 418,
+    "verified_passed": 269,
+    "unverified": 149,
+    "compile": true,
+    "js_syntax": true,
+    "production_ready": false
+  },
+  "r02_workspace": "primary SQLite transaction; legacy migration blocked",
+  "r03_validation": {
+    "collected": 422,
+    "r02_previously_verified": 269,
+    "r03_retested_previous_incomplete": 149,
+    "r03_new_migration_passed": 4,
+    "r03_combined_workspace_migration_passed": 13,
+    "groups": [
+      {
+        "group": "04-1",
+        "files": [
+          "tests/test_project_import.py",
+          "tests/test_project_inspection.py"
+        ],
+        "expected": 15,
+        "passed": 15,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "04-2",
+        "files": [
+          "tests/test_runner_cleanup.py",
+          "tests/test_runner_output.py"
+        ],
+        "expected": 7,
+        "passed": 7,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "native"
+      },
+      {
+        "group": "04-3",
+        "files": [
+          "tests/test_test_supervisor.py",
+          "tests/test_udf25_acceptance.py"
+        ],
+        "expected": 19,
+        "passed": 19,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "native"
+      },
+      {
+        "group": "04-4",
+        "files": [
+          "tests/test_udf25_commands.py"
+        ],
+        "expected": 14,
+        "passed": 14,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "06-1",
+        "files": [
+          "tests/test_udf25_workspace.py",
+          "tests/test_udf25_workspace_api.py"
+        ],
+        "expected": 20,
+        "passed": 20,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "06-2",
+        "files": [
+          "tests/test_v100.py",
+          "tests/test_v11.py"
+        ],
+        "expected": 7,
+        "passed": 7,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "native"
+      },
+      {
+        "group": "06-3",
+        "files": [
+          "tests/test_v15.py",
+          "tests/test_v20.py"
+        ],
+        "expected": 5,
+        "passed": 5,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "06-4",
+        "files": [
+          "tests/test_v21.py"
+        ],
+        "expected": 3,
+        "passed": 3,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "11-1",
+        "files": [
+          "tests/test_v49.py",
+          "tests/test_v50.py"
+        ],
+        "expected": 10,
+        "passed": 10,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "11-2",
+        "files": [
+          "tests/test_v51.py",
+          "tests/test_v52.py"
+        ],
+        "expected": 5,
+        "passed": 5,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "11-3",
+        "files": [
+          "tests/test_v53.py",
+          "tests/test_v54.py"
+        ],
+        "expected": 4,
+        "passed": 4,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "native"
+      },
+      {
+        "group": "11-4",
+        "files": [
+          "tests/test_v55.py"
+        ],
+        "expected": 1,
+        "passed": 1,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "native"
+      },
+      {
+        "group": "12-1",
+        "files": [
+          "tests/test_v56.py",
+          "tests/test_v57.py"
+        ],
+        "expected": 2,
+        "passed": 2,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "12-2",
+        "files": [
+          "tests/test_v58.py",
+          "tests/test_v59.py"
+        ],
+        "expected": 3,
+        "passed": 3,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "12-3",
+        "files": [
+          "tests/test_v60.py",
+          "tests/test_v61.py"
+        ],
+        "expected": 3,
+        "passed": 3,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "native"
+      },
+      {
+        "group": "12-4",
+        "files": [
+          "tests/test_v62.py"
+        ],
+        "expected": 1,
+        "passed": 1,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "14-1",
+        "files": [
+          "tests/test_v70.py",
+          "tests/test_v71.py"
+        ],
+        "expected": 3,
+        "passed": 3,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "native"
+      },
+      {
+        "group": "14-2",
+        "files": [
+          "tests/test_v72.py",
+          "tests/test_v73.py"
+        ],
+        "expected": 3,
+        "passed": 3,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "14-3",
+        "files": [
+          "tests/test_v74.py",
+          "tests/test_v75.py"
+        ],
+        "expected": 2,
+        "passed": 2,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "14-4",
+        "files": [
+          "tests/test_v76.py"
+        ],
+        "expected": 6,
+        "passed": 6,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "17-1",
+        "files": [
+          "tests/test_v91.py",
+          "tests/test_v92.py"
+        ],
+        "expected": 6,
+        "passed": 6,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      },
+      {
+        "group": "17-2",
+        "files": [
+          "tests/test_v93.py",
+          "tests/test_v94.py"
+        ],
+        "expected": 5,
+        "passed": 5,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "native"
+      },
+      {
+        "group": "17-3",
+        "files": [
+          "tests/test_v95.py",
+          "tests/test_v96.py"
+        ],
+        "expected": 3,
+        "passed": 3,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "native"
+      },
+      {
+        "group": "17-4",
+        "files": [
+          "tests/test_v97.py"
+        ],
+        "expected": 2,
+        "passed": 2,
+        "exit_code": 0,
+        "identity_match": true,
+        "verified": true,
+        "interpreter": "system-python-child-override"
+      }
+    ],
+    "full_r03_suite_rerun": false,
+    "production_ready": false
+  },
+  "r03_migration": "offline explicit migration; source retained; primary backup; review-only",
+  "r04_validation": {
+    "build": "R04",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2",
+      "sqlalchemy": "2.0.50",
+      "fastapi": "0.128.2"
+    },
+    "collected": 430,
+    "unique_passed": 153,
+    "compiled_python_files": 236,
+    "full_suite_passed": false,
+    "production_ready": false
+  },
+  "r04_base_sha256": "b519445f3799348e13d3d544a120c28ffd26770a81d5decd16ba4c227db6b23f",
+  "r04_policy": "owner-confirmed isolated test intent only; no runner; no imported code execution",
+  "r05_base_sha256": "e5bbd8f7f3b0be374dd1a1eb173e7bdf895d243cd3b8e320d521b5981c5777a9",
+  "r05_validation": {
+    "build": "R05",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2",
+      "sqlalchemy": "2.0.50",
+      "fastapi": "0.128.2"
+    },
+    "focused_passed": 16,
+    "combined_passed": 156,
+    "subtests_reported": 6,
+    "unique_passed": 156,
+    "collected": 438,
+    "not_rerun": 282,
+    "full_suite_passed": false,
+    "compiled_python_files": 238,
+    "js_syntax": true,
+    "production_ready": false,
+    "policy": "review reservation only; no runner; recovery to separate directory only"
+  },
+  "r05_policy": "one-time reservation and offline review-pair recovery, no runner or activation",
+  "r06_base_sha256": "ada0584b75cc3dd217aaedf691a4713be74decf51a9456a40e1c3dcb43918ca7",
+  "r06_validation": {
+    "build": "R06",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2",
+      "sqlalchemy": "2.0.50",
+      "fastapi": "0.128.2"
+    },
+    "new_tests_passed": 6,
+    "unique_passed": 158,
+    "subtests_reported": 6,
+    "collected": 444,
+    "not_rerun": 286,
+    "full_suite_passed": false,
+    "compiled_python_files": 240,
+    "js_syntax": true,
+    "production_ready": false,
+    "policy": "offline review-only repair draft; no model call, no runner"
+  },
+  "r06_policy": "offline review-only repair draft; no model call, no runner",
+  "r06b_base_sha256": "cb2ef9a09945a54535af0e268f86f4db060307c72657a6cc60faeac8c429c8d5",
+  "r06b_validation": {
+    "build": "R06B",
+    "base_sha256": "cb2ef9a09945a54535af0e268f86f4db060307c72657a6cc60faeac8c429c8d5",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2",
+      "sqlalchemy": "2.0.50",
+      "fastapi": "0.128.2"
+    },
+    "new_tests_passed": 6,
+    "focused_passed": 12,
+    "unique_passed": 172,
+    "subtests_reported": 6,
+    "collected": 450,
+    "not_rerun": 278,
+    "combined_duration_seconds": 23.76,
+    "full_suite_passed": false,
+    "compiled_python_files": 242,
+    "js_syntax": true,
+    "production_ready": false,
+    "policy": "read-only static impact; no model call or imported code execution"
+  },
+  "r06b_policy": "read-only static impact; no model call or imported code execution",
+  "r06c_base_sha256": "3d5e6f22120c8fbc3c7a13e950756895b93db1b13c394b0bbbc192fbfcf7b766",
+  "r06c_validation": {
+    "build": "R06C",
+    "base_sha256": "3d5e6f22120c8fbc3c7a13e950756895b93db1b13c394b0bbbc192fbfcf7b766",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2",
+      "sqlalchemy": "2.0.50",
+      "fastapi": "0.128.2"
+    },
+    "new_tests_passed": 11,
+    "unique_passed": 193,
+    "subtests_reported": 6,
+    "collected": 461,
+    "not_rerun": 268,
+    "combined_duration_seconds": 22.12,
+    "full_suite_passed": false,
+    "compiled_python_files": 244,
+    "js_syntax": true,
+    "local_http_test_stub": true,
+    "real_model_inference": false,
+    "production_ready": false,
+    "policy": "explicit one-shot loopback model draft; no cloud fallback; no auto save or execution",
+    "collection_identity_check": "selected file set matches 193 collected tests; XML 199 cases includes 6 subtests"
+  },
+  "r06c_policy": "explicit one-shot loopback model draft; no cloud fallback; no auto save or execution",
+  "r06d_base_sha256": "06224e018472089247764040848fcacf4adf7767215da81029417a9d5e9032d4",
+  "r06d_validation": {
+    "build": "R06D",
+    "base_sha256": "06224e018472089247764040848fcacf4adf7767215da81029417a9d5e9032d4",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2",
+      "sqlalchemy": "2.0.50",
+      "fastapi": "0.128.2"
+    },
+    "new_tests_passed": 6,
+    "unique_passed": 185,
+    "subtests_reported": 6,
+    "collected": 467,
+    "not_rerun": 282,
+    "combined_duration_seconds": 20.18,
+    "full_suite_passed": false,
+    "compiled_python_files": 246,
+    "js_syntax": true,
+    "real_model_inference": false,
+    "production_ready": false,
+    "policy": "one linear review chain per current task binding; offline AI exchange only; no execution"
+  },
+  "r06d_policy": "one linear review chain per current task binding; offline AI exchange only; no execution",
+  "r06e_base_sha256": "eec58f7a5cb41ca669c049915c360b0429ea78dbce27e3feb72889131c339fd4",
+  "r06e_validation": {
+    "build": "R06E",
+    "base_sha256": "eec58f7a5cb41ca669c049915c360b0429ea78dbce27e3feb72889131c339fd4",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2",
+      "sqlalchemy": "2.0.50",
+      "fastapi": "0.128.2"
+    },
+    "new_tests_passed": 6,
+    "unique_passed": 186,
+    "subtests_reported": 6,
+    "collected": 473,
+    "not_rerun": 287,
+    "combined_duration_seconds": 21.9,
+    "full_suite_passed": false,
+    "compiled_python_files": 247,
+    "js_syntax": true,
+    "real_model_inference": false,
+    "production_ready": false,
+    "policy": "parent-bound loopback model draft; receipt-bound approval and linear history; manual save; no execution"
+  },
+  "r07_base_sha256": "90169349dcef1e00378e788536b79a66f6f0581c9c4c8dae0a22fe78d4c97ac9",
+  "r07_validation": {
+    "build": "R07",
+    "base_sha256": "90169349dcef1e00378e788536b79a66f6f0581c9c4c8dae0a22fe78d4c97ac9",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2",
+      "sqlalchemy": "2.0.50",
+      "fastapi": "0.128.2"
+    },
+    "new_tests_passed": 14,
+    "groups": {
+      "core": {
+        "independent_passed": 178,
+        "xml_tests_attribute": 184,
+        "seconds": 23.952,
+        "exit_code": 0
+      },
+      "import": {
+        "independent_passed": 26,
+        "xml_tests_attribute": 26,
+        "seconds": 2.847,
+        "exit_code": 0
+      },
+      "runner_legacy": {
+        "independent_passed": 5,
+        "xml_tests_attribute": 5,
+        "seconds": 6.371,
+        "exit_code": 0
+      }
+    },
+    "unique_passed": 209,
+    "subtests_reported": 6,
+    "collected": 487,
+    "not_verified_this_build": 278,
+    "full_suite_passed": false,
+    "broad_regression": "attempt timed out; incomplete XML not counted; first attempt wrong file name, corrected",
+    "compiled_python_files": 250,
+    "javascript_files_checked": 1,
+    "docker_cli_available": false,
+    "real_docker_execution": false,
+    "windows_verified": false,
+    "production_ready": false,
+    "policy": "local explicitly enabled CLI only; daemon-reported configuration verified; control-plane doubles, no real container; exit 0 never acceptance"
+  },
+  "r07b_base_sha256": "a5aa630c1098beebf8b198079456315f2fb40058ae01012295993d1177fb2f19",
+  "r07b_validation": {
+    "build": "R07B",
+    "base_sha256": "a5aa630c1098beebf8b198079456315f2fb40058ae01012295993d1177fb2f19",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2",
+      "sqlalchemy": "2.0.50",
+      "fastapi": "0.128.2"
+    },
+    "groups": {
+      "linked": {
+        "independent_passed": 88,
+        "xml_tests": 88,
+        "seconds": 20.649,
+        "identity_match": true,
+        "exit_code": 0
+      },
+      "other": {
+        "independent_passed": 100,
+        "xml_tests": 106,
+        "seconds": 7.582,
+        "identity_match": true,
+        "exit_code": 0
+      },
+      "import": {
+        "independent_passed": 33,
+        "xml_tests": 33,
+        "seconds": 3.002,
+        "identity_match": true,
+        "exit_code": 0
+      },
+      "legacy": {
+        "independent_passed": 7,
+        "xml_tests": 7,
+        "seconds": 10.721,
+        "identity_match": true,
+        "exit_code": 0
+      },
+      "special": {
+        "independent_passed": 24,
+        "xml_tests": 24,
+        "seconds": 7.316,
+        "identity_match": true,
+        "exit_code": 0
+      }
+    },
+    "unique_passed": 228,
+    "subtests_reported": 6,
+    "new_tests_passed": 10,
+    "collected": 497,
+    "not_verified_this_build": 269,
+    "full_suite_passed": false,
+    "compiled_python_files": 253,
+    "javascript_files_checked": 1,
+    "broad_regression": "timed out, not counted; split into four verified nonoverlapping groups",
+    "docker_cli_available": false,
+    "real_docker_execution": false,
+    "real_model_inference": false,
+    "windows_verified": false,
+    "production_ready": false
+  },
+  "r08_validation": {
+    "build": "R08",
+    "base_sha256": "bbb8eac36a876fbd2e188991e6a95822fb8a95c3b258d86d41111274882ff6d8",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2"
+    },
+    "groups": {
+      "linked": {
+        "passed": 36,
+        "subtests": 0,
+        "seconds": 12.113,
+        "xml_identity_matched": true
+      },
+      "model": {
+        "passed": 35,
+        "subtests": 0,
+        "seconds": 7.94,
+        "xml_identity_matched": true
+      },
+      "core": {
+        "passed": 100,
+        "subtests": 6,
+        "seconds": 7.777,
+        "xml_identity_matched": true
+      },
+      "import": {
+        "passed": 43,
+        "subtests": 0,
+        "seconds": 7.17,
+        "xml_identity_matched": true
+      },
+      "extra": {
+        "passed": 5,
+        "subtests": 0,
+        "seconds": 2.16,
+        "xml_identity_matched": true
+      }
+    },
+    "unique_passed": 219,
+    "subtests": 6,
+    "collected": 509,
+    "not_rerun": 290,
+    "new_tests_passed": 12,
+    "full_suite_passed": false,
+    "compiled_python_files": 255,
+    "javascript_syntax_checked": true,
+    "real_docker_execution": false,
+    "real_model_inference": false,
+    "windows_verified": false,
+    "production_ready": false
+  },
+  "r08b_validation": {
+    "build": "R08B",
+    "base_sha256": "981ea6627136fd414e074279de9d29a8a65ef4038f1f3ab315cd7082e6f6e00c",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2"
+    },
+    "groups": {
+      "core": {
+        "passed": 100,
+        "xml_file": "core.xml",
+        "seconds": 6.383,
+        "exit_code": 0
+      },
+      "import": {
+        "passed": 40,
+        "xml_file": "import.xml",
+        "seconds": 12.489,
+        "exit_code": 0
+      },
+      "learning": {
+        "passed": 27,
+        "xml_file": "learning.xml",
+        "seconds": 6.894,
+        "exit_code": 0
+      },
+      "model_workspace": {
+        "passed": 64,
+        "xml_file": "model_workspace.xml",
+        "seconds": 12.701,
+        "exit_code": 0
+      },
+      "old_a": {
+        "passed": 38,
+        "xml_file": "old_a.xml",
+        "seconds": 3.478,
+        "exit_code": 0
+      },
+      "old_b": {
+        "passed": 50,
+        "xml_file": "old_b.xml",
+        "seconds": 17.738,
+        "exit_code": 0
+      },
+      "old_c1": {
+        "passed": 25,
+        "xml_file": "old_c1.xml",
+        "seconds": 25.995,
+        "exit_code": 0
+      },
+      "old_c2": {
+        "passed": 27,
+        "xml_file": "old_c2.xml",
+        "seconds": 17.86,
+        "exit_code": 0
+      },
+      "old_d1": {
+        "passed": 29,
+        "xml_file": "old_d1.xml",
+        "seconds": 4.881,
+        "exit_code": 0
+      },
+      "old_d2a": {
+        "passed": 14,
+        "xml_file": "old_d2a.xml",
+        "seconds": 23.379,
+        "exit_code": 0
+      },
+      "old_d2b": {
+        "passed": 12,
+        "xml_file": "old_d2b.xml",
+        "seconds": 9.995,
+        "exit_code": 0
+      },
+      "paired_a": {
+        "passed": 20,
+        "xml_file": "paired_a.xml",
+        "seconds": 6.54,
+        "exit_code": 0
+      },
+      "paired_b": {
+        "passed": 27,
+        "xml_file": "paired_b.xml",
+        "seconds": 14.467,
+        "exit_code": 0
+      },
+      "runner": {
+        "passed": 44,
+        "xml_file": "runner.xml",
+        "seconds": 14.146,
+        "exit_code": 0
+      }
+    },
+    "unique_passed": 517,
+    "collected": 517,
+    "identity_matched": true,
+    "subtests_passed": 6,
+    "new_tests_passed": 8,
+    "failed": 0,
+    "skipped": 0,
+    "not_rerun": 0,
+    "full_suite_passed_in_batches": true,
+    "single_process_full_suite_verified": false,
+    "timed_out_batches": [
+      "v50-v76 first combined attempt",
+      "v91-v100 first combined attempt"
+    ],
+    "compiled_python_files": 257,
+    "javascript_syntax_checked": true,
+    "real_docker_execution": false,
+    "real_model_inference": false,
+    "windows_verified": false,
+    "production_ready": false
+  },
+  "r08c_validation": {
+    "build": "R08C",
+    "base_sha256": "6046f06596d4c5d42fbbe80600df7a1cfd93ec8d9ecd9f729632c276b7e0ab83",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2"
+    },
+    "groups": {
+      "core": {
+        "passed": 100,
+        "exit_code": 0,
+        "seconds": 10.549,
+        "xml_file": "core.xml"
+      },
+      "import": {
+        "passed": 40,
+        "exit_code": 0,
+        "seconds": 17.782,
+        "xml_file": "import.xml"
+      },
+      "learning": {
+        "passed": 27,
+        "exit_code": 0,
+        "seconds": 13.22,
+        "xml_file": "learning.xml"
+      },
+      "model_workspace": {
+        "passed": 64,
+        "exit_code": 0,
+        "seconds": 20.253,
+        "xml_file": "model_workspace.xml"
+      },
+      "old_a": {
+        "passed": 38,
+        "exit_code": 0,
+        "seconds": 7.756,
+        "xml_file": "old_a.xml"
+      },
+      "old_b": {
+        "passed": 50,
+        "exit_code": 0,
+        "seconds": 22.154,
+        "xml_file": "old_b.xml"
+      },
+      "old_c1a": {
+        "passed": 16,
+        "exit_code": 0,
+        "seconds": 13.618,
+        "xml_file": "old_c1a.xml"
+      },
+      "old_c1b1": {
+        "passed": 8,
+        "exit_code": 0,
+        "seconds": 16.312,
+        "xml_file": "old_c1b1.xml"
+      },
+      "old_c1b2": {
+        "passed": 1,
+        "exit_code": 0,
+        "seconds": 19.818,
+        "xml_file": "old_c1b2.xml"
+      },
+      "old_c2": {
+        "passed": 27,
+        "exit_code": 0,
+        "seconds": 24.207,
+        "xml_file": "old_c2.xml"
+      },
+      "old_d1": {
+        "passed": 29,
+        "exit_code": 0,
+        "seconds": 9.901,
+        "xml_file": "old_d1.xml"
+      },
+      "old_d2a1": {
+        "passed": 8,
+        "exit_code": 0,
+        "seconds": 8.872,
+        "xml_file": "old_d2a1.xml"
+      },
+      "old_d2a2": {
+        "passed": 6,
+        "exit_code": 0,
+        "seconds": 27.11,
+        "xml_file": "old_d2a2.xml"
+      },
+      "old_d2b": {
+        "passed": 12,
+        "exit_code": 0,
+        "seconds": 13.43,
+        "xml_file": "old_d2b.xml"
+      },
+      "paired_a": {
+        "passed": 20,
+        "exit_code": 0,
+        "seconds": 11.501,
+        "xml_file": "paired_a.xml"
+      },
+      "paired_b": {
+        "passed": 27,
+        "exit_code": 0,
+        "seconds": 20.202,
+        "xml_file": "paired_b.xml"
+      },
+      "runner": {
+        "passed": 58,
+        "exit_code": 0,
+        "seconds": 30.709,
+        "xml_file": "runner.xml"
+      }
+    },
+    "unique_passed": 531,
+    "collected": 531,
+    "identity_matched": true,
+    "subtests_passed": 6,
+    "new_tests_passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "not_rerun": 0,
+    "full_suite_passed_in_batches": true,
+    "single_process_full_suite_verified": false,
+    "timed_out_batches": [
+      "old_c1 combined",
+      "old_c1b combined"
+    ],
+    "timeout_xml_excluded": true,
+    "compiled_python_files": 259,
+    "javascript_syntax_checked": true,
+    "real_docker_execution": false,
+    "real_model_inference": false,
+    "windows_verified": false,
+    "production_ready": false
+  },
+  "r08c_base_sha256": "6046f06596d4c5d42fbbe80600df7a1cfd93ec8d9ecd9f729632c276b7e0ab83",
+  "r08c_policy": {
+    "project_private": true,
+    "max_observations_per_project": 100,
+    "max_explicit_model_observations": 3,
+    "verified_root_cause": false,
+    "automatic_global_sharing": false,
+    "automatic_model_selection": false,
+    "independent_acceptance": false
+  },
+  "r08d_base_sha256": "1dd53c2d5c885ef00c440b3a8b128282b2c7755fb4e006d8e3d263cc7d2aef39",
+  "r08d_validation": {
+    "build": "R08D",
+    "base_sha256": "1dd53c2d5c885ef00c440b3a8b128282b2c7755fb4e006d8e3d263cc7d2aef39",
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "pytest": "9.0.2"
+    },
+    "groups": {
+      "core": {
+        "passed": 100,
+        "exit_code": 0,
+        "xml_file": "r08d_core.xml",
+        "seconds": 6.558
+      },
+      "group1": {
+        "passed": 36,
+        "exit_code": 0,
+        "xml_file": "r08d_group1.xml",
+        "seconds": 11.812
+      },
+      "group2a": {
+        "passed": 36,
+        "exit_code": 0,
+        "xml_file": "r08d_group2a.xml",
+        "seconds": 10.387
+      },
+      "group2b": {
+        "passed": 29,
+        "exit_code": 0,
+        "xml_file": "r08d_group2b.xml",
+        "seconds": 7.497
+      },
+      "import": {
+        "passed": 40,
+        "exit_code": 0,
+        "xml_file": "r08d_import.xml",
+        "seconds": 12.829
+      },
+      "learning": {
+        "passed": 27,
+        "exit_code": 0,
+        "xml_file": "r08d_learning.xml",
+        "seconds": 7.688
+      },
+      "old_a": {
+        "passed": 38,
+        "exit_code": 0,
+        "xml_file": "r08d_old_a.xml",
+        "seconds": 3.35
+      },
+      "old_b": {
+        "passed": 50,
+        "exit_code": 0,
+        "xml_file": "r08d_old_b.xml",
+        "seconds": 19.046
+      },
+      "old_c1a": {
+        "passed": 16,
+        "exit_code": 0,
+        "xml_file": "r08d_old_c1a.xml",
+        "seconds": 6.799
+      },
+      "old_c1b1": {
+        "passed": 8,
+        "exit_code": 0,
+        "xml_file": "r08d_old_c1b1.xml",
+        "seconds": 13.099
+      },
+      "old_c1b2": {
+        "passed": 1,
+        "exit_code": 0,
+        "xml_file": "r08d_old_c1b2.xml",
+        "seconds": 19.987
+      },
+      "old_c2": {
+        "passed": 27,
+        "exit_code": 0,
+        "xml_file": "r08d_old_c2.xml",
+        "seconds": 21.516
+      },
+      "old_d1": {
+        "passed": 29,
+        "exit_code": 0,
+        "xml_file": "r08d_old_d1.xml",
+        "seconds": 5.459
+      },
+      "old_d2a1": {
+        "passed": 8,
+        "exit_code": 0,
+        "xml_file": "r08d_old_d2a1.xml",
+        "seconds": 3.426
+      },
+      "old_d2a2": {
+        "passed": 6,
+        "exit_code": 0,
+        "xml_file": "r08d_old_d2a2.xml",
+        "seconds": 21.495
+      },
+      "old_d2b": {
+        "passed": 12,
+        "exit_code": 0,
+        "xml_file": "r08d_old_d2b.xml",
+        "seconds": 12.283
+      },
+      "paired_a": {
+        "passed": 20,
+        "exit_code": 0,
+        "xml_file": "r08d_paired_a.xml",
+        "seconds": 6.461
+      },
+      "paired_b": {
+        "passed": 27,
+        "exit_code": 0,
+        "xml_file": "r08d_paired_b.xml",
+        "seconds": 13.525
+      },
+      "workspace": {
+        "passed": 29,
+        "exit_code": 0,
+        "xml_file": "r08d_workspace.xml",
+        "seconds": 6.011
+      }
+    },
+    "unique_passed": 539,
+    "collected": 539,
+    "identity_matched": true,
+    "subtests_passed_stdout": 6,
+    "subtests_separate_xml": false,
+    "new_tests_passed": 8,
+    "failed_final": 0,
+    "skipped_final": 0,
+    "not_rerun": 0,
+    "full_suite_passed_in_batches": true,
+    "single_process_full_suite_verified": false,
+    "initial_combined_batch": {
+      "failed": 2,
+      "passed": 63,
+      "exit_code": 1,
+      "reason": "suspected shared test database daily model quota; split reruns 36 and 29 passed, original failure preserved and excluded",
+      "production_quota_changed": false
+    },
+    "compiled_python_files": 261,
+    "javascript_syntax_checked": true,
+    "real_docker_execution": false,
+    "real_model_inference": false,
+    "windows_verified": false,
+    "independent_business_verified": false,
+    "production_ready": false
+  },
+  "r08d_policy": {
+    "frozen_plan": true,
+    "static_evidence_only": true,
+    "independent_business_verified": false,
+    "delivery_allowed": false,
+    "closed": false
+  },
+  "r08e_base_sha256": "460c6541f66b0cc3ad68316d54e9643c194fe19b975b95856f8f2c855d386808",
+  "r08e_validation": {
+    "version": "R08E",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "pytest": "9.0.2",
+    "platform": "Linux",
+    "collected": 547,
+    "unique_passed": 547,
+    "new_tests_passed": 8,
+    "subtests_passed_stdout": 6,
+    "failed": 0,
+    "skipped": 0,
+    "not_rerun": 0,
+    "identity_matched": true,
+    "batches": {
+      "r08e_acceptance": {
+        "passed": 38,
+        "xml_report": "r08e_acceptance.xml",
+        "seconds": 12.673,
+        "exit_code": 0
+      },
+      "r08e_core": {
+        "passed": 100,
+        "xml_report": "r08e_core.xml",
+        "seconds": 6.327,
+        "exit_code": 0
+      },
+      "r08e_import": {
+        "passed": 40,
+        "xml_report": "r08e_import.xml",
+        "seconds": 13.283,
+        "exit_code": 0
+      },
+      "r08e_learning": {
+        "passed": 27,
+        "xml_report": "r08e_learning.xml",
+        "seconds": 7.585,
+        "exit_code": 0
+      },
+      "r08e_model": {
+        "passed": 35,
+        "xml_report": "r08e_model.xml",
+        "seconds": 7.561,
+        "exit_code": 0
+      },
+      "r08e_old_a": {
+        "passed": 38,
+        "xml_report": "r08e_old_a.xml",
+        "seconds": 4.359,
+        "exit_code": 0
+      },
+      "r08e_old_b": {
+        "passed": 50,
+        "xml_report": "r08e_old_b.xml",
+        "seconds": 16.611,
+        "exit_code": 0
+      },
+      "r08e_old_c1a": {
+        "passed": 16,
+        "xml_report": "r08e_old_c1a.xml",
+        "seconds": 6.204,
+        "exit_code": 0
+      },
+      "r08e_old_c1b1": {
+        "passed": 8,
+        "xml_report": "r08e_old_c1b1.xml",
+        "seconds": 9.951,
+        "exit_code": 0
+      },
+      "r08e_old_c1b2": {
+        "passed": 1,
+        "xml_report": "r08e_old_c1b2.xml",
+        "seconds": 16.557,
+        "exit_code": 0
+      },
+      "r08e_old_c2": {
+        "passed": 27,
+        "xml_report": "r08e_old_c2.xml",
+        "seconds": 21.133,
+        "exit_code": 0
+      },
+      "r08e_old_d1": {
+        "passed": 29,
+        "xml_report": "r08e_old_d1.xml",
+        "seconds": 5.361,
+        "exit_code": 0
+      },
+      "r08e_old_d2a1": {
+        "passed": 8,
+        "xml_report": "r08e_old_d2a1.xml",
+        "seconds": 2.879,
+        "exit_code": 0
+      },
+      "r08e_old_d2a2": {
+        "passed": 6,
+        "xml_report": "r08e_old_d2a2.xml",
+        "seconds": 20.857,
+        "exit_code": 0
+      },
+      "r08e_old_d2b": {
+        "passed": 12,
+        "xml_report": "r08e_old_d2b.xml",
+        "seconds": 9.792,
+        "exit_code": 0
+      },
+      "r08e_paired_a": {
+        "passed": 20,
+        "xml_report": "r08e_paired_a.xml",
+        "seconds": 6.356,
+        "exit_code": 0
+      },
+      "r08e_paired_b": {
+        "passed": 27,
+        "xml_report": "r08e_paired_b.xml",
+        "seconds": 14.977,
+        "exit_code": 0
+      },
+      "r08e_runner": {
+        "passed": 36,
+        "xml_report": "r08e_runner.xml",
+        "seconds": 13.929,
+        "exit_code": 0
+      },
+      "r08e_workspace": {
+        "passed": 29,
+        "xml_report": "r08e_workspace.xml",
+        "seconds": 6.142,
+        "exit_code": 0
+      }
+    },
+    "full_suite_passed_in_batches": true,
+    "single_process_full_suite_verified": false,
+    "compiled_python_files": 263,
+    "javascript_syntax_checked": true,
+    "real_docker_execution": false,
+    "real_model_inference": false,
+    "windows_verified": false,
+    "external_business_verified": false,
+    "production_ready": false,
+    "notes": "Tested in separate pytest processes. Initial 6 focused tests were repeated in final 38-test batch and excluded from unique totals. pytest 9.0.2 outside declared <9 range."
+  },
+  "r08e_policy": {
+    "external_owner_attestation_only": true,
+    "review_package_only": true,
+    "independent_business_verified": false,
+    "delivery_allowed": false,
+    "closed": false,
+    "production_ready": false
+  },
+  "r09_base_sha256": "2eb3d7c0bcaae02b635c675973a4f91277078764f96356c72e418f84b7237312",
+  "r09_validation": {
+    "version": "R09",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "collected": 547,
+    "unique_passed": 547,
+    "new_pytest_tests": 0,
+    "subtests_passed_stdout": 6,
+    "failed": 0,
+    "skipped": 0,
+    "not_rerun": 0,
+    "identity_matched": true,
+    "batches": {
+      "r09_acceptance": {
+        "passed": 38,
+        "xml_report": "r09_acceptance.xml",
+        "log": "r09_acceptance.log",
+        "exit_code": 0
+      },
+      "r09_approval": {
+        "passed": 16,
+        "xml_report": "r09_approval.xml",
+        "log": "r09_approval.log",
+        "exit_code": 0
+      },
+      "r09_base": {
+        "passed": 94,
+        "xml_report": "r09_base.xml",
+        "log": "r09_base.log",
+        "exit_code": 0
+      },
+      "r09_core": {
+        "passed": 6,
+        "xml_report": "r09_core.xml",
+        "log": "r09_core.log",
+        "exit_code": 0
+      },
+      "r09_import": {
+        "passed": 13,
+        "xml_report": "r09_import.xml",
+        "log": "r09_import.log",
+        "exit_code": 0
+      },
+      "r09_import_initial": {
+        "passed": 36,
+        "xml_report": "r09_import_initial.xml",
+        "log": "r09_import_initial.log",
+        "exit_code": 0
+      },
+      "r09_learning": {
+        "passed": 27,
+        "xml_report": "r09_learning.xml",
+        "log": "r09_learning.log",
+        "exit_code": 0
+      },
+      "r09_models": {
+        "passed": 35,
+        "xml_report": "r09_models.xml",
+        "log": "r09_models.log",
+        "exit_code": 0
+      },
+      "r09_old_a": {
+        "passed": 38,
+        "xml_report": "r09_old_a.xml",
+        "log": "r09_old_a.log",
+        "exit_code": 0
+      },
+      "r09_old_b": {
+        "passed": 50,
+        "xml_report": "r09_old_b.xml",
+        "log": "r09_old_b.log",
+        "exit_code": 0
+      },
+      "r09_old_c1a": {
+        "passed": 16,
+        "xml_report": "r09_old_c1a.xml",
+        "log": "r09_old_c1a.log",
+        "exit_code": 0
+      },
+      "r09_old_c1b1": {
+        "passed": 8,
+        "xml_report": "r09_old_c1b1.xml",
+        "log": "r09_old_c1b1.log",
+        "exit_code": 0
+      },
+      "r09_old_c1b2": {
+        "passed": 1,
+        "xml_report": "r09_old_c1b2.xml",
+        "log": "r09_old_c1b2.log",
+        "exit_code": 0
+      },
+      "r09_old_c2": {
+        "passed": 27,
+        "xml_report": "r09_old_c2.xml",
+        "log": "r09_old_c2.log",
+        "exit_code": 0
+      },
+      "r09_old_d1": {
+        "passed": 29,
+        "xml_report": "r09_old_d1.xml",
+        "log": "r09_old_d1.log",
+        "exit_code": 0
+      },
+      "r09_old_d2a1": {
+        "passed": 8,
+        "xml_report": "r09_old_d2a1.xml",
+        "log": "r09_old_d2a1.log",
+        "exit_code": 0
+      },
+      "r09_old_d2a2": {
+        "passed": 6,
+        "xml_report": "r09_old_d2a2.xml",
+        "log": "r09_old_d2a2.log",
+        "exit_code": 0
+      },
+      "r09_old_d2b": {
+        "passed": 12,
+        "xml_report": "r09_old_d2b.xml",
+        "log": "r09_old_d2b.log",
+        "exit_code": 0
+      },
+      "r09_paired_a": {
+        "passed": 20,
+        "xml_report": "r09_paired_a.xml",
+        "log": "r09_paired_a.log",
+        "exit_code": 0
+      },
+      "r09_paired_b": {
+        "passed": 27,
+        "xml_report": "r09_paired_b.xml",
+        "log": "r09_paired_b.log",
+        "exit_code": 0
+      },
+      "r09_runner": {
+        "passed": 36,
+        "xml_report": "r09_runner.xml",
+        "log": "r09_runner.log",
+        "exit_code": 0
+      },
+      "r09_workspace": {
+        "passed": 4,
+        "xml_report": "r09_workspace.xml",
+        "log": "r09_workspace.log",
+        "exit_code": 0
+      }
+    },
+    "full_suite_passed_in_batches": true,
+    "single_process_full_suite_verified": false,
+    "compiled_python_files": 264,
+    "javascript_syntax_checked": true,
+    "browser_smoke": {
+      "passed": [
+        "empty_home_create_to_interview",
+        "import_preview_register_select",
+        "freeze_acceptance_via_fields",
+        "freeze_external_spec_and_static_evidence",
+        "review_only_download",
+        "failure_diagnosis_learning_entry"
+      ],
+      "browser": "144.0.7559.96",
+      "transport": "Chromium in-memory DOM + explicit test fetch bridge -> real ASGI TestClient",
+      "page_errors": [],
+      "real_docker": false,
+      "real_model": false,
+      "business_results_synthetic": true
+    },
+    "browser_http_verified": false,
+    "real_docker_execution": false,
+    "real_model_inference": false,
+    "windows_verified": false,
+    "external_business_verified": false,
+    "production_ready": false,
+    "notes": "22 separate normal-exit pytest runs; two combined tool batches timed out, then affected groups rerun. Initial browser HTTP and offline route navigation blocked by administrator; in-memory DOM test bridge only. One import XML was overwritten during regrouping and the original 36-case batch was rerun with a new filename. pytest 9.0.2 outside declared <9 range."
+  },
+  "r09_policy": {
+    "browser_dom_test_only": true,
+    "owner_approvals_preserved": true,
+    "real_http_unverified": true,
+    "production_ready": false
+  },
+  "r09b_base_sha256": "c6cfeb179eb937274554b5b137677d8760b862e6243a16ae49fdcab656c5f8ab",
+  "r09b_validation": {
+    "version": "R09B",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "collected": 553,
+    "unique_passed": 553,
+    "new_pytest_tests": 6,
+    "subtests_passed_stdout": 6,
+    "failed": 0,
+    "skipped": 0,
+    "not_rerun": 0,
+    "identity_matched": true,
+    "batches": {
+      "acceptance": {
+        "passed": 38,
+        "xml_report": "acceptance.xml",
+        "log": "acceptance.log",
+        "exit_code": 0
+      },
+      "approval": {
+        "passed": 16,
+        "xml_report": "approval.xml",
+        "log": "approval.log",
+        "exit_code": 0
+      },
+      "base": {
+        "passed": 94,
+        "xml_report": "base.xml",
+        "log": "base.log",
+        "exit_code": 0
+      },
+      "core": {
+        "passed": 6,
+        "xml_report": "core.xml",
+        "log": "core.log",
+        "exit_code": 0
+      },
+      "import": {
+        "passed": 13,
+        "xml_report": "import.xml",
+        "log": "import.log",
+        "exit_code": 0
+      },
+      "import_initial": {
+        "passed": 36,
+        "xml_report": "import_initial.xml",
+        "log": "import_initial.log",
+        "exit_code": 0
+      },
+      "learning": {
+        "passed": 27,
+        "xml_report": "learning.xml",
+        "log": "learning.log",
+        "exit_code": 0
+      },
+      "models": {
+        "passed": 35,
+        "xml_report": "models.xml",
+        "log": "models.log",
+        "exit_code": 0
+      },
+      "new": {
+        "passed": 6,
+        "xml_report": "new.xml",
+        "log": "new.log",
+        "exit_code": 0
+      },
+      "old_a": {
+        "passed": 38,
+        "xml_report": "old_a.xml",
+        "log": "old_a.log",
+        "exit_code": 0
+      },
+      "old_b": {
+        "passed": 50,
+        "xml_report": "old_b.xml",
+        "log": "old_b.log",
+        "exit_code": 0
+      },
+      "old_c1a": {
+        "passed": 16,
+        "xml_report": "old_c1a.xml",
+        "log": "old_c1a.log",
+        "exit_code": 0
+      },
+      "old_c1b1": {
+        "passed": 8,
+        "xml_report": "old_c1b1.xml",
+        "log": "old_c1b1.log",
+        "exit_code": 0
+      },
+      "old_c1b2": {
+        "passed": 1,
+        "xml_report": "old_c1b2.xml",
+        "log": "old_c1b2.log",
+        "exit_code": 0
+      },
+      "old_c2a": {
+        "passed": 15,
+        "xml_report": "old_c2a.xml",
+        "log": "old_c2a.log",
+        "exit_code": 0
+      },
+      "old_c2b": {
+        "passed": 12,
+        "xml_report": "old_c2b.xml",
+        "log": "old_c2b.log",
+        "exit_code": 0
+      },
+      "old_d1": {
+        "passed": 29,
+        "xml_report": "old_d1.xml",
+        "log": "old_d1.log",
+        "exit_code": 0
+      },
+      "old_d2a1": {
+        "passed": 8,
+        "xml_report": "old_d2a1.xml",
+        "log": "old_d2a1.log",
+        "exit_code": 0
+      },
+      "old_d2a2": {
+        "passed": 6,
+        "xml_report": "old_d2a2.xml",
+        "log": "old_d2a2.log",
+        "exit_code": 0
+      },
+      "old_d2b": {
+        "passed": 12,
+        "xml_report": "old_d2b.xml",
+        "log": "old_d2b.log",
+        "exit_code": 0
+      },
+      "paired_a": {
+        "passed": 20,
+        "xml_report": "paired_a.xml",
+        "log": "paired_a.log",
+        "exit_code": 0
+      },
+      "paired_b": {
+        "passed": 27,
+        "xml_report": "paired_b.xml",
+        "log": "paired_b.log",
+        "exit_code": 0
+      },
+      "runner": {
+        "passed": 36,
+        "xml_report": "runner.xml",
+        "log": "runner.log",
+        "exit_code": 0
+      },
+      "workspace": {
+        "passed": 4,
+        "xml_report": "workspace.xml",
+        "log": "workspace.log",
+        "exit_code": 0
+      }
+    },
+    "full_suite_passed_in_batches": true,
+    "single_process_full_suite_verified": false,
+    "compiled_python_files": 267,
+    "javascript_syntax_checked": true,
+    "browser_smoke": {
+      "passed": [
+        "empty_home_create_to_interview",
+        "import_preview_register_select",
+        "baseline_visual_picker_and_context",
+        "parent_visual_picker_filter",
+        "visual_diff_preview_without_save",
+        "freeze_acceptance_via_fields",
+        "freeze_external_spec_and_static_evidence",
+        "review_only_download",
+        "failure_diagnosis_learning_entry"
+      ],
+      "browser": "144.0.7559.96",
+      "transport": "Chromium in-memory DOM + explicit test fetch bridge -> real ASGI TestClient",
+      "page_errors": [],
+      "real_docker": false,
+      "real_model": false,
+      "business_results_synthetic": true
+    },
+    "browser_http_verified": false,
+    "real_docker_execution": false,
+    "real_model_inference": false,
+    "windows_verified": false,
+    "external_business_verified": false,
+    "production_ready": false,
+    "original_issues": 35,
+    "fully_closed": 0,
+    "notes": "24 isolated normal-exit pytest runs. Combined historical batch tool timeout; 27 uncompleted tests split into 15+12 normal exit. Browser first test failed due to shared CSS class, fixed and repeated. Browser uses ASGI bridge, not actual HTTP; pytest 9.0.2 outside declared <9."
+  },
+  "r09b_policy": {
+    "read_only_guidance": true,
+    "owner_approvals_preserved": true,
+    "real_http_unverified": true,
+    "production_ready": false
+  },
+  "r10a_validation": {
+    "version": "R10A",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "collected": 565,
+    "unique_passed": 167,
+    "new_tests_passed": 12,
+    "subtests_passed_stdout": 6,
+    "failed": 0,
+    "skipped": 0,
+    "not_rerun": 398,
+    "tested_identity_matched": true,
+    "batches": {
+      "core": {
+        "passed": 20,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10a/core.xml"
+      },
+      "flow": {
+        "passed": 30,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10a/flow.xml"
+      },
+      "base": {
+        "passed": 103,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10a/base.xml"
+      },
+      "legacy": {
+        "passed": 14,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10a/legacy.xml"
+      }
+    },
+    "python_compile_files": 269,
+    "javascript_syntax": true,
+    "strict_preflight_exit": 1,
+    "strict_preflight_blockers": [
+      "python_3_12_required",
+      "dependencies_not_ready"
+    ],
+    "http_smoke": [
+      {
+        "run": 1,
+        "unauthenticated_status": 401,
+        "authenticated_status": 200,
+        "health": {
+          "status": "ok",
+          "version": "10.0.0-rc1"
+        },
+        "snapshots": 0
+      },
+      {
+        "run": 2,
+        "unauthenticated_status": 401,
+        "authenticated_status": 200,
+        "health": {
+          "status": "ok",
+          "version": "10.0.0-rc1"
+        },
+        "snapshots": 1
+      }
+    ],
+    "http_real_linux": true,
+    "windows_verified": false,
+    "powershell_executed": false,
+    "actual_pip_install_tested": false,
+    "docker_verified": false,
+    "ollama_verified": false,
+    "production_ready": false,
+    "original_issues": 35,
+    "fully_closed": 0,
+    "notes": "Current 167 tests only, no carry-forward. Linux HTTP smoke was executed with temporary runtime before installer-only changes; app.serve unchanged thereafter. pytest 9.0.2 and Python 3.13.5 outside intended range; Ruff missing. No actual pip install, browser login or Windows workflow."
+  },
+  "r10a_policy": {
+    "windows_strict_preflight": true,
+    "protected_start": true,
+    "backup_existing_db_before_app_import": true,
+    "explicit_install_runtime_lock": true,
+    "production_ready": false
+  },
+  "r10b_base_sha256": "434bfe729e10faabc3015bf0086721ca1fb0d7862d9f85af653df0967d2ca142",
+  "r10b_validation": {
+    "version": "R10B",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "collected": 583,
+    "passed": 294,
+    "not_rerun": 289,
+    "failed_final_batches": 0,
+    "skipped_final_batches": 0,
+    "subtests_terminal_reported": 6,
+    "new_specialty_passed": 18,
+    "groups": {
+      "base": {
+        "passed": 121,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10b/base.xml"
+      },
+      "execution": {
+        "passed": 36,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10b/execution.xml"
+      },
+      "gateway": {
+        "passed": 28,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10b/gateway.xml"
+      },
+      "new": {
+        "passed": 18,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10b/new.xml"
+      },
+      "quality": {
+        "passed": 38,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10b/quality.xml"
+      },
+      "repair": {
+        "passed": 53,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10b/repair.xml"
+      }
+    },
+    "python_compile_files": 271,
+    "javascript_syntax": true,
+    "local_http_test_service_verified": true,
+    "cloud_transport_substitute_verified": true,
+    "real_ollama_verified": false,
+    "real_cloud_verified": false,
+    "browser_verified": false,
+    "windows_verified": false,
+    "docker_verified": false,
+    "production_ready": false,
+    "fully_closed": 0,
+    "original_issues": 35,
+    "notes": "Current version grouped subset only. Initial collection error fixed TestClient auth. Test substitutes not actual model inference. Python and pytest versions outside target dependency range."
+  },
+  "r10b_policy": {
+    "fixed_local_tags_probe": true,
+    "cloud_synthetic_project_bound_one_shot": true,
+    "imported_cloud_allowed": false,
+    "automatic_fallback": false,
+    "production_ready": false
+  },
+  "r10c_base_sha256": "736b77c40d725cdd714eee0bebb3e2891c0241dedaf83e955cb166fd0b2b26b4",
+  "r10c_validation": {
+    "version": "R10C",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "collected": 599,
+    "passed": 317,
+    "not_rerun": 282,
+    "failed_final_batches": 0,
+    "skipped_final_batches": 0,
+    "subtests_terminal_reported": 6,
+    "new_specialty_passed": 16,
+    "groups": {
+      "1": {
+        "passed": 52,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10c/group1.xml"
+      },
+      "2": {
+        "passed": 44,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10c/group2.xml"
+      },
+      "3": {
+        "passed": 43,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10c/group3.xml"
+      },
+      "4": {
+        "passed": 121,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10c/group4.xml"
+      },
+      "5": {
+        "passed": 57,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10c/group5.xml"
+      }
+    },
+    "python_compile_files": 274,
+    "javascript_syntax": true,
+    "docker_available": false,
+    "actual_preflight_status": "local_engine_or_image_unverified",
+    "actual_preflight_exit_code": 2,
+    "real_docker_verified": false,
+    "real_stop_verified": false,
+    "windows_verified": false,
+    "browser_verified": false,
+    "real_ollama_verified": false,
+    "production_ready": false,
+    "original_issues": 35,
+    "fully_closed": 0,
+    "notes": "Control-plane substitutes only. New grant tested after confirmed cleanup and expiry. Unknown execution remains blocked. Cooperative CLI lock, not OS-wide. Grouped subset only; 282 tests not rerun. Python and pytest outside target range."
+  },
+  "r10c_policy": "Local one-time stop marker and targeted kill only; no unlock for unresolved execution, no automatic retry or acceptance; actual Docker unverified",
+  "r10d_base_sha256": "2d1adee33fd4bb47184db6e44e5c732d6b777b7e7b8da6f8d022420cd478df50",
+  "r10d_validation": {
+    "version": "R10D",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "collected": 602,
+    "passed": 323,
+    "not_rerun": 279,
+    "failed_final_batches": 0,
+    "skipped_final_batches": 0,
+    "subtests_terminal_reported": 6,
+    "new_specialty_passed": 3,
+    "groups": {
+      "group1": {
+        "passed": 9,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10d/group1.xml"
+      },
+      "group2": {
+        "passed": 40,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10d/group2.xml"
+      },
+      "group3": {
+        "passed": 70,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10d/group3.xml"
+      },
+      "group4": {
+        "passed": 129,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10d/group4.xml"
+      },
+      "group5": {
+        "passed": 36,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10d/group5.xml"
+      },
+      "group6": {
+        "passed": 39,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10d/group6.xml"
+      }
+    },
+    "python_compile_files": 275,
+    "javascript_syntax": true,
+    "sku_fixture": {
+      "after": {
+        "detail_rows": 10,
+        "formula_literal": true,
+        "no_overwrite": true,
+        "output_sha256": "b8493adfd607cb8b4ef4fc25fd71b217509c3dc4d969bbe3d0a754804f6938ac",
+        "summary": {
+          "=1+1": true,
+          "Coffee": false,
+          "Conflict": false,
+          "Gray": false,
+          "White": true
+        }
+      },
+      "before": {
+        "detail_rows": 10,
+        "formula_literal": true,
+        "no_overwrite": true,
+        "output_sha256": "34d800232d343751a82939e0afa50cde8c0de461ba83489ee26989d45669f9cc",
+        "summary": {
+          "=1+1": true,
+          "Coffee": true,
+          "Conflict": true,
+          "Gray": true,
+          "White": true
+        }
+      },
+      "revision": "d9b1d50ad47d428b25691bae4d6bcb546ac840dcd18d8d94a0280c098627dbbd"
+    },
+    "standalone": {
+      "exit_code": 0,
+      "result": {
+        "colors": 3,
+        "eligible": 1
+      },
+      "xlsx_sha256": "f64454ee7f956fcb193fd76b86969c79870fdd2ee64c94512f620ee23167a011",
+      "archive_sha256": "8ebeb82ae296b34599e7c57e74e5673b72732fa3c3f213127d587bf1df0b3377",
+      "environment": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "udf_runtime_required": false,
+      "dependency_install_tested": false,
+      "windows_tested": false
+    },
+    "seeded_defect": true,
+    "manual_repair": true,
+    "real_model_verified": false,
+    "real_docker_verified": false,
+    "windows_verified": false,
+    "browser_verified": false,
+    "production_ready": false,
+    "original_issues": 35,
+    "fully_closed": 0,
+    "notes": "Actual API, SQLite, trusted synthetic subprocess and workbook assertions. Not a sandbox or autonomous generation. Python and pytest outside target range. Grouped subset only."
+  },
+  "r10d_policy": "Trusted synthetic SKU fixture only; manual draft, no autonomous generation, no production delivery",
+  "r10e_base": {
+    "file": "UDF_V10_RC1_累计整合25_R10D.zip",
+    "sha256": "f72c38bc93a07407c3866706ce73afdce9bab73d9996f190ce80adc1389ae80b",
+    "files": 2713
+  },
+  "r10e_report": {
+    "version": "R10E",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "collected": 609,
+    "passed": 609,
+    "not_rerun": 0,
+    "failed_final_batches": 0,
+    "skipped_final_batches": 0,
+    "identity_matched": true,
+    "full_suite_passed_in_batches": true,
+    "single_process_full_suite_verified": false,
+    "subtests_terminal_reported": 6,
+    "new_specialty_passed": 7,
+    "groups": {
+      "acceptance": {
+        "passed": 38,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/acceptance.xml"
+      },
+      "approval": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/approval.xml"
+      },
+      "base": {
+        "passed": 94,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/base.xml"
+      },
+      "core": {
+        "passed": 6,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/core.xml"
+      },
+      "import": {
+        "passed": 13,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/import.xml"
+      },
+      "import_initial": {
+        "passed": 36,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/import_initial.xml"
+      },
+      "learning": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/learning.xml"
+      },
+      "models": {
+        "passed": 35,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/models.xml"
+      },
+      "new": {
+        "passed": 6,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/new.xml"
+      },
+      "old_a": {
+        "passed": 38,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_a.xml"
+      },
+      "old_b": {
+        "passed": 50,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_b.xml"
+      },
+      "old_c1a": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_c1a.xml"
+      },
+      "old_c1b1": {
+        "passed": 8,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_c1b1.xml"
+      },
+      "old_c1b2": {
+        "passed": 1,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_c1b2.xml"
+      },
+      "old_c2a": {
+        "passed": 15,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_c2a.xml"
+      },
+      "old_c2b": {
+        "passed": 12,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_c2b.xml"
+      },
+      "old_d1": {
+        "passed": 29,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_d1.xml"
+      },
+      "old_d2a1": {
+        "passed": 8,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_d2a1.xml"
+      },
+      "old_d2a2": {
+        "passed": 6,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_d2a2.xml"
+      },
+      "old_d2b": {
+        "passed": 12,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/old_d2b.xml"
+      },
+      "paired_a": {
+        "passed": 20,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/paired_a.xml"
+      },
+      "paired_b": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/paired_b.xml"
+      },
+      "runner": {
+        "passed": 36,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/runner.xml"
+      },
+      "workspace": {
+        "passed": 4,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/workspace.xml"
+      },
+      "test_udf25_r10a": {
+        "passed": 12,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/test_udf25_r10a.xml"
+      },
+      "test_udf25_r10b": {
+        "passed": 18,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/test_udf25_r10b.xml"
+      },
+      "test_udf25_r10c": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/test_udf25_r10c.xml"
+      },
+      "test_udf25_r10d": {
+        "passed": 3,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/test_udf25_r10d.xml"
+      },
+      "special": {
+        "passed": 7,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r10e/special.xml"
+      }
+    },
+    "python_compile_files": 278,
+    "javascript_syntax": true,
+    "standalone": {
+      "source": "manual_copy_of_trusted_shipped_example",
+      "model_called": false,
+      "candidate_sha256": "161703d2cfec4242fc4fff1ac9fef364155eb75538b9bbe29425cdf967e9286f",
+      "files": {
+        "README.md": "2cf4c4045bb74f5fe29ebdc3bd8d5cae1cb252417d7329b57296965dd67b150e",
+        "main.py": "8f6bec10be896043a2e5a70d6a72446b41097d75ed37730720cc6a0111b1fc80",
+        "requirements.txt": "9bba605fd7b6ea23038de15e5a1ae6714b3d3fb14ed2d6e6bedbfb0665ca2122",
+        "sample.json": "c68d4dedeb2f4cc1dba0285c6cc1369b2f69f6818c1d2999f6f4404b172da65f"
+      },
+      "standalone_exit_code": 0,
+      "business_fixture_summary": {
+        "White": true,
+        "Coffee": false,
+        "Gray": false
+      },
+      "udf_required_at_runtime": false,
+      "dependency_install_verified": false,
+      "real_model_verified": false,
+      "production_ready": false
+    },
+    "real_model_verified": false,
+    "real_docker_verified": false,
+    "windows_verified": false,
+    "browser_verified": false,
+    "production_ready": false,
+    "original_issues": 35,
+    "fully_closed": 0,
+    "notes": "Manual full source draft; no actual model generation. Smoke initially failed due to TestClient auth argument and test owner token too short; fixed validation script, no production auth changes. Test groups in isolated temporary databases. Python and pytest outside project target. No new browser run."
+  },
+  "r10e_policy": "Latest approved ordinary-project requirements -> manual review-only source candidate; no execution, no model call, no delivery",
+  "r11_base_sha256": "c2427cdbd3e88d5064ab0ac6c8c91a198ad7b5f2b5170d55f2baa960821a3138",
+  "r11_validation": {
+    "version": "R11",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "collected": 618,
+    "passed": 227,
+    "not_rerun": 391,
+    "failed_final_batches": 0,
+    "skipped_final_batches": 0,
+    "identity_matched": true,
+    "full_suite_passed_in_batches": false,
+    "subtests_terminal_reported": 6,
+    "new_specialty_passed": 9,
+    "groups": {
+      "new_final": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11/new_final.xml"
+      },
+      "repair": {
+        "passed": 23,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11/repair.xml"
+      },
+      "learning": {
+        "passed": 34,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11/learning.xml"
+      },
+      "env": {
+        "passed": 33,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11/env.xml"
+      },
+      "base": {
+        "passed": 121,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11/base.xml"
+      }
+    },
+    "python_compile_files": 280,
+    "javascript_syntax": true,
+    "real_loopback_http_stub_verified": true,
+    "real_model_verified": false,
+    "real_docker_verified": false,
+    "windows_verified": false,
+    "browser_verified": false,
+    "original_issues": 35,
+    "fully_closed": 0,
+    "production_ready": false,
+    "notes": "New ordinary project local generation, exact receipt and source binding; real HTTP stub, no actual model inference. 391 tests not rerun. Python/pytest outside target. Preliminary new.xml and old.xml retained but not counted. No browser run."
+  },
+  "r11_policy": "Explicit one-shot local generation for approved ordinary project; no automatic execution, installation or production delivery",
+  "r11b_validation": {
+    "version": "R11B",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "collected": 629,
+    "passed": 231,
+    "not_rerun": 398,
+    "failed_final_batches": 0,
+    "skipped_final_batches": 0,
+    "identity_matched": true,
+    "full_suite_passed_in_batches": false,
+    "subtests_terminal_reported": 6,
+    "new_specialty_passed": 11,
+    "groups": {
+      "core": {
+        "passed": 100,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11b/core.xml"
+      },
+      "env": {
+        "passed": 55,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11b/env.xml"
+      },
+      "modular": {
+        "passed": 11,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11b/modular.xml"
+      },
+      "r11": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11b/r11.xml"
+      },
+      "repair": {
+        "passed": 49,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11b/repair.xml"
+      }
+    },
+    "real_loopback_test_server": true,
+    "real_ollama": false,
+    "real_docker": false,
+    "windows": false,
+    "browser": false,
+    "production_ready": false,
+    "python_compile_count": 282,
+    "javascript_syntax": true
+  },
+  "r11c_validation": {
+    "version": "R11C",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "collected": 638,
+    "passed": 336,
+    "not_rerun": 302,
+    "failed_final_batches": 0,
+    "skipped_final_batches": 0,
+    "identity_matched": true,
+    "full_suite_passed_in_batches": false,
+    "subtests_terminal_reported": 6,
+    "new_specialty_passed": 9,
+    "groups": {
+      "specialty": {
+        "passed": 9,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11c/specialty.xml"
+      },
+      "generation": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11c/generation.xml"
+      },
+      "modular": {
+        "passed": 11,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11c/modular.xml"
+      },
+      "import": {
+        "passed": 40,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11c/import.xml"
+      },
+      "repair": {
+        "passed": 64,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11c/repair.xml"
+      },
+      "core": {
+        "passed": 100,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11c/core.xml"
+      },
+      "runner": {
+        "passed": 52,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11c/runner.xml"
+      },
+      "quality": {
+        "passed": 44,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11c/quality.xml"
+      }
+    },
+    "initial_combined": {
+      "passed": 25,
+      "failed": 2,
+      "evidence": "docs/evidence_r11c/initial_combined_failed.xml",
+      "excluded_from_final_count": true,
+      "rerun": "generation and modular groups passed; suspected shared daily quota, no production limit change"
+    },
+    "trusted_fixture_run": {
+      "before": "ImportError",
+      "after_stdout": "3",
+      "after_exit_code": 0,
+      "manual_repair": true,
+      "source_unchanged": true
+    },
+    "real_ollama": false,
+    "real_docker": false,
+    "windows": false,
+    "browser": false,
+    "production_ready": false,
+    "python_compile_count": 284,
+    "javascript_syntax": true
+  },
+  "r11d_validation": {
+    "version": "R11D",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "collected": 648,
+    "passed": 648,
+    "not_rerun": 0,
+    "failed_final_batches": 0,
+    "skipped_final_batches": 0,
+    "identity_matched": true,
+    "full_suite_passed_in_batches": true,
+    "subtests_terminal_reported": 6,
+    "new_specialty_passed": 10,
+    "groups": {
+      "acceptance": {
+        "passed": 22,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/acceptance.xml"
+      },
+      "control": {
+        "passed": 22,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/control.xml"
+      },
+      "core": {
+        "passed": 100,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/core.xml"
+      },
+      "early": {
+        "passed": 38,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/early.xml"
+      },
+      "environment": {
+        "passed": 33,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/environment.xml"
+      },
+      "generation": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/generation.xml"
+      },
+      "handoff": {
+        "passed": 9,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/handoff.xml"
+      },
+      "import": {
+        "passed": 40,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/import.xml"
+      },
+      "learning": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/learning.xml"
+      },
+      "merge": {
+        "passed": 10,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/merge.xml"
+      },
+      "modular": {
+        "passed": 11,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/modular.xml"
+      },
+      "paired1": {
+        "passed": 20,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/paired1.xml"
+      },
+      "paired2": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/paired2.xml"
+      },
+      "repair": {
+        "passed": 64,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/repair.xml"
+      },
+      "runner": {
+        "passed": 52,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/runner.xml"
+      },
+      "v100": {
+        "passed": 4,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/v100.xml"
+      },
+      "v28-49": {
+        "passed": 50,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/v28-49.xml"
+      },
+      "v50-59": {
+        "passed": 19,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/v50-59.xml"
+      },
+      "v60-62": {
+        "passed": 4,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/v60-62.xml"
+      },
+      "v63-64": {
+        "passed": 2,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/v63-64.xml"
+      },
+      "v65-76": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/v65-76.xml"
+      },
+      "v77-90": {
+        "passed": 29,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/v77-90.xml"
+      },
+      "v91-96": {
+        "passed": 14,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/v91-96.xml"
+      },
+      "v97-98": {
+        "passed": 3,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/v97-98.xml"
+      },
+      "v99": {
+        "passed": 5,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11d/v99.xml"
+      }
+    },
+    "initial_specialty": {
+      "passed": 5,
+      "failed": 1,
+      "evidence": "docs/evidence_r11d/merge_initial.xml",
+      "cause": "test query lacked project scope; fixed test only"
+    },
+    "timed_out_groups": [
+      "v50-64",
+      "v60-64",
+      "v97-100"
+    ],
+    "excluded_xml": [
+      "merge_initial.xml",
+      "v60-64.xml"
+    ],
+    "all_timeouts_rerun_in_smaller_batches": true,
+    "real_ollama": false,
+    "real_docker": false,
+    "windows": false,
+    "browser": false,
+    "production_ready": false,
+    "python_compile_count": 286,
+    "javascript_syntax": true,
+    "review_merge_only": true
+  },
+  "r11e_validation": {
+    "build": "UDF-10.0.0-rc1-cumulative-25-R11E",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "collected": 660,
+    "passed": 660,
+    "failed": 0,
+    "skipped": 0,
+    "not_rerun": 0,
+    "extra_subtests_passed": 6,
+    "identity_match": true,
+    "full_suite_single_process": false,
+    "batches": {
+      "core": {
+        "passed": 100,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/core.xml"
+      },
+      "environment": {
+        "passed": 33,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/environment.xml"
+      },
+      "import": {
+        "passed": 40,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/import.xml"
+      },
+      "learning": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/learning.xml"
+      },
+      "merge-quality": {
+        "passed": 63,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/merge-quality.xml"
+      },
+      "modular": {
+        "passed": 11,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/modular.xml"
+      },
+      "newproject": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/newproject.xml"
+      },
+      "paired1": {
+        "passed": 20,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/paired1.xml"
+      },
+      "paired2": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/paired2.xml"
+      },
+      "repair": {
+        "passed": 64,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/repair.xml"
+      },
+      "runner": {
+        "passed": 52,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/runner.xml"
+      },
+      "specialty": {
+        "passed": 12,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/specialty.xml"
+      },
+      "v100": {
+        "passed": 4,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v100.xml"
+      },
+      "v11-27": {
+        "passed": 38,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v11-27.xml"
+      },
+      "v28-49": {
+        "passed": 50,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v28-49.xml"
+      },
+      "v50-59": {
+        "passed": 19,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v50-59.xml"
+      },
+      "v60": {
+        "passed": 2,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v60.xml"
+      },
+      "v61": {
+        "passed": 1,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v61.xml"
+      },
+      "v62": {
+        "passed": 1,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v62.xml"
+      },
+      "v63-64": {
+        "passed": 2,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v63-64.xml"
+      },
+      "v65-76": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v65-76.xml"
+      },
+      "v77-90": {
+        "passed": 29,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v77-90.xml"
+      },
+      "v91-96": {
+        "passed": 14,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v91-96.xml"
+      },
+      "v97-98": {
+        "passed": 3,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v97-98.xml"
+      },
+      "v99": {
+        "passed": 5,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r11e/v99.xml"
+      }
+    },
+    "initial_timeout": [
+      "v60-62"
+    ],
+    "timeout_rerun": [
+      "v60",
+      "v61",
+      "v62"
+    ],
+    "new_specialty": 12,
+    "python_compile_count": 290,
+    "javascript_syntax": true,
+    "actual_docker": false,
+    "actual_ollama": false,
+    "windows": false,
+    "browser": false,
+    "production_ready": false,
+    "independent_business_verified": false,
+    "notes": "Candidate-controlled pytest, Docker substitutes only; old independent business acceptance remains required. Python/pytest versions differ from declared target."
+  },
+  "r12_base_sha256": "4d6ff063c0491bef3851bce429f8b2b7592324bc3ec3a4d0a56b50a3f7d25379",
+  "r12_validation": {
+    "build": "UDF-10.0.0-rc1-cumulative-25-R12",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "collected": 674,
+    "passed": 674,
+    "failed": 0,
+    "skipped": 0,
+    "not_rerun": 0,
+    "extra_subtests_passed": 6,
+    "identity_match": true,
+    "full_suite_single_process": false,
+    "batches": {
+      "core": {
+        "passed": 100,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/core.xml"
+      },
+      "environment": {
+        "passed": 33,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/environment.xml"
+      },
+      "import": {
+        "passed": 40,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/import.xml"
+      },
+      "integration": {
+        "passed": 38,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/integration.xml"
+      },
+      "learning": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/learning.xml"
+      },
+      "model": {
+        "passed": 9,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/model.xml"
+      },
+      "modules": {
+        "passed": 11,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/modules.xml"
+      },
+      "paired1": {
+        "passed": 20,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/paired1.xml"
+      },
+      "paired2": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/paired2.xml"
+      },
+      "quality1": {
+        "passed": 22,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/quality1.xml"
+      },
+      "quality2": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/quality2.xml"
+      },
+      "quality3": {
+        "passed": 6,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/quality3.xml"
+      },
+      "repair": {
+        "passed": 64,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/repair.xml"
+      },
+      "runner": {
+        "passed": 52,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/runner.xml"
+      },
+      "special": {
+        "passed": 14,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/special.xml"
+      },
+      "v100": {
+        "passed": 4,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v100.xml"
+      },
+      "v11-27": {
+        "passed": 38,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v11-27.xml"
+      },
+      "v28-49": {
+        "passed": 50,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v28-49.xml"
+      },
+      "v50-59": {
+        "passed": 19,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v50-59.xml"
+      },
+      "v60": {
+        "passed": 2,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v60.xml"
+      },
+      "v61": {
+        "passed": 1,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v61.xml"
+      },
+      "v62": {
+        "passed": 1,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v62.xml"
+      },
+      "v63-64": {
+        "passed": 2,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v63-64.xml"
+      },
+      "v65-76": {
+        "passed": 27,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v65-76.xml"
+      },
+      "v77-90": {
+        "passed": 29,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v77-90.xml"
+      },
+      "v91-96": {
+        "passed": 14,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v91-96.xml"
+      },
+      "v97-98": {
+        "passed": 3,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v97-98.xml"
+      },
+      "v99": {
+        "passed": 5,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12/v99.xml"
+      }
+    },
+    "initial_timeout": [
+      "quality-combined"
+    ],
+    "timeout_rerun": [
+      "quality1",
+      "quality2",
+      "quality3"
+    ],
+    "initial_specialty_excluded": [
+      "special-initial",
+      "special-second"
+    ],
+    "new_specialty": 14,
+    "python_compile_count": 293,
+    "javascript_syntax": true,
+    "actual_docker": false,
+    "actual_ollama": false,
+    "windows": false,
+    "browser_offline": {
+      "passed": [
+        "new_project_guidance",
+        "architecture_preview_recovery_and_confirm",
+        "two_module_generate_and_save",
+        "test_preview_and_approval_without_execution"
+      ],
+      "browser": "144.0.7559.96",
+      "transport": "offline DOM with explicit ASGI bridge",
+      "page_errors": [],
+      "actual_ollama": false,
+      "actual_docker": false
+    },
+    "actual_browser_http": false,
+    "production_ready": false,
+    "independent_business_verified": false,
+    "notes": "State projection and original approval delegation only; no automatic dispatch. Real model/Docker not verified. Python/pytest differ from target."
+  },
+  "r12_policy": "Derived state and explicit preview preparation only. Original approvals remain authoritative. No autonomous dispatch or production release.",
+  "r12b_base_sha256": "054d20f31e3cd8e4882bbcac03b2e196b4301b4e9d4090d712aab28f348cf508",
+  "r12b_validation": {
+    "build": "UDF-10.0.0-rc1-cumulative-25-R12B",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "collected": 682,
+    "passed": 277,
+    "failed": 0,
+    "skipped": 0,
+    "not_rerun": 405,
+    "extra_subtests_passed": 6,
+    "identity_match": true,
+    "full_suite_single_process": false,
+    "batches": {
+      "core": {
+        "passed": 100,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12b/core.xml"
+      },
+      "cumulative": {
+        "passed": 12,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12b/cumulative.xml"
+      },
+      "failure_learning": {
+        "passed": 34,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12b/failure_learning.xml"
+      },
+      "flow": {
+        "passed": 14,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12b/flow.xml"
+      },
+      "merge": {
+        "passed": 10,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12b/merge.xml"
+      },
+      "model_iteration": {
+        "passed": 23,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12b/model_iteration.xml"
+      },
+      "modular": {
+        "passed": 20,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12b/modular.xml"
+      },
+      "new_project": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12b/new_project.xml"
+      },
+      "runner": {
+        "passed": 40,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12b/runner.xml"
+      },
+      "special": {
+        "passed": 8,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12b/special.xml"
+      }
+    },
+    "timeout_combination_excluded": "R11D/R11E/R12 combined; split and passed",
+    "new_specialty": 8,
+    "python_compile_count": 295,
+    "javascript_syntax": true,
+    "actual_docker": false,
+    "actual_ollama": false,
+    "windows": false,
+    "browser_rerun": false,
+    "production_ready": false,
+    "independent_business_verified": false
+  },
+  "r12b_policy": "Evidence-bound repair of owner-selected existing tasks; matching current cumulative files only; no auto task creation, execution or production acceptance.",
+  "r12c_base_sha256": "1517246fac82939604ba2ab65d8eab0f3eeca6065c48ca05a8ddb68b67bdf45b",
+  "r12c_validation": {
+    "version": "R12C",
+    "collected": 690,
+    "passed": 263,
+    "not_rerun": 427,
+    "failed": 0,
+    "skipped": 0,
+    "additional_subtests_passed": 6,
+    "batches": {
+      "special_final": {
+        "passed": 8,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12c/special_final.xml"
+      },
+      "cumulative": {
+        "passed": 12,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12c/cumulative.xml"
+      },
+      "flow": {
+        "passed": 14,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12c/flow.xml"
+      },
+      "repair": {
+        "passed": 8,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12c/repair.xml"
+      },
+      "runner": {
+        "passed": 52,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12c/runner.xml"
+      },
+      "revision": {
+        "passed": 10,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12c/revision.xml"
+      },
+      "acceptance": {
+        "passed": 16,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12c/acceptance.xml"
+      },
+      "control": {
+        "passed": 22,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12c/control.xml"
+      },
+      "base": {
+        "passed": 121,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12c/base.xml"
+      }
+    },
+    "preliminary_excluded": "special.xml (7 tests, before final status/case coverage enhancement)",
+    "new_specialty": 8,
+    "python_compile_count": 297,
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "javascript_syntax": true,
+    "actual_fixed_trusted_subprocess": true,
+    "docker_test_double": true,
+    "actual_docker": false,
+    "actual_ollama": false,
+    "windows": false,
+    "browser_rerun": false,
+    "independent_business_verified": false,
+    "production_ready": false,
+    "notes": "Only current run identities counted; cumulative and flow were run before isolated business-oracle status/coverage-only refinement; final specialized tests rerun. No production acceptance; 427 historical tests not rerun."
+  },
+  "r12c_policy": "Owner-frozen independent CLI examples; complete combined-output hash and length compared outside candidate; review only; no production delivery.",
+  "r12d_validation": {
+    "version": "R12D",
+    "collected": 699,
+    "passed": 204,
+    "not_rerun": 495,
+    "failed": 0,
+    "skipped": 0,
+    "additional_subtests_passed": 6,
+    "new_specialty": 9,
+    "batches": {
+      "special_final": {
+        "passed": 9,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12d/special_final.xml"
+      },
+      "oracle_runner": {
+        "passed": 20,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12d/oracle_runner.xml"
+      },
+      "merge_repair": {
+        "passed": 18,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12d/merge_repair.xml"
+      },
+      "flow_learning": {
+        "passed": 36,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12d/flow_learning.xml"
+      },
+      "base": {
+        "passed": 121,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12d/base.xml"
+      }
+    },
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "docker_test_double": true,
+    "actual_docker": false,
+    "actual_ollama": false,
+    "windows": false,
+    "browser_rerun": false,
+    "production_ready": false,
+    "notes": "Final distinct XML identities matched collection. Preliminary 7 tests excluded; final 9 rerun. Observations only; no model ranking, learning injection or production approval.",
+    "python_compile_count": 299,
+    "javascript_syntax": true
+  },
+  "r12d_base_sha256": "5b1f15ededbb8a47e3a64c031adc6b415dc7be264ecdcf5c87f6a8a5def3359a",
+  "r12e_base_sha256": "d18f317170761ed47eebf8f2fb2f09adb6ec3b1ce113564d034d503f43f0970d",
+  "r12e_validation": {
+    "version": "R12E",
+    "collected": 707,
+    "passed": 247,
+    "not_rerun": 460,
+    "failed": 0,
+    "skipped": 0,
+    "additional_subtests_passed": 6,
+    "new_specialty": 8,
+    "batches": {
+      "special_final": {
+        "passed": 8,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12e/special_final.xml"
+      },
+      "oracle": {
+        "passed": 29,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12e/oracle.xml"
+      },
+      "model": {
+        "passed": 23,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12e/model.xml"
+      },
+      "repair": {
+        "passed": 42,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12e/repair.xml"
+      },
+      "base": {
+        "passed": 121,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12e/base.xml"
+      },
+      "flow": {
+        "passed": 24,
+        "exit_code": 0,
+        "evidence": "docs/evidence_r12e/flow.xml"
+      }
+    },
+    "python": "3.13.5",
+    "pytest": "9.0.2",
+    "docker_test_double": true,
+    "actual_docker": false,
+    "actual_ollama": false,
+    "windows": false,
+    "browser_rerun": false,
+    "production_ready": false,
+    "python_compile_count": 301,
+    "javascript_syntax": true,
+    "notes": "Final XML identities checked; preliminary special.xml excluded. Test doubles, fixed generic advice only; no causal claims, ranking, semantic retrieval or measured model quality improvement."
+  },
+  "r13a": {
+    "base_sha256": "17ff6abf0bfaf59a389dceaca6874fc26cbe45f7ad7500794b888704ca58fc09",
+    "base_files": 3006,
+    "validation": {
+      "version": "R13A",
+      "collected": 716,
+      "passed": 147,
+      "not_rerun_or_incomplete": 569,
+      "failed_in_completed_batches": 0,
+      "skipped_in_completed_batches": 0,
+      "additional_subtests_passed": 6,
+      "new_specialty": 9,
+      "batches": {
+        "r13a": {
+          "passed": 9,
+          "exit_code": 0,
+          "evidence": "docs/evidence_r13a/r13a.xml"
+        },
+        "startup": {
+          "passed": 17,
+          "exit_code": 0,
+          "evidence": "docs/evidence_r13a/startup.xml"
+        },
+        "base": {
+          "passed": 121,
+          "exit_code": 0,
+          "evidence": "docs/evidence_r13a/base.xml"
+        }
+      },
+      "incomplete_batches": [
+        {
+          "name": "flow",
+          "reason": "combined batch timed out; no XML, no pass count",
+          "evidence": "docs/evidence_r13a/flow.log"
+        }
+      ],
+      "python": "3.13.5",
+      "pytest": "9.0.2",
+      "compile_python": 303,
+      "actual_http_upgrade_rehearsal": true,
+      "actual_docker": false,
+      "actual_ollama": false,
+      "windows": false,
+      "browser_rerun": false,
+      "production_ready": false,
+      "notes": "Current-turn rebuild from R12E; no previous unpersisted R13A evidence or historical tests counted. Synthetic SQLite upgrade in Linux; not user database."
+    },
+    "production_ready": false
+  },
+  "r13b_validation": {
+    "baseline_sha256": "c8a5dc97380cf5d396fbed8369f92f833132781ba64f1331cf28e45ddda2b9ab",
+    "collected": 717,
+    "verified_passed": 717,
+    "not_verified": 0,
+    "complete_grouped_regression": true,
+    "single_process_full_suite_verified": false,
+    "batches_completed": 51,
+    "batches_passed": 51,
+    "additional_subtests_passed": 6,
+    "new_specialty": 1,
+    "compile_python": 303,
+    "actual_docker": false,
+    "actual_ollama": false,
+    "windows": false,
+    "production_ready": false
+  },
+  "close35_batch01": {
+    "baseline": "R13B",
+    "baseline_sha256": "5ebe0372577db2920781ec9bc2460831de2ae871cbd764848c6aa71fa32c6b66",
+    "scope": "35 issue closure work, batch 01; no new feature release",
+    "production_ready": false,
+    "closed": 0,
+    "open": 35,
+    "baseline_single_process": {
+      "command": "pytest -q -x -o faulthandler_timeout=20 tests",
+      "passed_before_stop": 111,
+      "failed": 1,
+      "exit": 1,
+      "first_failure": "tests/test_runner_output.py::test_real_timeout_keeps_bounded_partial",
+      "full_suite_completed": false
+    },
+    "patch_verified": {
+      "passed": 3,
+      "failed": 0,
+      "tests": [
+        "tests.test_close35_d01::test_rollback_after_first_alter",
+        "tests.test_close35_d01::test_final_verification_failure_rolls_back_all_ddl",
+        "tests.test_runner_output::test_real_timeout_keeps_bounded_partial"
+      ]
+    },
+    "incomplete_attempts": [
+      "initial D01 and historical regression batch timed out",
+      "D01 and runner output combined batch timed out",
+      "legacy migration and recovery batch timed out"
+    ],
+    "environment": "Linux Python 3.13.5 pytest 9; Windows and real business DB unavailable",
+    "issues": {
+      "D01": "atomic SQLite schema initialization and legacy migrations on one connection; rollback tests passed; historical business DB acceptance still open",
+      "D04": "reproduced first failure, observed plain interpreter startup 3.747s and 2.139s; isolated startup 0.045s and 0.019s; fixture uses -I -S, keeps 2s timeout and assertions; full suite pending",
+      "D02": "not fully verified; recovery batch incomplete",
+      "D03": "Windows unavailable",
+      "D05": "24h not performed",
+      "S02": "not verified this batch",
+      "S03": "not verified this batch"
+    }
+  },
+  "close35_batch02": {
+    "baseline": "R13B",
+    "previous_patch": "close35-01",
+    "previous_zip_sha256": "dd290bb8d627f75a72fed4492716df42d5a8ce3c8ff8a123686c59d75725fec4",
+    "scope": "35 issue closure work only, no feature release",
+    "production_ready": false,
+    "closed": 0,
+    "open": 35,
+    "collected": 724,
+    "new_tests": 5,
+    "environment": "Linux, Python 3.13.5, pytest 9.0.2; PYTEST_DISABLE_PLUGIN_AUTOLOAD=1; no real Windows/Docker/Ollama",
+    "successful_phase_reports": {
+      "d02": {
+        "passed": 7,
+        "file": "d02.xml"
+      },
+      "d01": {
+        "passed": 27,
+        "file": "d01.xml"
+      },
+      "d04": {
+        "passed": 16,
+        "file": "d04.xml"
+      },
+      "quota_fixed": {
+        "passed": 60,
+        "file": "quota_fixed.xml"
+      },
+      "gateway_final": {
+        "passed": 13,
+        "file": "gateway_final.xml"
+      }
+    },
+    "phase_report_note": "These passed at successive code checkpoints; not a full pass on final archive. Only gateway_final was run after the last test fixture modification. Do not sum with failed whole-suite reports.",
+    "whole_suite_attempt_1": {
+      "passed_before_stop": 374,
+      "failed": 1,
+      "exit": 1,
+      "log": "full_attempt.log",
+      "root_cause": "Reproduced 26 repair calls in same test DB, limit 20, rejection from shared_budget"
+    },
+    "quota_reproduction": {
+      "passed_before_stop": 51,
+      "failed": 1,
+      "generation_calls": 0,
+      "repair_calls": 26,
+      "limit": 20,
+      "log": "quota_diagnostic.log"
+    },
+    "whole_suite_attempt_2": {
+      "passed_before_stop": 633,
+      "subtests_passed": 6,
+      "failed": 1,
+      "exit": 1,
+      "log": "full_fixed.log",
+      "root_cause": "test_v54 hard-coded project IDs already used by import tests; inspection-only guard correctly denied"
+    },
+    "tail_attempt": {
+      "selected": 91,
+      "result": "external timeout; no completed XML; not counted",
+      "log": "tail_final.log"
+    },
+    "cleanup": {
+      "second_full_run_recorded_pids_gone": true,
+      "second_full_run_recorded_runtime_gone": true,
+      "tail_timeout_runtime_remaining": [
+        "/tmp/udf-test-4om3skje"
+      ],
+      "note": "No active pytest identified after external timeout; residual test runtime not packaged or automatically deleted."
+    },
+    "issues": {
+      "D01": "27 relevant tests passed before final fixture edits; actual historical business database and traceable complete migration acceptance open",
+      "D02": "5 new + 2 historical tests passed; sealed prepared outputs, refuse unsealed legacy upgrade record, bind recovery destination, durable state; trusted sample executed old/new/recovered; formal cutover not implemented or tested; hash consistency not cryptographic authentication",
+      "D04": "clock windows isolate local model tests, fresh projects in v54/v76, production guards unchanged; no complete final single-process regression, external timeout residue remains; open"
+    }
+  },
+  "close35_batch03": {
+    "baseline": "R13B",
+    "previous_patch": "close35-02",
+    "previous_zip_sha256": "27d01fbb7033f58711f088890af16479b6a5c5dfbe629d66b1e306508f68681e",
+    "scope": "D04 only; no feature release",
+    "production_ready": false,
+    "closed": 0,
+    "open": 35,
+    "collected": 726,
+    "environment": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5",
+      "pytest": "9.0.2",
+      "plugin_autoload_disabled": true,
+      "windows_verified": false
+    },
+    "collection": {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 5.29,
+      "log": "collect.txt",
+      "cleanup_scope": "linux_original_process_group",
+      "cleanup_confirmed": true,
+      "live_group_detected": false,
+      "scratch_removed": true,
+      "retained_scratch": null
+    },
+    "full_run": {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 190.399,
+      "log": "full.log",
+      "cleanup_scope": "linux_original_process_group",
+      "cleanup_confirmed": true,
+      "live_group_detected": false,
+      "scratch_removed": true,
+      "retained_scratch": null
+    },
+    "supervisor_specialty": {
+      "passed": 5,
+      "file": "supervisor.xml"
+    },
+    "issues": {
+      "D04": "Linux original process group and isolated temporary directory handling; Windows tree cleanup and escaped sessions unverified; original issue remains open."
+    },
+    "xml": {
+      "cases": 726,
+      "passed": 726,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "identity_match": true
+    },
+    "full_verified_passed": 726
+  },
+  "windows_d04_acceptance_preparation": {
+    "purpose": "Windows 10 D04 process-tree diagnostic preparation only",
+    "added_files": [
+      "scripts/windows_d04_probe.py",
+      "scripts/run_windows_d04_acceptance.ps1",
+      "docs/R13B_WINDOWS_D04_ACCEPTANCE.md"
+    ],
+    "application_source_modified": false,
+    "version_changed": false,
+    "windows_execution_performed": false,
+    "d04_closed": false,
+    "production_ready": false,
+    "base_uploaded_archive_sha256": "7cc7284073c7eb94310557f01c6e230185acc71a648c2a6488c43d18e56d223f",
+    "local_validation": {
+      "collection": "726 collected, exit 0",
+      "focused_supervisor_tests": "5/5 passed on Linux",
+      "python_compileall": "passed",
+      "javascript_node_check": "passed",
+      "full_single_process_replay": "incomplete external tool timeout; not counted",
+      "windows_probe": "prepared, not run"
+    }
+  },
+  "close35_batch04": {
+    "base_sha256": "037de06d8722fbc494808c3525deed1782fea068b64b074008cca40de9ce4195",
+    "scope": "D04 trusted test supervisor only",
+    "production_ready": false,
+    "closed": 0,
+    "open": 35,
+    "focused_passed": 12,
+    "mock_tests": 7,
+    "linux_existing_tests": 5,
+    "initial_failed": 5,
+    "collected": 733,
+    "full_suite_rerun": false,
+    "python_compile": 305,
+    "windows_verified": false,
+    "actual_docker": false,
+    "actual_ollama": false,
+    "evidence": "docs/evidence_close35_04/",
+    "notes": "Windows Job Object implementation unverified on Windows; Linux escaped sessions and forced supervisor death before assignment remain open."
+  },
+  "close35_batch05": {
+    "base_sha256": "5bac17ef6b09ef1720f5683ba0e67eeba145a5656a70938de936cf290ad1500b",
+    "scope": "D01 schema guard and offline historical database rehearsal",
+    "production_ready": false,
+    "closed": 0,
+    "open": 35,
+    "focused_groups_passed": [
+      7,
+      27,
+      20
+    ],
+    "focused_passed": 54,
+    "collected": 740,
+    "full_suite_rerun": false,
+    "python_compile": 310,
+    "python": "3.13.5",
+    "sqlite": "3.46.1",
+    "pytest": "9.0.2",
+    "windows_verified": false,
+    "actual_historical_business_db_verified": false,
+    "evidence": "docs/evidence_close35_05/",
+    "notes": "Synthetic historical UDF structure on real SQLite, not a genuine historical release. Initial combined run interrupted; separate complete groups passed. Existing historical evidence does not establish current full-suite pass."
+  },
+  "close35_batch06": {
+    "base_sha256": "f11433ff65adc18547464d62ddff1a1ac9370f168255c4d793f3fe0bda7e92eb",
+    "scope": "D02 offline paired pointer rehearsal and restore validation",
+    "production_ready": false,
+    "closed": 0,
+    "open": 35,
+    "focused_groups_passed": [
+      19,
+      13
+    ],
+    "focused_passed": 32,
+    "new_tests": 12,
+    "collected": 752,
+    "full_suite_rerun": false,
+    "python_compile": 312,
+    "python": "3.13.5",
+    "sqlite": "3.46.1",
+    "pytest": "9.0.2",
+    "windows_verified": false,
+    "actual_business_cutover_verified": false,
+    "evidence": "docs/evidence_close35_06/",
+    "notes": "Initial 9/10 then 17/17; final 19/19 and 13/13 count only. Adjacent combined run interrupted, no completed XML. Fault injection not power loss. Trusted synthetic fixture only."
+  },
+  "close35_batch07": {
+    "base_sha256": "22860c319dc765dbe6c5f4bc72381da7901a3d8b23403b9d9eb8eb1f0add322e",
+    "scope": "S02 local single-owner boundary, member token rotation and offline restore revocation",
+    "production_ready": false,
+    "closed": 0,
+    "open": 35,
+    "focused_groups_passed": [
+      29,
+      38
+    ],
+    "focused_passed": 67,
+    "new_tests": 19,
+    "collected_log_count": 771,
+    "collection_exit_confirmed": false,
+    "full_suite_rerun": false,
+    "http_method_path_pairs": 273,
+    "anonymous_and_member_matrix_passed": true,
+    "real_linux_loopback_http_passed": true,
+    "python_compile": 315,
+    "javascript_syntax": true,
+    "python": "3.13.5",
+    "sqlite": "3.46.1",
+    "pytest": "9.0.2",
+    "windows_verified": false,
+    "multi_tenant_supported": false,
+    "evidence": "docs/evidence_close35_07/",
+    "notes": "Initial approval group 37 passed 1 failed; final 38 passed. Collection footer reports 771, external tool timed out at end; no confirmed exit. No production or full-suite claim."
+  },
+  "close35_batch08": {
+    "scope": "S03 source snapshot and quality manifest",
+    "base_sha256": "e872e9f8eab917628b93d9d17d01dfa065266ab009340910c0bb1b1868668792",
+    "production_ready": false,
+    "closed": 0,
+    "open": 35,
+    "windows_verified": false,
+    "focused_passed": 42
+  },
+  "close35_batch09": {
+    "scope": "S03 draft isolation, import workspace guard, atomic decisions",
+    "base_sha256": "395e14928204cd627ea6585a7d87fb60e737e59d11e639887f9146237a9c6d55",
+    "production_ready": false,
+    "closed": 0,
+    "open": 35,
+    "windows_verified": false,
+    "focused_passed": 69
+  },
+  "close35_batch10": {
+    "scope": "Model credential checks, offline import isolation and artifact decisions",
+    "base_sha256": "52a333442c834af50dbf42a8b5f6bff23bafd0cb4c70066df917680fbe19b155",
+    "production_ready": false,
+    "closed": 0,
+    "open": 35,
+    "windows_verified": false,
+    "focused_passed": 151
+  },
+  "close35_batch11": {
+    "base_sha256": "208c2e449da3a342f829305898f3e664693df27e1e86ef286f7bf297162814b0",
+    "production_ready": false,
+    "windows_verified": false,
+    "open": 35,
+    "closed": 0,
+    "full_linux_passed": 804,
+    "full_failed": 0,
+    "full_skipped": 0,
+    "linux_python": "3.12.16",
+    "pytest": "8.4.2",
+    "test_seconds": "242.817"
+  },
+  "close35_batch12": {
+    "base_sha256": "01f9bb9fc4603492f85fd7a02b0a5268a363e52703fb1746c8c95bfb8cd924e6",
+    "production_ready": false,
+    "windows_verified": false,
+    "open": 35,
+    "closed": 0,
+    "full_linux_passed": 822,
+    "full_failed": 0,
+    "full_skipped": 0,
+    "linux_python": "3.12.16",
+    "pytest": "8.4.2",
+    "test_seconds": "217.700"
+  },
+  "close35_batch13": {
+    "production_ready": false,
+    "windows_verified": false,
+    "open": 35,
+    "closed": 0,
+    "base_sha256": "00b188606d94c5734fd0effda74928daa7ff2128872bfbedf67c92c6340ec965",
+    "full_linux_passed": 835,
+    "full_failed": 0,
+    "full_skipped": 0,
+    "linux_python": "3.12.16",
+    "pytest": "8.4.2",
+    "test_seconds": "232.676"
+  },
+  "close35_batch14": {
+    "production_ready": false,
+    "windows_verified": false,
+    "open": 35,
+    "closed": 0,
+    "base_sha256": "de2c1e51c81dba3dac16638bb4f43f5a4d49a1f3431a557095477e4d31bf21d3",
+    "full_linux_passed": 851,
+    "full_failed": 0,
+    "full_skipped": 0,
+    "linux_python": "3.12.16",
+    "pytest": "8.4.2",
+    "test_seconds": "249.016"
+  },
+  "close35_batch15": {
+    "production_ready": false,
+    "windows_verified": false,
+    "open": 35,
+    "closed": 0,
+    "base_sha256": "e60bb443e365539e5a91fd955cf4d729f31c1725f614b18516dd3c34eb3e9d46",
+    "full_linux_passed": 869,
+    "full_failed": 0,
+    "full_skipped": 0,
+    "linux_python": "3.12.16",
+    "pytest": "8.4.2",
+    "test_seconds": "233.727"
+  },
+  "close35_batch16": {
+    "production_ready": false,
+    "windows_verified": false,
+    "open": 35,
+    "closed": 0,
+    "base_sha256": "6cdaa9fa87b2ea159a54f691229dab7d47bd08b6187651b53da5a4db38fb2664",
+    "full_linux_passed": 888,
+    "full_failed": 0,
+    "full_skipped": 0,
+    "linux_python": "3.12.16",
+    "pytest": "8.4.2",
+    "test_seconds": "220.186"
+  },
+  "close35_batch17": {
+    "production_ready": false,
+    "windows_verified": false,
+    "open": 35,
+    "closed": 0,
+    "base_sha256": "a065fa49f6932791afa3087d6baced67d855793cc6eb6f1272f0426569246086",
+    "full_linux_passed": 904,
+    "full_failed": 0,
+    "full_skipped": 0,
+    "linux_python": "3.12.16",
+    "pytest": "8.4.2",
+    "test_seconds": "249.936"
+  },
+  "close35_batch18": {
+    "production_ready": false,
+    "windows_verified": false,
+    "open": 35,
+    "closed": 0,
+    "base_sha256": "118b4328af6415799e54508d919581c22254f7134fe245859cfb42cf542c180e",
+    "full_linux_passed": 914,
+    "full_failed": 0,
+    "full_skipped": 0,
+    "linux_python": "3.12.16",
+    "pytest": "8.4.2",
+    "test_seconds": "146.159"
+  },
+  "close35_batch19": {
+    "base_sha256": "571f8d9c63f46787404a4a09bc0f71ba79c6558e0fad7cd0ebb77005a1f515d6",
+    "focused_passed": 30,
+    "collected": 923,
+    "full_suite_rerun": false,
+    "windows_verified": false,
+    "production_ready": false,
+    "open": 35,
+    "closed": 0
+  },
+  "batch19_impact": {
+    "focused_passed": 16,
+    "new_tests": 7,
+    "networkx_graphs": 100,
+    "full_regression": "not verified",
+    "windows": "not verified"
+  },
+  "batch19_impact_web": {
+    "base_sha256": "f2a7d9b254f4884110db26562cb04a041dda8d78d2151836df344f615290c59a",
+    "python_focused_passed": 16,
+    "node_passed": 14,
+    "full_regression": "not rerun",
+    "browser_e2e": "not run",
+    "windows_verified": false,
+    "production_ready": false,
+    "open": 35,
+    "closed": 0
+  },
+  "batch19_cache": {
+    "base_sha256": "f210a4503afd55c6314a05a845ea2e075defdbc86f4f2d5bb254bcacdff609f1",
+    "focused_passed": 24,
+    "new_tests": 8,
+    "node_passed": 14,
+    "collected": 938,
+    "full_regression": "not run",
+    "windows_verified": false,
+    "production_ready": false,
+    "open": 35,
+    "closed": 0
+  },
+  "batch19_preflight_zh": {
+    "focused_passed": 36,
+    "new_tests": 12,
+    "full_regression": "not verified",
+    "windows_verified": false,
+    "production_ready": false,
+    "open": 35,
+    "closed": 0
+  },
+  "batch19_restore": {
+    "focused_passed": 43,
+    "new_tests": 7,
+    "full_regression": "not run",
+    "windows_verified": false,
+    "production_ready": false,
+    "open": 35,
+    "closed": 0
+  },
+  "batch19_guards": {
+    "focused_passed": 92,
+    "node_passed": 14,
+    "collected": 964,
+    "new_tests": 7,
+    "full_regression": "not verified",
+    "windows_verified": false,
+    "production_ready": false,
+    "open": 35,
+    "closed": 0,
+    "static_cycle_modules_before": 23,
+    "static_cycle_modules_after": 21
+  },
+  "batch19_api": {
+    "targeted_passed": 13,
+    "node_passed": 14,
+    "collected": 970,
+    "full_current": false,
+    "prior_dbrestore_full_passed": 957
+  },
+  "batch20_symbol_preview": {
+    "tests_passed": 6,
+    "collected": 976,
+    "baseline_full_regression": "not yet completed",
+    "tree_sitter": "installation unavailable",
+    "runtime_resolution": false
+  },
+  "batch20_candidates": {
+    "focused_passed": 10,
+    "new_tests": 4,
+    "full_current": false,
+    "windows_verified": false,
+    "runtime_resolution": false,
+    "base_sha256": "a155111a873786598d877665b3ae8cf812343784609ed5392bbcaa8d5c1668fa"
+  },
+  "batch20_jedi": {
+    "optional_version": "0.20.0",
+    "focused_passed": 3,
+    "prior_api_full_passed": 970,
+    "full_current": false,
+    "windows_verified": false,
+    "trusted_local_only": true
+  },
+  "batch20_gateway": {
+    "focused_passed": 14,
+    "new_tests": 5,
+    "full_current": false,
+    "windows_verified": false,
+    "sandboxed": false,
+    "base_sha256": "3117375c6d0aafc5c69ef20f32d67e2a0cadc018f0ad70ef816de98cd38f5960"
+  },
+  "batch20_protocol": {
+    "focused_passed": 15,
+    "new_tests": 7,
+    "full_current": false,
+    "windows_verified": false,
+    "sandboxed": false,
+    "base_sha256": "33d2500f7ccb8206dcf6d1a65f29e57a5b14ffc968d4a58b48e6a5d5b9fb319e"
+  },
+  "batch20_parser_job": {
+    "focused_passed": 25,
+    "new_tests": 6,
+    "windows_verified": false,
+    "full_current": false,
+    "sandboxed": false,
+    "base_sha256": "c2c3d68e4a7d7490d4ad30efa2fb10bbcd6753fc4d3726473218702f02edfacb"
+  },
+  "batch20_parser_cap": {
+    "focused_passed": 32,
+    "windows_verified": false,
+    "full_current": false,
+    "sandboxed": false,
+    "base_sha256": "88e9e1c89a62d28416cc7606f6cb7826b478deeaca21e86de9d735f7824a3c98"
+  },
+  "batch20_parser_admission": {
+    "focused_passed": 31,
+    "new_tests": 6,
+    "full_current": false,
+    "windows_verified": false,
+    "base_sha256": "fe2929e9368968dcba5db021e4a96caad3c5831763a1c224cf2c6b826fa1f339"
+  },
+  "batch20_symbol_impact": {
+    "focused_passed": 14,
+    "new_tests": 4,
+    "full_current": false,
+    "windows_verified": false,
+    "base_sha256": "98864c7df53aef82b88a00cabf8bcedb86bfd6b170da13dae7f37ef53e919132"
+  },
+  "batch20_symbol_context": {
+    "focused_passed": 19,
+    "new_tests": 5,
+    "full_current": false,
+    "windows_verified": false,
+    "base_sha256": "e9761062c6c7fa8a51bb21f97d489a923bb536413d715bdda983de99b82a3b2c"
+  },
+  "symbol_store20": {
+    "base_sha256": "ae76d4c05ce1a63a592fc4aa6522da72a1a4748bc228b41e3186fc1de5927e47",
+    "focused_tests_passed": 17,
+    "full_regression": false,
+    "windows_verified": false,
+    "production_ready": false
+  },
+  "symbol_incremental_evidence": {
+    "base_sha256": "db2204a6610fd10fef7a93e9535ec1f3add09c9a7419bba92bed3108f627a252",
+    "focused_tests_passed": 19,
+    "full_regression": false,
+    "windows_verified": false
+  },
+  "cache_recovery20": {
+    "base_sha256": "1254ddfe165222ce5bd413efec5f2c038eb5570e543c5dc66d3d7d317632559b",
+    "focused_passed": 21,
+    "full_regression": false,
+    "windows_verified": false
+  },
+  "symbol_workflow_evidence": {
+    "base_sha256": "fea60cfa90eff63c3cf6919b980ad5cd03714d0d4c748541382cb1a1e71fd2a3",
+    "tests": "17 passed in 1.71s",
+    "full_current": false,
+    "windows_verified": false
+  },
+  "symbol_web20": {
+    "base_sha256": "f512773e0e9953f0172bf026d5ae9bbdc165505583bdf02588259d0f4f04eb42",
+    "windows_verified": false,
+    "report": "UDF_20F.md"
+  },
+  "combined20G": {
+    "base_sha256": "dfa442605c91d21fe323e1260fc17777cfdedac8eb0eebccd1168b47cf8834f4",
+    "windows_verified": false,
+    "report": "UDF_20G.md",
+    "evidence": {
+      "platform": "Linux",
+      "python": "3.12.16",
+      "code": "264da30d9af729cb8078a4957b24d35c747a6bba70a94e906192c440474b91c1",
+      "build": "UDF-R13B-close35-20-workflow",
+      "verified": true,
+      "unchanged": true,
+      "groups": {
+        "status": "passed",
+        "collected": 1043,
+        "passed": 1043,
+        "skipped": 0,
+        "batches": 10,
+        "inventory_ok": true,
+        "inventory": "927c707c4fc6ed608c7057bddafb10e63498c6db62c77c0ee8336b48f10b49c9",
+        "evidence": "a9a43cc99b400eb63366956727a910314f2614ade4af39b10476b3840c27fe3e"
+      },
+      "whole": {
+        "status": "passed",
+        "collected": 1043,
+        "passed": 1043,
+        "skipped": 0,
+        "batches": 1,
+        "inventory_ok": true,
+        "inventory": "927c707c4fc6ed608c7057bddafb10e63498c6db62c77c0ee8336b48f10b49c9",
+        "evidence": "ea52f95d34d73f3e4f3f701dc3c9c8651ea4faa129ad7502a99b9a562cffa4ef"
+      }
+    }
+  },
+  "recovery20H": {
+    "base_sha256": "54fa25283deadff90991cc1c44d269ff66de8061414aa27d2499957b6b010d93",
+    "windows_verified": false,
+    "report": "UDF_20H.md",
+    "evidence": {
+      "platform": "Linux",
+      "python": "3.12.16",
+      "code": "14e3698da32db1eb42db25e82bc572fa488d1daeddf2b7840a92854cfa12f955",
+      "build": "UDF-R13B-close35-20-workflow",
+      "verified": true,
+      "unchanged": true,
+      "groups": {
+        "status": "passed",
+        "collected": 1053,
+        "passed": 1053,
+        "skipped": 0,
+        "batches": 10,
+        "inventory_ok": true,
+        "inventory": "047077e5e8ce77dfe7987ce3d2e3707f69be1fc19a17ea8456e8b68ed3c18d91",
+        "evidence": "e3048093471b8c4707ee8f51fb03e43d1da32ac2ad8baecef14b2c01b51d800b"
+      },
+      "whole": {
+        "status": "passed",
+        "collected": 1053,
+        "passed": 1053,
+        "skipped": 0,
+        "batches": 1,
+        "inventory_ok": true,
+        "inventory": "047077e5e8ce77dfe7987ce3d2e3707f69be1fc19a17ea8456e8b68ed3c18d91",
+        "evidence": "0a0f2358e6adbca10d0deec8c33667963eb135334876e701e9b612570700bac3"
+      }
+    }
+  },
+  "model20I": {
+    "base_sha256": "226b371886e390bcba3cb350995ea3eab4cb98d6ecf554daa7ef23cb57374b45",
+    "windows_verified": false,
+    "real_model_verified": false,
+    "report": "UDF_20I.md",
+    "evidence": {
+      "platform": "Linux",
+      "python": "3.12.16",
+      "code": "d9023f29f72520a13baa93672034d2df03ea0889e0fb382ceb77a243ad14acce",
+      "build": "UDF-R13B-close35-20-workflow",
+      "verified": true,
+      "unchanged": true,
+      "groups": {
+        "status": "passed",
+        "collected": 1065,
+        "passed": 1065,
+        "skipped": 0,
+        "batches": 10,
+        "inventory_ok": true,
+        "inventory": "3aabd576d89cf04bb98723039b1a1dc0aaf3fdf18a7cd853f90c9e73b5ba07e3",
+        "evidence": "3e266a2dc5a2263817f81962a8fc9991e3198c6dc3681d4f56469887518ba6e6"
+      },
+      "whole": {
+        "status": "passed",
+        "collected": 1065,
+        "passed": 1065,
+        "skipped": 0,
+        "batches": 1,
+        "inventory_ok": true,
+        "inventory": "3aabd576d89cf04bb98723039b1a1dc0aaf3fdf18a7cd853f90c9e73b5ba07e3",
+        "evidence": "e90d9c3e19bb97658448b6232f03fef4a626a2f76b957ada880315507de6d372"
+      }
+    }
+  },
+  "workflow20J": {
+    "base_sha256": "3badc4f2852edf46167ff7238bd4ed842cb1cae2ae3e68fe7265c4a3cb30d95c",
+    "windows_verified": false,
+    "real_model_verified": false,
+    "report": "UDF_20J.md",
+    "evidence": {
+      "platform": "Linux",
+      "python": "3.12.16",
+      "code": "126fb0e5da5a7e93703cf2c528c388316866be46e86802e4fecc13dec0a45812",
+      "build": "UDF-R13B-close35-20-workflow",
+      "verified": true,
+      "unchanged": true,
+      "groups": {
+        "status": "passed",
+        "collected": 1081,
+        "passed": 1081,
+        "skipped": 0,
+        "batches": 10,
+        "inventory_ok": true,
+        "inventory": "f1cb6b1fa45cbeabd48c60d3848c49bddacb63b85cf1fdeb2e53e457065de1b7",
+        "evidence": "ebebe0cd918de092ddaee359ec8e7a970c3a1cc361162e7d9703fcd3a33c2caa"
+      },
+      "whole": {
+        "status": "passed",
+        "collected": 1081,
+        "passed": 1081,
+        "skipped": 0,
+        "batches": 1,
+        "inventory_ok": true,
+        "inventory": "f1cb6b1fa45cbeabd48c60d3848c49bddacb63b85cf1fdeb2e53e457065de1b7",
+        "evidence": "a77b0139bed51d575f53c5942dd0603c5329595ed49ea5cd7fbc79ea71d96ac2"
+      }
+    }
+  },
+  "previous": "UDF-R13B-20P-core",
+  "release": "21ABC",
+  "review20L": {
+    "base_sha256": "634a10ef16668c1f9795e169f99c025dc62be1066e0cb2028b1fc52fc340e333",
+    "windows_verified": false,
+    "real_model_verified": false,
+    "report": "UDF_20L.md",
+    "evidence": {
+      "platform": "Linux",
+      "python": "3.12.16",
+      "code": "a58b08eca9ec729c2bd0bef89d4700058176727bab1efd5a371068566bda09bb",
+      "build": "UDF-R13B-close35-20-deep-review",
+      "verified": true,
+      "unchanged": true,
+      "groups": {
+        "status": "passed",
+        "collected": 1103,
+        "passed": 1103,
+        "skipped": 0,
+        "batches": 10,
+        "inventory_ok": true,
+        "inventory": "a3433e3ad9370a7a9b88fa24150e6f3afe05d69b5c9a466ec9a51f2c5dbb9180",
+        "evidence": "19e941caea924b02f173606d0f6f863c159bf76f749a096a627ecc5daed794b2"
+      },
+      "whole": {
+        "status": "passed",
+        "collected": 1103,
+        "passed": 1103,
+        "skipped": 0,
+        "batches": 1,
+        "inventory_ok": true,
+        "inventory": "a3433e3ad9370a7a9b88fa24150e6f3afe05d69b5c9a466ec9a51f2c5dbb9180",
+        "evidence": "f53b47016a8defe35a258aa268a18eb5a08a1801b4e91b2ede817efe4a0a7a0c"
+      }
+    }
+  },
+  "core20M": {
+    "base_sha256": "db3026822ee45cf6aa623986a4b7b296ce8234a145ea71d5fb6c96b6fde28ff6",
+    "report": "UDF_20M.md",
+    "windows_verified": false,
+    "github_live_verified": false
+  },
+  "core20N": {
+    "base_sha256": "4d262dcb90e6316a5945e7599baac86e03bcf7ae058a9c6d55437e80f4c04ef1",
+    "report": "UDF_20N.md",
+    "windows_verified": false,
+    "github_live_verified": false
+  },
+  "core20O": {
+    "base_sha256": "a3f576995936e9f6dac8c511d8fd2c942f49eee0408bb8d3eee8ab7af3c49f2c",
+    "report": "UDF_20O.md",
+    "windows_verified": false,
+    "github_live_verified": false
+  },
+  "core20P": {
+    "report": "UDF_20P.md",
+    "windows_verified": false,
+    "production_ready": false,
+    "base_sha256": "affbd076e77c56eb20a4ce8ca3a70f3715ac322fcf7c44e567bcedd0c7c8e91a",
+    "evidence": {
+      "platform": "Linux",
+      "python": "3.12.16",
+      "code": "938237f709f8b180594dc87286208aaad393153d7b7b35c77382857c7bd936a6",
+      "build": "UDF-R13B-20P-core",
+      "verified": true,
+      "unchanged": true,
+      "groups": {
+        "status": "passed",
+        "collected": 1112,
+        "passed": 1112,
+        "skipped": 0,
+        "batches": 11,
+        "inventory_ok": true,
+        "inventory": "51e8303c7f14dbdb35088cd99a6664ba5ef602f1b3fa9d78ee03bebadaa1e7f4",
+        "evidence": "0b905edcc212015547c68af3d0aa438a16fdd51b719faf51168d7e10123cb5e5"
+      },
+      "whole": {
+        "status": "passed",
+        "collected": 1112,
+        "passed": 1112,
+        "skipped": 0,
+        "batches": 1,
+        "inventory_ok": true,
+        "inventory": "51e8303c7f14dbdb35088cd99a6664ba5ef602f1b3fa9d78ee03bebadaa1e7f4",
+        "evidence": "addccea42d32d3f1ed8a188d16dd5bd12a770802ea21ab076596aa4aeea0f9ec"
+      }
+    }
+  },
+  "companion21": {
+    "base_sha256": "3ae666fc975f085ce0f6569d5a7baa6dccb6298b95d117d0cc1a56a0f27147ad",
+    "report": "UDF_21ABC.md",
+    "evidence": "docs/evidence21",
+    "trae_client_verified": false,
+    "windows_verified": false
+  }
+}

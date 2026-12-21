@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "coverage": {
+    "billing.py": "imports",
+    "report.py": "imports",
+    "test_billing.py": "imports",
+    "ui/cart.ts": "imports",
+    "ui/format.ts": "imports",
+    "ui/main.js": "partial"
+  },
+  "ruleset": "deep-20k",
+  "deep": {
+    "engine": "Tree-sitter",
+    "coverage": {
+      "billing.py": "ok",
+      "report.py": "ok",
+      "test_billing.py": "ok",
+      "ui/cart.ts": "ok",
+      "ui/format.ts": "ok",
+      "ui/main.js": "partial"
+    },
+    "counts": {
+      "ok": 5,
+      "partial": 1
+    },
+    "functions": 6,
+    "partial": true
+  },
+  "archive_sha256": "ce603368c7e2c0497815a6291e2fffb10ec70d8b3eb803edaea381fe47ede711",
+  "batches": [
+    {
+      "files": 6,
+      "bytes": 658
+    }
+  ],
+  "languages": {
+    "Python": 3,
+    "TypeScript": 2,
+    "JavaScript": 1
+  },
+  "read": 6,
+  "analyzed": 6,
+  "inventory_only": 0,
+  "tests_named": 1,
+  "sql_tables": 0,
+  "sql_references": 0,
+  "local_edges": 5,
+  "dependency_index": {
+    "schema": 1,
+    "nodes": [
+      "billing.py",
+      "report.py",
+      "test_billing.py",
+      "ui/cart.ts",
+      "ui/format.ts",
+      "ui/main.js"
+    ],
+    "edges": [
+      [
+        "report.py",
+        "billing.py"
+      ],
+      [
+        "test_billing.py",
+        "billing.py"
+      ],
+      [
+        "test_billing.py",
+        "report.py"
+      ],
+      [
+        "ui/cart.ts",
+        "ui/format.ts"
+      ],
+      [
+        "ui/main.js",
+        "ui/cart.ts"
+      ]
+    ],
+    "most_referenced": [
+      {
+        "path": "billing.py",
+        "direct_dependents": 2
+      },
+      {
+        "path": "report.py",
+        "direct_dependents": 1
+      },
+      {
+        "path": "ui/cart.ts",
+        "direct_dependents": 1
+      },
+      {
+        "path": "ui/format.ts",
+        "direct_dependents": 1
+      }
+    ],
+    "partial": true,
+    "execution_allowed": false
+  },
+  "graph_partial": true,
+  "skips": {},
+  "skipped": [],
+  "skipped_total": 0,
+  "priorities": {
+    "P2": 2
+  },
+  "tasks": [
+    {
+      "priority": "P2",
+      "code": "coverage",
+      "title": "存在未覆盖的源码或依赖",
+      "path": null,
+      "line": null,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "检查跳过清单及扫描上限，按模块拆分。",
+      "retest": "核对各模块扫描范围，补查跨包引用。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 0
+    },
+    {
+      "priority": "P2",
+      "code": "dynamic_ref",
+      "title": "动态导入目标无法静态确认",
+      "path": "ui/main.js",
+      "line": 2,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "列出可能目标并检查打包规则。",
+      "retest": "在隔离环境验证各加载分支和缺失模块处理。",
+      "status": "needs_review",
+      "execution_allowed": false,
+      "dependents": 0
+    }
+  ],
+  "task_total": 2,
+  "production_ready": false,
+  "execution_allowed": false,
+  "test_evidence": false,
+  "mode": "read_only",
+  "limits": [
+    "仅静态线索，未运行项目、数据库或测试。",
+    "深度检查最多 1000 个 Python、JS 或 TS 文件，共 12 MB。语法树和相对路径仅作线索，不解析所有构建配置。",
+    "同优先级按直接引用文件数排序。函数体比较保留空格及注释，仅统一换行。",
+    "仅 Python 和部分 JS/TS 相对导入参与依赖检查。SQL 仅识别部分简单建表语句和引用。",
+    "其他语言只统计文件、重复内容及常见测试命名。文件名可能包含业务信息，外发前请复核。",
+    "文件名清单与整改清单各最多展示 500 条，关联路径最多 20 条。"
+  ]
+}

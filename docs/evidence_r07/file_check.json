@@ -1,0 +1,34 @@
+{
+  "base_members": 2330,
+  "new_members": 2347,
+  "removed": [],
+  "added": [
+    "app/udf25/isolated_runner.py",
+    "app/udf25/run_candidate_cli.py",
+    "docs/R07_ISOLATED_RUNNER.md",
+    "docs/R07_REMEDIATION_LEDGER.md",
+    "docs/evidence_r07/collection.txt",
+    "docs/evidence_r07/core.log",
+    "docs/evidence_r07/core.xml",
+    "docs/evidence_r07/file_check.json",
+    "docs/evidence_r07/import.log",
+    "docs/evidence_r07/import.xml",
+    "docs/evidence_r07/incomplete_broad_regression.log",
+    "docs/evidence_r07/report.json",
+    "docs/evidence_r07/runner_legacy.log",
+    "docs/evidence_r07/runner_legacy.xml",
+    "docs/evidence_r07/special.log",
+    "docs/evidence_r07/special.xml",
+    "tests/test_udf25_r07.py"
+  ],
+  "modified": [
+    ".env.example",
+    "BUILD_INFO.json",
+    "README.md",
+    "SHA256SUMS.txt",
+    "app/docker_runner.py",
+    "app/main.py",
+    "app/static/workbench.js"
+  ],
+  "base_sha256": "90169349dcef1e00378e788536b79a66f6f0581c9c4c8dae0a22fe78d4c97ac9"
+}

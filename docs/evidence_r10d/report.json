@@ -1,0 +1,98 @@
+{
+  "version": "R10D",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "collected": 602,
+  "passed": 323,
+  "not_rerun": 279,
+  "failed_final_batches": 0,
+  "skipped_final_batches": 0,
+  "subtests_terminal_reported": 6,
+  "new_specialty_passed": 3,
+  "groups": {
+    "group1": {
+      "passed": 9,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10d/group1.xml"
+    },
+    "group2": {
+      "passed": 40,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10d/group2.xml"
+    },
+    "group3": {
+      "passed": 70,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10d/group3.xml"
+    },
+    "group4": {
+      "passed": 129,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10d/group4.xml"
+    },
+    "group5": {
+      "passed": 36,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10d/group5.xml"
+    },
+    "group6": {
+      "passed": 39,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r10d/group6.xml"
+    }
+  },
+  "python_compile_files": 275,
+  "javascript_syntax": true,
+  "sku_fixture": {
+    "after": {
+      "detail_rows": 10,
+      "formula_literal": true,
+      "no_overwrite": true,
+      "output_sha256": "b8493adfd607cb8b4ef4fc25fd71b217509c3dc4d969bbe3d0a754804f6938ac",
+      "summary": {
+        "=1+1": true,
+        "Coffee": false,
+        "Conflict": false,
+        "Gray": false,
+        "White": true
+      }
+    },
+    "before": {
+      "detail_rows": 10,
+      "formula_literal": true,
+      "no_overwrite": true,
+      "output_sha256": "34d800232d343751a82939e0afa50cde8c0de461ba83489ee26989d45669f9cc",
+      "summary": {
+        "=1+1": true,
+        "Coffee": true,
+        "Conflict": true,
+        "Gray": true,
+        "White": true
+      }
+    },
+    "revision": "d9b1d50ad47d428b25691bae4d6bcb546ac840dcd18d8d94a0280c098627dbbd"
+  },
+  "standalone": {
+    "exit_code": 0,
+    "result": {
+      "colors": 3,
+      "eligible": 1
+    },
+    "xlsx_sha256": "f64454ee7f956fcb193fd76b86969c79870fdd2ee64c94512f620ee23167a011",
+    "archive_sha256": "8ebeb82ae296b34599e7c57e74e5673b72732fa3c3f213127d587bf1df0b3377",
+    "environment": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "udf_runtime_required": false,
+    "dependency_install_tested": false,
+    "windows_tested": false
+  },
+  "seeded_defect": true,
+  "manual_repair": true,
+  "real_model_verified": false,
+  "real_docker_verified": false,
+  "windows_verified": false,
+  "browser_verified": false,
+  "production_ready": false,
+  "original_issues": 35,
+  "fully_closed": 0,
+  "notes": "Actual API, SQLite, trusted synthetic subprocess and workbook assertions. Not a sandbox or autonomous generation. Python and pytest outside target range. Grouped subset only."
+}

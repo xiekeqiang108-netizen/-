@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="2.934" timestamp="2026-12-16T20:38:21.176030+00:00" hostname="576d2f4e4ce5"><testcase classname="tests.test_close35_d01" name="test_rollback_after_first_alter" time="0.103" /><testcase classname="tests.test_close35_d01" name="test_final_verification_failure_rolls_back_all_ddl" time="0.054" /><testcase classname="tests.test_runner_output" name="test_real_timeout_keeps_bounded_partial" time="2.041"><failure message="assert (0 &lt;= 12000 and 'x' in '')&#10; +  where 0 = len(b'')&#10; +    where b'' = &lt;built-in method encode of str object at 0xa42e08&gt;()&#10; +      where &lt;built-in method encode of str object at 0xa42e08&gt; = ''.encode&#10; +        where '' = TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print(&quot;x&quot;*30000); time.sleep(10)'], 2).output&#10; +          where TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print(&quot;x&quot;*30000); time.sleep(10)'], 2) = &lt;ExceptionInfo TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print(&quot;x&quot;*30000); time.sleep(10)'], 2) tblen=2&gt;.value&#10; +  and   '' = TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print(&quot;x&quot;*30000); time.sleep(10)'], 2).output&#10; +    where TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print(&quot;x&quot;*30000); time.sleep(10)'], 2) = &lt;ExceptionInfo TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print(&quot;x&quot;*30000); time.sleep(10)'], 2) tblen=2&gt;.value">tmp_path = PosixPath('/tmp/pytest-of-root/pytest-2/test_real_timeout_keeps_bounde0')
+
+    def test_real_timeout_keeps_bounded_partial(tmp_path):
+        with pytest.raises(subprocess.TimeoutExpired) as err:
+            run_bounded([sys.executable,'-u','-c','import time; print("x"*30000); time.sleep(10)'],cwd=tmp_path,timeout=2)
+&gt;       assert len(err.value.output.encode()) &lt;= 12000 and 'x' in err.value.output
+E       assert (0 &lt;= 12000 and 'x' in '')
+E        +  where 0 = len(b'')
+E        +    where b'' = &lt;built-in method encode of str object at 0xa42e08&gt;()
+E        +      where &lt;built-in method encode of str object at 0xa42e08&gt; = ''.encode
+E        +        where '' = TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print("x"*30000); time.sleep(10)'], 2).output
+E        +          where TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print("x"*30000); time.sleep(10)'], 2) = &lt;ExceptionInfo TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print("x"*30000); time.sleep(10)'], 2) tblen=2&gt;.value
+E        +  and   '' = TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print("x"*30000); time.sleep(10)'], 2).output
+E        +    where TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print("x"*30000); time.sleep(10)'], 2) = &lt;ExceptionInfo TimeoutExpired(['/opt/pyvenv/bin/python', '-u', '-c', 'import time; print("x"*30000); time.sleep(10)'], 2) tblen=2&gt;.value
+
+tests/test_runner_output.py:23: AssertionError</failure></testcase></testsuite></testsuites>

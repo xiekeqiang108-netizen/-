@@ -1,0 +1,192 @@
+{
+  "version": "R09B",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "collected": 553,
+  "unique_passed": 553,
+  "new_pytest_tests": 6,
+  "subtests_passed_stdout": 6,
+  "failed": 0,
+  "skipped": 0,
+  "not_rerun": 0,
+  "identity_matched": true,
+  "batches": {
+    "acceptance": {
+      "passed": 38,
+      "xml_report": "acceptance.xml",
+      "log": "acceptance.log",
+      "exit_code": 0
+    },
+    "approval": {
+      "passed": 16,
+      "xml_report": "approval.xml",
+      "log": "approval.log",
+      "exit_code": 0
+    },
+    "base": {
+      "passed": 94,
+      "xml_report": "base.xml",
+      "log": "base.log",
+      "exit_code": 0
+    },
+    "core": {
+      "passed": 6,
+      "xml_report": "core.xml",
+      "log": "core.log",
+      "exit_code": 0
+    },
+    "import": {
+      "passed": 13,
+      "xml_report": "import.xml",
+      "log": "import.log",
+      "exit_code": 0
+    },
+    "import_initial": {
+      "passed": 36,
+      "xml_report": "import_initial.xml",
+      "log": "import_initial.log",
+      "exit_code": 0
+    },
+    "learning": {
+      "passed": 27,
+      "xml_report": "learning.xml",
+      "log": "learning.log",
+      "exit_code": 0
+    },
+    "models": {
+      "passed": 35,
+      "xml_report": "models.xml",
+      "log": "models.log",
+      "exit_code": 0
+    },
+    "new": {
+      "passed": 6,
+      "xml_report": "new.xml",
+      "log": "new.log",
+      "exit_code": 0
+    },
+    "old_a": {
+      "passed": 38,
+      "xml_report": "old_a.xml",
+      "log": "old_a.log",
+      "exit_code": 0
+    },
+    "old_b": {
+      "passed": 50,
+      "xml_report": "old_b.xml",
+      "log": "old_b.log",
+      "exit_code": 0
+    },
+    "old_c1a": {
+      "passed": 16,
+      "xml_report": "old_c1a.xml",
+      "log": "old_c1a.log",
+      "exit_code": 0
+    },
+    "old_c1b1": {
+      "passed": 8,
+      "xml_report": "old_c1b1.xml",
+      "log": "old_c1b1.log",
+      "exit_code": 0
+    },
+    "old_c1b2": {
+      "passed": 1,
+      "xml_report": "old_c1b2.xml",
+      "log": "old_c1b2.log",
+      "exit_code": 0
+    },
+    "old_c2a": {
+      "passed": 15,
+      "xml_report": "old_c2a.xml",
+      "log": "old_c2a.log",
+      "exit_code": 0
+    },
+    "old_c2b": {
+      "passed": 12,
+      "xml_report": "old_c2b.xml",
+      "log": "old_c2b.log",
+      "exit_code": 0
+    },
+    "old_d1": {
+      "passed": 29,
+      "xml_report": "old_d1.xml",
+      "log": "old_d1.log",
+      "exit_code": 0
+    },
+    "old_d2a1": {
+      "passed": 8,
+      "xml_report": "old_d2a1.xml",
+      "log": "old_d2a1.log",
+      "exit_code": 0
+    },
+    "old_d2a2": {
+      "passed": 6,
+      "xml_report": "old_d2a2.xml",
+      "log": "old_d2a2.log",
+      "exit_code": 0
+    },
+    "old_d2b": {
+      "passed": 12,
+      "xml_report": "old_d2b.xml",
+      "log": "old_d2b.log",
+      "exit_code": 0
+    },
+    "paired_a": {
+      "passed": 20,
+      "xml_report": "paired_a.xml",
+      "log": "paired_a.log",
+      "exit_code": 0
+    },
+    "paired_b": {
+      "passed": 27,
+      "xml_report": "paired_b.xml",
+      "log": "paired_b.log",
+      "exit_code": 0
+    },
+    "runner": {
+      "passed": 36,
+      "xml_report": "runner.xml",
+      "log": "runner.log",
+      "exit_code": 0
+    },
+    "workspace": {
+      "passed": 4,
+      "xml_report": "workspace.xml",
+      "log": "workspace.log",
+      "exit_code": 0
+    }
+  },
+  "full_suite_passed_in_batches": true,
+  "single_process_full_suite_verified": false,
+  "compiled_python_files": 267,
+  "javascript_syntax_checked": true,
+  "browser_smoke": {
+    "passed": [
+      "empty_home_create_to_interview",
+      "import_preview_register_select",
+      "baseline_visual_picker_and_context",
+      "parent_visual_picker_filter",
+      "visual_diff_preview_without_save",
+      "freeze_acceptance_via_fields",
+      "freeze_external_spec_and_static_evidence",
+      "review_only_download",
+      "failure_diagnosis_learning_entry"
+    ],
+    "browser": "144.0.7559.96",
+    "transport": "Chromium in-memory DOM + explicit test fetch bridge -> real ASGI TestClient",
+    "page_errors": [],
+    "real_docker": false,
+    "real_model": false,
+    "business_results_synthetic": true
+  },
+  "browser_http_verified": false,
+  "real_docker_execution": false,
+  "real_model_inference": false,
+  "windows_verified": false,
+  "external_business_verified": false,
+  "production_ready": false,
+  "original_issues": 35,
+  "fully_closed": 0,
+  "notes": "24 isolated normal-exit pytest runs. Combined historical batch tool timeout; 27 uncompleted tests split into 15+12 normal exit. Browser first test failed due to shared CSS class, fixed and repeated. Browser uses ASGI bridge, not actual HTTP; pytest 9.0.2 outside declared <9."
+}

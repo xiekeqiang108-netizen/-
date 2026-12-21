@@ -1,0 +1,129 @@
+{
+  "collected": 218,
+  "passed": 218,
+  "batches": [
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 17.174,
+      "log": "batch-01.log",
+      "batch": 1,
+      "expected": 32,
+      "passed": 32,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.528,
+      "log": "batch-02.log",
+      "batch": 2,
+      "expected": 26,
+      "passed": 26,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.412,
+      "log": "batch-03.log",
+      "batch": 3,
+      "expected": 17,
+      "passed": 17,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.588,
+      "log": "batch-04.log",
+      "batch": 4,
+      "expected": 10,
+      "passed": 10,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.935,
+      "log": "batch-05.log",
+      "batch": 5,
+      "expected": 30,
+      "passed": 30,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 6.091,
+      "log": "batch-06.log",
+      "batch": 6,
+      "expected": 16,
+      "passed": 16,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 17.264,
+      "log": "batch-07.log",
+      "batch": 7,
+      "expected": 12,
+      "passed": 12,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 12.99,
+      "log": "batch-08.log",
+      "batch": 8,
+      "expected": 16,
+      "passed": 16,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 5.348,
+      "log": "batch-09.log",
+      "batch": 9,
+      "expected": 17,
+      "passed": 17,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 4.086,
+      "log": "batch-10.log",
+      "batch": 10,
+      "expected": 18,
+      "passed": 18,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 15.969,
+      "log": "batch-11.log",
+      "batch": 11,
+      "expected": 18,
+      "passed": 18,
+      "verified": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.532,
+      "log": "batch-12.log",
+      "batch": 12,
+      "expected": 6,
+      "passed": 6,
+      "verified": true
+    }
+  ],
+  "seconds": 103.917,
+  "first_attempt_batch_9": "outer tool timeout; independent rerun passed",
+  "production_ready": false
+}

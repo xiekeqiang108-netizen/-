@@ -1,0 +1,28 @@
+{
+  "platform": "Linux",
+  "python": "3.12.16",
+  "code": "938237f709f8b180594dc87286208aaad393153d7b7b35c77382857c7bd936a6",
+  "build": "UDF-R13B-20P-core",
+  "verified": true,
+  "unchanged": true,
+  "groups": {
+    "status": "passed",
+    "collected": 1112,
+    "passed": 1112,
+    "skipped": 0,
+    "batches": 11,
+    "inventory_ok": true,
+    "inventory": "51e8303c7f14dbdb35088cd99a6664ba5ef602f1b3fa9d78ee03bebadaa1e7f4",
+    "evidence": "0b905edcc212015547c68af3d0aa438a16fdd51b719faf51168d7e10123cb5e5"
+  },
+  "whole": {
+    "status": "passed",
+    "collected": 1112,
+    "passed": 1112,
+    "skipped": 0,
+    "batches": 1,
+    "inventory_ok": true,
+    "inventory": "51e8303c7f14dbdb35088cd99a6664ba5ef602f1b3fa9d78ee03bebadaa1e7f4",
+    "evidence": "addccea42d32d3f1ed8a188d16dd5bd12a770802ea21ab076596aa4aeea0f9ec"
+  }
+}

@@ -1,0 +1,3 @@
+PASS 20H upgrade + browser fallback + accounting
+PASS crash, restart, blocked replay, one reservation
+PASS known arithmetic fixture failed, local mock repair, fresh pytest passed, test unchanged

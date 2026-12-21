@@ -1,0 +1,78 @@
+{
+  "version": "R11C",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "collected": 638,
+  "passed": 336,
+  "not_rerun": 302,
+  "failed_final_batches": 0,
+  "skipped_final_batches": 0,
+  "identity_matched": true,
+  "full_suite_passed_in_batches": false,
+  "subtests_terminal_reported": 6,
+  "new_specialty_passed": 9,
+  "groups": {
+    "specialty": {
+      "passed": 9,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11c/specialty.xml"
+    },
+    "generation": {
+      "passed": 16,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11c/generation.xml"
+    },
+    "modular": {
+      "passed": 11,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11c/modular.xml"
+    },
+    "import": {
+      "passed": 40,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11c/import.xml"
+    },
+    "repair": {
+      "passed": 64,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11c/repair.xml"
+    },
+    "core": {
+      "passed": 100,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11c/core.xml"
+    },
+    "runner": {
+      "passed": 52,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11c/runner.xml"
+    },
+    "quality": {
+      "passed": 44,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r11c/quality.xml"
+    }
+  },
+  "initial_combined": {
+    "passed": 25,
+    "failed": 2,
+    "evidence": "docs/evidence_r11c/initial_combined_failed.xml",
+    "excluded_from_final_count": true,
+    "rerun": "generation and modular groups passed; suspected shared daily quota, no production limit change"
+  },
+  "trusted_fixture_run": {
+    "before": "ImportError",
+    "after_stdout": "3",
+    "after_exit_code": 0,
+    "manual_repair": true,
+    "source_unchanged": true
+  },
+  "real_ollama": false,
+  "real_docker": false,
+  "windows": false,
+  "browser": false,
+  "production_ready": false,
+  "python_compile_count": 284,
+  "javascript_syntax": true
+}

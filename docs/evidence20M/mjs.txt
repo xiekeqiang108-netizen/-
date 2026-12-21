@@ -1,0 +1,36 @@
+✔ cycle and transitive tests (3.011532ms)
+✔ unknown and multiple roots (0.620164ms)
+✔ partial defaults fail conservative (0.307513ms)
+✔ malformed inputs (0.463958ms)
+✔ current approved requirement (2.766004ms)
+✔ blocks changed project_id (0.297047ms)
+✔ blocks changed id (0.121994ms)
+✔ blocks changed fingerprint (0.162895ms)
+✔ blocks changed state (0.329426ms)
+✔ blocks changed missing (0.10628ms)
+✔ limited public search (1.364344ms)
+✔ reject credentials and qualifiers (1.413698ms)
+✔ relevance beats stars (1.704405ms)
+✔ hide invalid and archived (1.014937ms)
+✔ unknown license (0.527834ms)
+✔ same rule and path with changed lines (7.912879ms)
+✔ new versus first observed (0.534255ms)
+✔ absent covered versus absent unknown (0.296506ms)
+✔ legacy conservative differences (0.313011ms)
+✔ same-line exact matches first (1.245023ms)
+✔ incomplete and truncated graph (1.412676ms)
+✔ partial SQL scan (0.383507ms)
+✔ truncated task list (11.478125ms)
+✔ malformed fields (1.152755ms)
+✔ same report warning (0.386541ms)
+✔ deep coverage guards (0.568956ms)
+✔ two reports required for repeated guidance (0.303407ms)
+✔ panel binds selection to snapshot and clears stale results (4.445821ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 388.642017

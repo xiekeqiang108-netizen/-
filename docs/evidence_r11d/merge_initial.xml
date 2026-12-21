@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="6" time="5.753" timestamp="2026-12-16T10:57:58.584393+00:00" hostname="4c7d43679cb4"><testcase classname="tests.test_udf25_r11d" name="test_cumulative_disjoint_and_same_task_iteration" time="0.971" /><testcase classname="tests.test_udf25_r11d" name="test_overlap_and_stale_parent" time="0.491" /><testcase classname="tests.test_udf25_r11d" name="test_evidence_required_epoch_and_stale_repair" time="0.545" /><testcase classname="tests.test_udf25_r11d" name="test_concurrent_cross_project_and_history_tamper" time="0.626" /><testcase classname="tests.test_udf25_r11d" name="test_atomic_rollback_and_no_execution" time="0.350" /><testcase classname="tests.test_udf25_r11d" name="test_static_history_missing_blocks_download" time="0.297"><failure message="sqlalchemy.exc.MultipleResultsFound: Multiple rows were found when exactly one was required">def test_static_history_missing_blocks_download():
+        _,_,url,orig,issues,routes=fixture();a=repair(routes['main.py'],'main.py','print(2)\n');v=merge(url,request(issues['main.py'],orig,a))
+        with SessionLocal() as db:
+&gt;           row=db.query(ia.StaticEvidence).filter_by(issue=issues['main.py']).one();db.delete(row);db.commit()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_udf25_r11d.py:124: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/orm/query.py:2815: in one
+    return self._iter().one()  # type: ignore
+           ^^^^^^^^^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/result.py:1840: in one
+    return self._only_one_row(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;sqlalchemy.engine.result.ScalarResult object at 0x7f0da1564500&gt;
+raise_for_second_row = True, raise_for_none = True, scalar = False
+
+    def _only_one_row(
+        self,
+        raise_for_second_row: bool,
+        raise_for_none: bool,
+        scalar: bool,
+    ) -&gt; Optional[_R]:
+        onerow = self._fetchone_impl
+    
+        row: Optional[_InterimRowType[Any]] = onerow(hard_close=True)
+        if row is None:
+            if raise_for_none:
+                raise exc.NoResultFound(
+                    "No row was found when one was required"
+                )
+            else:
+                return None
+    
+        if scalar and self._source_supports_scalars:
+            self._generate_rows = False
+            make_row = None
+        else:
+            make_row = self._row_getter
+    
+        try:
+            row = make_row(row) if make_row else row
+        except:
+            self._soft_close(hard=True)
+            raise
+    
+        if raise_for_second_row:
+            if self._unique_filter_state:
+                # for no second row but uniqueness, need to essentially
+                # consume the entire result :(
+                uniques, strategy = self._unique_strategy
+    
+                existing_row_hash = strategy(row) if strategy else row
+    
+                while True:
+                    next_row: Any = onerow(hard_close=True)
+                    if next_row is None:
+                        next_row = _NO_ROW
+                        break
+    
+                    try:
+                        next_row = make_row(next_row) if make_row else next_row
+    
+                        if strategy:
+                            assert next_row is not _NO_ROW
+                            if existing_row_hash == strategy(next_row):
+                                continue
+                        elif row == next_row:
+                            continue
+                        # here, we have a row and it's different
+                        break
+                    except:
+                        self._soft_close(hard=True)
+                        raise
+            else:
+                next_row = onerow(hard_close=True)
+                if next_row is None:
+                    next_row = _NO_ROW
+    
+            if next_row is not _NO_ROW:
+                self._soft_close(hard=True)
+&gt;               raise exc.MultipleResultsFound(
+                    "Multiple rows were found when exactly one was required"
+                    if raise_for_none
+                    else "Multiple rows were found when one or none "
+                    "was required"
+                )
+E               sqlalchemy.exc.MultipleResultsFound: Multiple rows were found when exactly one was required
+
+/opt/pyvenv/lib/python3.13/site-packages/sqlalchemy/engine/result.py:825: MultipleResultsFound</failure></testcase></testsuite></testsuites>

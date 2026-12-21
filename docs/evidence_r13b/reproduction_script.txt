@@ -1,0 +1,45 @@
+import os,sys,json,subprocess,time,concurrent.futures as cf,xml.etree.ElementTree as ET
+from pathlib import Path
+root=Path.cwd(); sys.path.insert(0,str(root)); from scripts.test_supervisor import evidence_matches
+out=root/'docs/evidence_r13b'; env=os.environ.copy()
+for key in ('PYTEST_ADDOPTS','PYTEST_PLUGINS'): env.pop(key,None)
+env['PYTEST_DISABLE_PLUGIN_AUTOLOAD']='1'; env['PYTHONUNBUFFERED']='1'
+cmd=[sys.executable,'-m','pytest','-q','-o','faulthandler_timeout=45']
+with (out/'collection.txt').open('wb') as f:
+ r=subprocess.run(cmd+['--collect-only','tests'],env=env,stdout=f,stderr=subprocess.STDOUT,timeout=90)
+assert r.returncode==0
+ids=[x.strip() for x in (out/'collection.txt').read_text().splitlines() if x.startswith('tests/') and '::' in x]; assert len(ids)==len(set(ids)); print('collected',len(ids),flush=True)
+files=set(x.split('::',1)[0] for x in ids); groups={}; used=set()
+prior=json.loads((root/'docs/evidence_r12/report.json').read_text())
+for name, rec in prior['batches'].items():
+ cases=ET.parse(root/rec['evidence']).findall('.//testcase'); ff=sorted(set('/'.join(c.get('classname').split('.')[:2])+'.py' for c in cases)); ff=[x for x in ff if x in files and x not in used]
+ if ff: groups[name]=ff; used.update(ff)
+for f in sorted(files-used): groups[Path(f).stem]=[f]
+split={}
+for name,ff in groups.items():
+ size=5 if name not in ('core','repair','runner') else 4
+ for i in range(0,len(ff),size): split[name+(f'-{i//size+1}' if len(ff)>size else '')]=ff[i:i+size]
+groups=split
+ordered=sorted(groups.items(),key=lambda kv: (0 if any('supervisor' in x or '_r13a' in x or '_r12' in x or '_r11d' in x or '_r11e' in x for x in kv[1]) else 1,kv[0]))
+print('groups',len(ordered),flush=True)
+(out/'plan.json').write_text(json.dumps(dict(ordered),indent=2))
+def run(item):
+ name,ff=item; xml=out/(name+'.xml'); log=out/(name+'.log'); start=time.monotonic(); expected=[x for x in ids if x.split('::',1)[0] in ff]; rc=None
+ try:
+  with log.open('wb') as f: rc=subprocess.run(cmd+[f'--junitxml={xml}',*ff],env=env,stdout=f,stderr=subprocess.STDOUT,timeout=150).returncode
+  status='passed' if rc==0 else 'failed'
+ except subprocess.TimeoutExpired: status='timeout'
+ count=0; sub=0
+ if status=='passed':
+  try:
+   cases=ET.parse(xml).findall('.//testcase'); assert evidence_matches(cases,expected) and all(not any(c.find(t) is not None for t in ['failure','error','skipped']) for c in cases); count=len(cases)
+   import re
+   m=re.search(r'(\d+) subtests? passed', log.read_text()); sub=int(m.group(1)) if m else 0
+  except Exception: status='invalid_evidence'
+ return dict(name=name,files=ff,expected=len(expected),passed=count,subtests=sub,status=status,exit_code=rc,seconds=round(time.monotonic()-start,2))
+results=[]
+def save(): (out/'progress.json').write_text(json.dumps({'collected':len(ids),'passed':sum(x['passed'] for x in results),'batches':results},indent=2))
+with cf.ThreadPoolExecutor(max_workers=3) as ex:
+ for fut in cf.as_completed([ex.submit(run,item) for item in ordered]):
+  r=fut.result(); results.append(r); save(); print(r['name'],r['status'],r['passed'],'/',r['expected'],r['seconds'],flush=True)
+print('DONE',sum(x['passed'] for x in results),'/',len(ids),flush=True)

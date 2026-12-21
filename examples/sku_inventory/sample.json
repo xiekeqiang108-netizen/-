@@ -1,0 +1,1 @@
+[{"platform":"taobao","product_id":"demo-001","colors":["White","Coffee","Gray"],"sizes":["S","M"],"observations":[{"color":"White","size":"S","state":"in_stock"},{"color":"White","size":"M","state":"in_stock"},{"color":"Coffee","size":"S","state":"in_stock"},{"color":"Coffee","size":"M","state":"out_of_stock"},{"color":"Gray","size":"S","state":"in_stock"}]}]

@@ -1,0 +1,21 @@
+{
+  "exact": false,
+  "structural_match": true,
+  "renames": {
+    "app__learning_analysis__Request": "Request",
+    "app__udf25__business_acceptance__Outcome": "Outcome",
+    "Case": "app__udf25__independent_acceptance__Case",
+    "Approval": "app__udf25__model_center__Approval",
+    "app__interview__Decision": "Decision",
+    "Draft": "app__learning__Draft",
+    "app__learning__Approval": "Approval",
+    "Outcome": "app__feedback__Outcome",
+    "Preview": "app__hybrid__Preview",
+    "Request": "app__strategy_insights__Request",
+    "app__components__Draft": "Draft",
+    "app__udf25__business_oracle__Case": "Case",
+    "Decision": "app__udf25__cumulative_test__Decision",
+    "app__udf25__review_knowledge__Preview": "Preview"
+  },
+  "errors": []
+}

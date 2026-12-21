@@ -1,0 +1,113 @@
+{
+  "group": "06-1",
+  "files": [
+    "tests/test_udf25_workspace.py",
+    "tests/test_udf25_workspace_api.py"
+  ],
+  "exit_code": 0,
+  "seconds": 13.29,
+  "cases": [
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_baseline",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_cross_task",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_duplicate",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_noop",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_old_snapshot",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_paths",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_permission",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_repeat",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_roundtrip",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_stale",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace.WorkspaceTests",
+      "name": "test_tamper",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace_api",
+      "name": "test_workspace_preview_save_list_download",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace_api",
+      "name": "test_workspace_rejects_stale_task_after_review_revision",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace_api",
+      "name": "test_workspace_rejects_unsafe_archive_and_bad_media",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace_api",
+      "name": "test_workspace_requires_owner_auth",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace_api",
+      "name": "test_workspace_requires_current_task_and_approval",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace_api",
+      "name": "test_primary_snapshot_and_audit_are_atomic",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace_api",
+      "name": "test_primary_lock_blocks_other_writer_and_stale_snapshot",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace_api",
+      "name": "test_legacy_workspace_is_preserved_and_blocks_upgrade",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_workspace_api",
+      "name": "test_primary_tampered_snapshot_rejects_list_and_download",
+      "passed": true
+    }
+  ],
+  "passed": 20,
+  "verified": true
+}

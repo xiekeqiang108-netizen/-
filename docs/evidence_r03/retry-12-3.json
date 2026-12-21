@@ -1,0 +1,28 @@
+{
+  "group": "12-3",
+  "files": [
+    "tests/test_v60.py",
+    "tests/test_v61.py"
+  ],
+  "exit_code": 0,
+  "seconds": 30.44,
+  "cases": [
+    {
+      "class": "tests.test_v60",
+      "name": "test_readiness_is_authenticated_and_not_production",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v60",
+      "name": "test_legacy_task_migration_twice",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v61",
+      "name": "test_listing_release_chain",
+      "passed": true
+    }
+  ],
+  "passed": 3,
+  "verified": true
+}

@@ -1,0 +1,26 @@
+{
+  "group": "old_d1",
+  "exit_code": 0,
+  "seconds": 9.901,
+  "command": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_v77.py",
+    "tests/test_v78.py",
+    "tests/test_v79.py",
+    "tests/test_v80.py",
+    "tests/test_v81.py",
+    "tests/test_v82.py",
+    "tests/test_v83.py",
+    "tests/test_v84.py",
+    "tests/test_v85.py",
+    "tests/test_v86.py",
+    "tests/test_v87.py",
+    "tests/test_v88.py",
+    "tests/test_v89.py",
+    "tests/test_v90.py",
+    "--junitxml=docs/evidence_r08c/old_d1.xml"
+  ]
+}

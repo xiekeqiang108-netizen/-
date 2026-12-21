@@ -1,0 +1,48 @@
+{
+  "group": "06-2",
+  "files": [
+    "tests/test_v100.py",
+    "tests/test_v11.py"
+  ],
+  "exit_code": 0,
+  "seconds": 16.97,
+  "cases": [
+    {
+      "class": "tests.test_v100",
+      "name": "test_independent_shipped_sample[listing_ai-listing.py-None]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v100",
+      "name": "test_independent_shipped_sample[sku_inventory-inventory.py-result.xlsx]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v100",
+      "name": "test_independent_shipped_sample[erp_orders-orders.py-result.db]",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v100",
+      "name": "test_acceptance_lists_business_dependency",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v11",
+      "name": "test_modules_and_task_dependency_cycle_protection",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v11",
+      "name": "test_change_approval_and_project_settings",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v11",
+      "name": "test_template_export_import",
+      "passed": true
+    }
+  ],
+  "passed": 7,
+  "verified": true
+}

@@ -1,0 +1,257 @@
+{
+  "integration": [
+    "tests/test_udf25_r10e.py",
+    "tests/test_udf25_r11c.py",
+    "tests/test_udf25_r11d.py",
+    "tests/test_udf25_r11e.py"
+  ],
+  "paired2-2": [
+    "tests/test_test_supervisor.py"
+  ],
+  "special": [
+    "tests/test_udf25_r12.py"
+  ],
+  "test_udf25_r12b": [
+    "tests/test_udf25_r12b.py"
+  ],
+  "test_udf25_r12c": [
+    "tests/test_udf25_r12c.py"
+  ],
+  "test_udf25_r12d": [
+    "tests/test_udf25_r12d.py"
+  ],
+  "test_udf25_r12e": [
+    "tests/test_udf25_r12e.py"
+  ],
+  "test_udf25_r13a": [
+    "tests/test_udf25_r13a.py"
+  ],
+  "core-1": [
+    "tests/test_udf25_acceptance.py",
+    "tests/test_udf25_commands.py",
+    "tests/test_udf25_handoff.py",
+    "tests/test_udf25_history.py"
+  ],
+  "core-2": [
+    "tests/test_udf25_preflight.py",
+    "tests/test_udf25_process_recovery.py",
+    "tests/test_udf25_secured.py",
+    "tests/test_udf25_storage.py"
+  ],
+  "core-3": [
+    "tests/test_udf25_store.py",
+    "tests/test_udf25_workspace.py"
+  ],
+  "environment": [
+    "tests/test_udf25_r10a.py",
+    "tests/test_udf25_r10b.py",
+    "tests/test_udf25_r10d.py"
+  ],
+  "import-1": [
+    "tests/test_architecture_issues.py",
+    "tests/test_import_architecture.py",
+    "tests/test_import_issue_review.py",
+    "tests/test_import_issues.py",
+    "tests/test_import_tasks.py"
+  ],
+  "import-2": [
+    "tests/test_inspection_debt.py",
+    "tests/test_project_import.py",
+    "tests/test_project_inspection.py",
+    "tests/test_runner_cleanup.py",
+    "tests/test_runner_output.py"
+  ],
+  "learning": [
+    "tests/test_knowledge_experiment.py",
+    "tests/test_learning_analysis.py",
+    "tests/test_learning_integrity.py",
+    "tests/test_learning_relevance.py",
+    "tests/test_learning_usage.py"
+  ],
+  "model": [
+    "tests/test_udf25_r11.py"
+  ],
+  "modules": [
+    "tests/test_udf25_r11b.py"
+  ],
+  "paired1": [
+    "tests/test_paired_execution.py",
+    "tests/test_paired_recovery.py",
+    "tests/test_paired_repair.py",
+    "tests/test_paired_workspace.py"
+  ],
+  "paired2-1": [
+    "tests/test_cycle_control.py",
+    "tests/test_learning_code_experiment.py",
+    "tests/test_paired_cycle.py",
+    "tests/test_paired_generation.py",
+    "tests/test_paired_scoring.py"
+  ],
+  "quality1": [
+    "tests/test_udf25_r08b.py",
+    "tests/test_udf25_r08c.py"
+  ],
+  "quality2": [
+    "tests/test_udf25_r08d.py",
+    "tests/test_udf25_r08e.py"
+  ],
+  "quality3": [
+    "tests/test_udf25_r09b.py"
+  ],
+  "repair-1": [
+    "tests/test_udf25_authorization.py",
+    "tests/test_udf25_legacy_migration.py",
+    "tests/test_udf25_r05.py",
+    "tests/test_udf25_r06.py"
+  ],
+  "repair-2": [
+    "tests/test_udf25_r06b.py",
+    "tests/test_udf25_r06c.py",
+    "tests/test_udf25_r06d.py",
+    "tests/test_udf25_r06e.py"
+  ],
+  "repair-3": [
+    "tests/test_udf25_workspace_api.py"
+  ],
+  "runner": [
+    "tests/test_udf25_r07.py",
+    "tests/test_udf25_r07b.py",
+    "tests/test_udf25_r08.py",
+    "tests/test_udf25_r10c.py"
+  ],
+  "v100": [
+    "tests/test_v100.py"
+  ],
+  "v11-27-1": [
+    "tests/test_api.py",
+    "tests/test_v11.py",
+    "tests/test_v15.py",
+    "tests/test_v20.py",
+    "tests/test_v21.py"
+  ],
+  "v11-27-2": [
+    "tests/test_v22.py",
+    "tests/test_v23.py",
+    "tests/test_v24.py",
+    "tests/test_v25.py",
+    "tests/test_v26.py"
+  ],
+  "v11-27-3": [
+    "tests/test_v27.py"
+  ],
+  "v28-49-1": [
+    "tests/test_v28.py",
+    "tests/test_v29.py",
+    "tests/test_v30.py",
+    "tests/test_v31.py",
+    "tests/test_v311.py"
+  ],
+  "v28-49-2": [
+    "tests/test_v32.py",
+    "tests/test_v33.py",
+    "tests/test_v34.py",
+    "tests/test_v35.py",
+    "tests/test_v36.py"
+  ],
+  "v28-49-3": [
+    "tests/test_v37.py",
+    "tests/test_v38.py",
+    "tests/test_v39.py",
+    "tests/test_v40.py",
+    "tests/test_v41.py"
+  ],
+  "v28-49-4": [
+    "tests/test_v42.py",
+    "tests/test_v43.py",
+    "tests/test_v44.py",
+    "tests/test_v45.py",
+    "tests/test_v46.py"
+  ],
+  "v28-49-5": [
+    "tests/test_v47.py",
+    "tests/test_v48.py",
+    "tests/test_v49.py"
+  ],
+  "v50-59-1": [
+    "tests/test_v50.py",
+    "tests/test_v51.py",
+    "tests/test_v52.py",
+    "tests/test_v53.py",
+    "tests/test_v54.py"
+  ],
+  "v50-59-2": [
+    "tests/test_v55.py",
+    "tests/test_v56.py",
+    "tests/test_v57.py",
+    "tests/test_v58.py",
+    "tests/test_v59.py"
+  ],
+  "v60": [
+    "tests/test_v60.py"
+  ],
+  "v61": [
+    "tests/test_v61.py"
+  ],
+  "v62": [
+    "tests/test_v62.py"
+  ],
+  "v63-64": [
+    "tests/test_v63.py",
+    "tests/test_v64.py"
+  ],
+  "v65-76-1": [
+    "tests/test_v65.py",
+    "tests/test_v66.py",
+    "tests/test_v67.py",
+    "tests/test_v68.py",
+    "tests/test_v69.py"
+  ],
+  "v65-76-2": [
+    "tests/test_v70.py",
+    "tests/test_v71.py",
+    "tests/test_v72.py",
+    "tests/test_v73.py",
+    "tests/test_v74.py"
+  ],
+  "v65-76-3": [
+    "tests/test_v75.py",
+    "tests/test_v76.py"
+  ],
+  "v77-90-1": [
+    "tests/test_v77.py",
+    "tests/test_v78.py",
+    "tests/test_v79.py",
+    "tests/test_v80.py",
+    "tests/test_v81.py"
+  ],
+  "v77-90-2": [
+    "tests/test_v82.py",
+    "tests/test_v83.py",
+    "tests/test_v84.py",
+    "tests/test_v85.py",
+    "tests/test_v86.py"
+  ],
+  "v77-90-3": [
+    "tests/test_v87.py",
+    "tests/test_v88.py",
+    "tests/test_v89.py",
+    "tests/test_v90.py"
+  ],
+  "v91-96-1": [
+    "tests/test_v91.py",
+    "tests/test_v92.py",
+    "tests/test_v93.py",
+    "tests/test_v94.py",
+    "tests/test_v95.py"
+  ],
+  "v91-96-2": [
+    "tests/test_v96.py"
+  ],
+  "v97-98": [
+    "tests/test_v97.py",
+    "tests/test_v98.py"
+  ],
+  "v99": [
+    "tests/test_v99.py"
+  ]
+}

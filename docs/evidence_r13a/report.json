@@ -1,0 +1,44 @@
+{
+  "version": "R13A",
+  "collected": 716,
+  "passed": 147,
+  "not_rerun_or_incomplete": 569,
+  "failed_in_completed_batches": 0,
+  "skipped_in_completed_batches": 0,
+  "additional_subtests_passed": 6,
+  "new_specialty": 9,
+  "batches": {
+    "r13a": {
+      "passed": 9,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r13a/r13a.xml"
+    },
+    "startup": {
+      "passed": 17,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r13a/startup.xml"
+    },
+    "base": {
+      "passed": 121,
+      "exit_code": 0,
+      "evidence": "docs/evidence_r13a/base.xml"
+    }
+  },
+  "incomplete_batches": [
+    {
+      "name": "flow",
+      "reason": "combined batch timed out; no XML, no pass count",
+      "evidence": "docs/evidence_r13a/flow.log"
+    }
+  ],
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "compile_python": 303,
+  "actual_http_upgrade_rehearsal": true,
+  "actual_docker": false,
+  "actual_ollama": false,
+  "windows": false,
+  "browser_rerun": false,
+  "production_ready": false,
+  "notes": "Current-turn rebuild from R12E; no previous unpersisted R13A evidence or historical tests counted. Synthetic SQLite upgrade in Linux; not user database."
+}

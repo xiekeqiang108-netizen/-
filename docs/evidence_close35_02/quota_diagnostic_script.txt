@@ -1,0 +1,14 @@
+import pytest
+@pytest.fixture(autouse=True)
+def diagnose(monkeypatch,request):
+    if request.node.name != 'test_model_roundtrip_real_loopback': return
+    from app.udf25 import new_project_model as nm, local_repair_model as lm
+    from sqlalchemy import select,func
+    original=nm.shared_budget
+    def wrapped(db,t,**kwargs):
+        counts=[db.scalar(select(func.count()).select_from(c).where(c.reserved_at>=t-86400)) for c in (nm.GenerationAttempt,lm.ModelAttempt)]
+        print('D04_DIAGNOSTIC counts',counts,'limit',lm.MAX_DAILY,flush=True)
+        try: return original(db,t,**kwargs)
+        except ValueError as e:
+            print('D04_DIAGNOSTIC rejection',str(e),flush=True); raise
+    monkeypatch.setattr(nm,'shared_budget',wrapped)

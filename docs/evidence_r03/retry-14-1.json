@@ -1,0 +1,28 @@
+{
+  "group": "14-1",
+  "files": [
+    "tests/test_v70.py",
+    "tests/test_v71.py"
+  ],
+  "exit_code": 0,
+  "seconds": 25.87,
+  "cases": [
+    {
+      "class": "tests.test_v70",
+      "name": "test_release_blockers",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v70",
+      "name": "test_windows_test_script_fails_closed",
+      "passed": true
+    },
+    {
+      "class": "tests.test_v71",
+      "name": "test_pipeline_release_chain",
+      "passed": true
+    }
+  ],
+  "passed": 3,
+  "verified": true
+}

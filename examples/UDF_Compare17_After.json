@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "coverage": {
+    "changed.py": "basic",
+    "fixed.py": "imports",
+    "kept.py": "basic",
+    "new.py": "basic",
+    "test_app.py": "imports"
+  },
+  "ruleset": "batch-16",
+  "archive_sha256": "9003c27a473d67b78d94bc2d2759bfe63e870a5bff62b7a59b5012decf9fa2a0",
+  "batches": [
+    {
+      "files": 5,
+      "bytes": 68
+    }
+  ],
+  "languages": {
+    "Python": 5
+  },
+  "read": 5,
+  "analyzed": 2,
+  "inventory_only": 3,
+  "tests_named": 1,
+  "sql_tables": 0,
+  "sql_references": 0,
+  "local_edges": 0,
+  "graph_partial": false,
+  "skips": {},
+  "skipped": [],
+  "skipped_total": 0,
+  "priorities": {
+    "P1": 3
+  },
+  "tasks": [
+    {
+      "priority": "P1",
+      "code": "parse",
+      "title": "Python 语法解析失败",
+      "path": "changed.py",
+      "line": 1,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "核对语法和目标 Python 版本。",
+      "retest": "使用目标解释器复核并重新扫描。",
+      "status": "needs_review",
+      "execution_allowed": false
+    },
+    {
+      "priority": "P1",
+      "code": "parse",
+      "title": "Python 语法解析失败",
+      "path": "kept.py",
+      "line": 3,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "核对语法和目标 Python 版本。",
+      "retest": "使用目标解释器复核并重新扫描。",
+      "status": "needs_review",
+      "execution_allowed": false
+    },
+    {
+      "priority": "P1",
+      "code": "parse",
+      "title": "Python 语法解析失败",
+      "path": "new.py",
+      "line": 1,
+      "related": [],
+      "related_count": 0,
+      "suggestion": "核对语法和目标 Python 版本。",
+      "retest": "使用目标解释器复核并重新扫描。",
+      "status": "needs_review",
+      "execution_allowed": false
+    }
+  ],
+  "task_total": 3,
+  "production_ready": false,
+  "execution_allowed": false,
+  "test_evidence": false,
+  "mode": "read_only",
+  "limits": [
+    "仅静态线索，未运行项目、数据库或测试。",
+    "仅 Python 和部分 JS/TS 相对导入参与依赖检查。SQL 仅识别部分简单建表语句和引用。",
+    "其他语言只统计文件、重复内容及常见测试命名。文件名可能包含业务信息，外发前请复核。",
+    "文件名清单与整改清单各最多展示 500 条，关联路径最多 20 条。"
+  ]
+}

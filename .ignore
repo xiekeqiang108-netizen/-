@@ -1,0 +1,21 @@
+# 兼容支持忽略列表的旧版；不作为访问控制
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+trial20p/
+data/
+backups/
+projects/
+sandbox_runs/
+*.db*
+*.sqlite*
+*.log
+*.zip
+docs/
+BUILD_INFO.json
+SHA256SUMS.txt
+UDF_*.md
+.udf21/

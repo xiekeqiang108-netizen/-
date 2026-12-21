@@ -1,0 +1,113 @@
+{
+  "collected": 272,
+  "passed": 272,
+  "batches": [
+    {
+      "batch": 1,
+      "passed": 38,
+      "expected": 38,
+      "exit_code": 0,
+      "seconds": 6.59,
+      "verified": true
+    },
+    {
+      "batch": 2,
+      "passed": 39,
+      "expected": 39,
+      "exit_code": 0,
+      "seconds": 12.336,
+      "verified": true
+    },
+    {
+      "batch": 3,
+      "passed": 26,
+      "expected": 26,
+      "exit_code": 0,
+      "seconds": 14.807,
+      "verified": true
+    },
+    {
+      "batch": 4,
+      "passed": 22,
+      "expected": 22,
+      "exit_code": 0,
+      "seconds": 3.376,
+      "verified": true
+    },
+    {
+      "batch": 5,
+      "passed": 11,
+      "expected": 11,
+      "exit_code": 0,
+      "seconds": 3.395,
+      "verified": true
+    },
+    {
+      "batch": 6,
+      "passed": 23,
+      "expected": 23,
+      "exit_code": 0,
+      "seconds": 4.786,
+      "verified": true
+    },
+    {
+      "batch": 7,
+      "passed": 23,
+      "expected": 23,
+      "exit_code": 0,
+      "seconds": 11.624,
+      "verified": true
+    },
+    {
+      "batch": 8,
+      "passed": 10,
+      "expected": 10,
+      "exit_code": 0,
+      "seconds": 15.486,
+      "verified": true
+    },
+    {
+      "batch": 9,
+      "passed": 17,
+      "expected": 17,
+      "exit_code": 0,
+      "seconds": 3.783,
+      "verified": true
+    },
+    {
+      "batch": 10,
+      "passed": 15,
+      "expected": 15,
+      "exit_code": 0,
+      "seconds": 11.93,
+      "verified": true
+    },
+    {
+      "batch": 11,
+      "passed": 20,
+      "expected": 20,
+      "exit_code": 0,
+      "seconds": 4.385,
+      "verified": true
+    },
+    {
+      "batch": 12,
+      "passed": 17,
+      "expected": 17,
+      "exit_code": 0,
+      "seconds": 11.785,
+      "verified": true
+    },
+    {
+      "batch": 13,
+      "passed": 11,
+      "expected": 11,
+      "exit_code": 0,
+      "seconds": 7.114,
+      "verified": true
+    }
+  ],
+  "seconds": 111.397,
+  "production_ready": false,
+  "notes": "Initial calls for batches 3 and 10 timed out; individually rerun and verified."
+}

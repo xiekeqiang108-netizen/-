@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="4.597" timestamp="2026-12-16T00:41:50.847676+00:00" hostname="94461c1f73a1"><testcase classname="tests.test_v70" name="test_release_blockers" time="0.065" /><testcase classname="tests.test_v70" name="test_windows_test_script_fails_closed" time="0.001" /><testcase classname="tests.test_v71" name="test_pipeline_release_chain" time="1.740"><failure message="AssertionError: {'detail': 'Inspect failure before authorizing existing repair endpoint', 'manual_delivery_required': True, 'proposal_id': 1, 'proposal_status': 'pending', ...}&#10;assert 'test_failed' == 'awaiting_approval'&#10;  &#10;  - awaiting_approval&#10;  + test_failed">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x7f72fa7d5e00&gt;
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-37/test_pipeline_release_chain0')
+
+    def test_pipeline_release_chain(monkeypatch, tmp_path):
+        p, profile = project_and_profile()
+        pid = p['id']
+        root = main.ROOT / 'projects' / p['slug']
+        root.mkdir(parents=True, exist_ok=True)
+        from app.bootstrap import initialize
+        from app.delivery import git
+        import subprocess, sys, os, zipfile
+        from app.release import export, verify
+        from app.db import DB_PATH
+        from app.version_checkpoint import create, rehearse
+        initialize(root)
+        source = root / 'listing.py'
+        source.write_text('def valid_title(title):\n    return bool(title)\n', encoding='utf-8')
+        (root/'tests/test_listing.py').write_text('from listing import valid_title\ndef test_title():\n    assert valid_title("a"*68) and not valid_title("a"*69) and not valid_title("  ")\n', encoding='utf-8')
+        git(root,'add','.'); git(root,'commit','-m','Trusted fixture')
+        patch = 'diff --git a/listing.py b/listing.py\n--- a/listing.py\n+++ b/listing.py\n@@ -1,2 +1,2 @@\n def valid_title(title):\n-    return bool(title)\n+    return bool(title.strip()) and len(title) &lt;= 68\n'
+        answers = dict(goal='Validate listing titles', users='Owner only', scope='Title validation only; no publishing', data='Synthetic title text', security='Local only', failure='Reject invalid titles', deployment='Python', acceptance='Reject blank or over 68 characters', model_policy='Mock only')
+        url = f'/api/v33/projects/{pid}/interviews'
+        def post(path, data=None):
+            r = client.post(path, json=data) if data is not None else client.post(path)
+            assert r.status_code == 200, r.text
+            return r.json()
+        req = post(url, dict(project_type='ai', brief='Listing title validator', answers=answers))
+        post(f"{url}/{req['id']}/decision", dict(fingerprint=req['fingerprint'], approved=True))
+        started = post(f'/api/v40/projects/{pid}/workflows', dict(title='Listing validator', interview_id=req['id'], fingerprint=req['fingerprint']))
+        wid = started['workflow_id']
+        w = client.get(f'/api/projects/{pid}/v2/workflows').json()[0]
+        assert w['workflow']['id'] == wid
+        drafts = [dict(requirements=['Reject blank or long titles'], questions=[]), dict(modules=['listing.py'], interfaces=['valid_title']), dict(tasks=['Change validator'], acceptance=['68 character limit']), dict(patch=patch), dict(test_plan=['Boundary and blank title']), dict(blockers=[], recommendations=[])]
+        from app.autoflow import tick as draft_tick
+        from app.orchestration import tick as pipeline_tick
+        import asyncio
+        post(f"/api/v41/workflows/{wid}/authorize",dict(profile_id=profile,approved=True))
+        pipeline=f"/api/v71/projects/{pid}/workflows/{wid}/pipeline"
+        assert client.post(pipeline,json={}).status_code==403
+        post(pipeline,dict(approved=True))
+        assert client.post(pipeline,json=dict(approved=True)).status_code==409
+        assert not pipeline_tick()
+        for step, draft in zip(w['steps'], drafts):
+            async def mock(*args): return json.dumps(dict(summary='Fixture draft', risks=[], **draft))
+            monkeypatch.setattr(main, '_call_ai', mock)
+            sid = step['id']
+            assert asyncio.run(draft_tick())
+            assert not pipeline_tick()
+            h = client.get(f'/api/v32/workflows/{wid}/handoffs').json()[-1]
+            if h['state']=='pending':
+                post(f'/api/v32/workflows/{wid}/handoffs/{sid}/decision', dict(fingerprint=h['fingerprint'], approved=True))
+        bridge = f'/api/v34/projects/{pid}/workflows/{wid}'
+        preview = client.get(bridge+'/proposal-preview')
+        assert preview.status_code==200, preview.text
+        assert preview.json()['test_evidence'] is False
+        # Replace ONLY the Docker command in this test with a real local pytest run.
+        # The patch and tests are hardcoded trusted fixtures; never use this for AI code.
+        monkeypatch.setattr(main, '_docker_test_command', lambda workspace: [sys.executable,'-B','-m','pytest','-q','-p','no:cacheprovider'])
+        assert asyncio.run(draft_tick()) is False
+        assert pipeline_tick()
+        assert not pipeline_tick()
+        result=client.get(pipeline).json()
+&gt;       assert result['state']=='awaiting_approval', result
+E       AssertionError: {'detail': 'Inspect failure before authorizing existing repair endpoint', 'manual_delivery_required': True, 'proposal_id': 1, 'proposal_status': 'pending', ...}
+E       assert 'test_failed' == 'awaiting_approval'
+E         
+E         - awaiting_approval
+E         + test_failed
+
+tests/test_v71.py:66: AssertionError</failure></testcase></testsuite></testsuites>

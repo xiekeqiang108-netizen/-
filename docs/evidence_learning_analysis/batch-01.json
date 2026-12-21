@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 15.402,
+  "log": "batch-01.log",
+  "files": [
+    "tests/test_api.py",
+    "tests/test_learning_analysis.py",
+    "tests/test_learning_integrity.py",
+    "tests/test_test_supervisor.py",
+    "tests/test_v100.py",
+    "tests/test_v11.py",
+    "tests/test_v15.py",
+    "tests/test_v20.py"
+  ],
+  "expected": 30,
+  "passed": 30,
+  "identity_ok": true
+}

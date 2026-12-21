@@ -1,0 +1,82 @@
+{
+  "group": "04-4",
+  "files": [
+    "tests/test_udf25_commands.py"
+  ],
+  "exit_code": 0,
+  "seconds": 8.23,
+  "cases": [
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_backup",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_backup_no_overwrite",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_bad_backup",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_conflicting_request",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_expected_head",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_independent_projects",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_integrity_block_direct",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_integrity_block_retry",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_missing_history_not_rebased",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_parallel_conflict",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_parallel_retry",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_retry",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_rollback_receipt",
+      "passed": true
+    },
+    {
+      "class": "tests.test_udf25_commands.CommandTests",
+      "name": "test_stale",
+      "passed": true
+    }
+  ],
+  "passed": 14,
+  "verified": true
+}

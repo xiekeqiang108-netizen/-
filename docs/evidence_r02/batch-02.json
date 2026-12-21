@@ -1,0 +1,20 @@
+{
+  "batch": 2,
+  "files": [
+    "tests/test_inspection_debt.py",
+    "tests/test_knowledge_experiment.py",
+    "tests/test_learning_analysis.py",
+    "tests/test_learning_code_experiment.py",
+    "tests/test_learning_integrity.py",
+    "tests/test_learning_relevance.py",
+    "tests/test_learning_usage.py"
+  ],
+  "expected": 36,
+  "exit_code": 0,
+  "seconds": 11.4,
+  "passed": 36,
+  "failed": 0,
+  "skipped": 0,
+  "identity_match": true,
+  "verified": true
+}

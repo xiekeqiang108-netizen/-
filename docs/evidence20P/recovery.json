@@ -1,0 +1,32 @@
+{
+  "build": "UDF-R13B-20P-core",
+  "platform": "Linux",
+  "python": "3.12.16",
+  "synthetic_only": true,
+  "production_ready": false,
+  "verified": true,
+  "discovery": {
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 4.983,
+    "log": "collection.log",
+    "cleanup_scope": "linux_original_process_group",
+    "cleanup_confirmed": true,
+    "live_group_detected": false,
+    "scratch_removed": true,
+    "retained_scratch": null
+  },
+  "expected": 68,
+  "run": {
+    "status": "passed",
+    "exit_code": 0,
+    "seconds": 14.25,
+    "log": "test.log",
+    "cleanup_scope": "linux_original_process_group",
+    "cleanup_confirmed": true,
+    "live_group_detected": false,
+    "scratch_removed": true,
+    "retained_scratch": null
+  },
+  "passed": 68
+}

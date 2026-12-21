@@ -1,0 +1,28 @@
+{
+  "base_sha256": "22860c319dc765dbe6c5f4bc72381da7901a3d8b23403b9d9eb8eb1f0add322e",
+  "scope": "S02 local single-owner boundary, member token rotation and offline restore revocation",
+  "production_ready": false,
+  "closed": 0,
+  "open": 35,
+  "focused_groups_passed": [
+    29,
+    38
+  ],
+  "focused_passed": 67,
+  "new_tests": 19,
+  "collected_log_count": 771,
+  "collection_exit_confirmed": false,
+  "full_suite_rerun": false,
+  "http_method_path_pairs": 273,
+  "anonymous_and_member_matrix_passed": true,
+  "real_linux_loopback_http_passed": true,
+  "python_compile": 315,
+  "javascript_syntax": true,
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "pytest": "9.0.2",
+  "windows_verified": false,
+  "multi_tenant_supported": false,
+  "evidence": "docs/evidence_close35_07/",
+  "notes": "Initial approval group 37 passed 1 failed; final 38 passed. Collection footer reports 771, external tool timed out at end; no confirmed exit. No production or full-suite claim."
+}

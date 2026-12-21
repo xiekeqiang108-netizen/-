@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "collected": 182,
+  "passed": 182,
+  "seconds": 71.865,
+  "batches": [
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.319,
+      "log": "batch-00.log",
+      "expected": 24,
+      "passed": 24,
+      "identity": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.625,
+      "log": "batch-01.log",
+      "expected": 22,
+      "passed": 22,
+      "identity": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.524,
+      "log": "batch-02.log",
+      "expected": 11,
+      "passed": 11,
+      "identity": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.682,
+      "log": "batch-03.log",
+      "expected": 23,
+      "passed": 23,
+      "identity": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 10.245,
+      "log": "batch-04.log",
+      "expected": 23,
+      "passed": 23,
+      "identity": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 13.646,
+      "log": "batch-05.log",
+      "expected": 10,
+      "passed": 10,
+      "identity": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.385,
+      "log": "batch-06.log",
+      "expected": 17,
+      "passed": 17,
+      "identity": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 9.716,
+      "log": "batch-07.log",
+      "expected": 15,
+      "passed": 15,
+      "identity": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.83,
+      "log": "batch-08.log",
+      "expected": 20,
+      "passed": 20,
+      "identity": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.478,
+      "log": "batch-09.log",
+      "expected": 14,
+      "passed": 14,
+      "identity": true
+    },
+    {
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 8.415,
+      "log": "batch-10.log",
+      "expected": 3,
+      "passed": 3,
+      "identity": true
+    }
+  ]
+}

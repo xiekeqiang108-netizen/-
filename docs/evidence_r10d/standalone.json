@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "result": {
+    "colors": 3,
+    "eligible": 1
+  },
+  "xlsx_sha256": "f64454ee7f956fcb193fd76b86969c79870fdd2ee64c94512f620ee23167a011",
+  "archive_sha256": "8ebeb82ae296b34599e7c57e74e5673b72732fa3c3f213127d587bf1df0b3377",
+  "environment": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "udf_runtime_required": false,
+  "dependency_install_tested": false,
+  "windows_tested": false
+}

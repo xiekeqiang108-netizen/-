@@ -1,0 +1,1 @@
+[{"store":"US-A","market":"US","orders":[{"store":"US-A","id":"001","currency":"USD","gross":1000,"refund":100,"fee":150}]},{"store":"JP-B","market":"JP","orders":[{"store":"JP-B","id":"001","currency":"JPY","gross":2000,"refund":0,"fee":200}]}]

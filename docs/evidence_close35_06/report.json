@@ -1,0 +1,23 @@
+{
+  "base_sha256": "f11433ff65adc18547464d62ddff1a1ac9370f168255c4d793f3fe0bda7e92eb",
+  "scope": "D02 offline paired pointer rehearsal and restore validation",
+  "production_ready": false,
+  "closed": 0,
+  "open": 35,
+  "focused_groups_passed": [
+    19,
+    13
+  ],
+  "focused_passed": 32,
+  "new_tests": 12,
+  "collected": 752,
+  "full_suite_rerun": false,
+  "python_compile": 312,
+  "python": "3.13.5",
+  "sqlite": "3.46.1",
+  "pytest": "9.0.2",
+  "windows_verified": false,
+  "actual_business_cutover_verified": false,
+  "evidence": "docs/evidence_close35_06/",
+  "notes": "Initial 9/10 then 17/17; final 19/19 and 13/13 count only. Adjacent combined run interrupted, no completed XML. Fault injection not power loss. Trusted synthetic fixture only."
+}

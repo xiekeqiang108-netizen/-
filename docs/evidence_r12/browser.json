@@ -1,0 +1,1 @@
+{"passed": ["new_project_guidance", "architecture_preview_recovery_and_confirm", "two_module_generate_and_save", "test_preview_and_approval_without_execution"], "browser": "144.0.7559.96", "transport": "offline DOM with explicit ASGI bridge", "page_errors": [], "actual_ollama": false, "actual_docker": false}
