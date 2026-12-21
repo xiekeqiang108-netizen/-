@@ -6,3 +6,5 @@
 依赖：E 盘 `.venv` 复用 17 版旧 venv 并仅补装缺失 7 个包（tree-sitter*、jedi、parso、networkx）；requirements.txt 保持兼容完整清单，运行最小清单见 requirements-runtime.txt。
 未验：真实模型/付费 API、Docker 容器、浏览器 UI 人工点检、历史业务库升级/恢复、长期运行、Windows 安装包/EXE；production_ready=false，D04 保持开放。
 下一步：用 prepare_release.py 生成发布源码目录 → 按 R10A 做 Windows 真实 UI 全流程点验 → 经用户明确确认“打包”后再制作运行时绿色版/EXE。Git 基线 8288844 已推送 origin/main（https://github.com/xiekeqiang108-netizen/-.git），后续修改仍先测试并经确认后提交。
+测试开关：TRIAL_20P.bat 设置 UDF_ALLOW_WEAK_OWNER_PASSWORD=1，可在本机测试输入短密码 123；默认 启动UDF.bat/start.ps1/app.security 仍强制 32 位。相关专项 37 passed；测试后应恢复为强密码或去掉该开关。
+界面重设计：采用 shadcn/ui(MIT) 风格令牌的本地静态 CSS（app/static/udf-ui.css），重构 index.html 与 workbench.html；保留全部原 DOM ID/接口脚本，无 CDN/新依赖。静态相关测试 8 passed，Node 28 passed，内置浏览器已完成首页/工作台渲染与交互冒烟。

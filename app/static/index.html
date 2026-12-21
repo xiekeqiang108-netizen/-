@@ -1,13 +1,596 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UDF 控制中心</title><style>
-:root{font-family:Segoe UI,Microsoft YaHei,sans-serif;color:#182230;background:#f4f6f9}*{box-sizing:border-box}body{margin:0}.top{background:#173b5b;color:white;padding:22px 28px}.top h1{margin:0;font-size:23px}.top p{margin:6px 0 0;color:#d6e4ef}.wrap{max-width:1100px;margin:24px auto;padding:0 18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:white;border:1px solid #e1e6ec;border-radius:12px;padding:18px;margin-bottom:15px;box-shadow:0 2px 8px #18223008}.card h2{font-size:17px;margin:0 0 14px}.muted{color:#687586;font-size:13px}input,textarea,select{width:100%;padding:10px;border:1px solid #ccd5df;border-radius:7px;margin:5px 0 10px;font:inherit}button{background:#1769aa;color:white;border:0;padding:10px 14px;border-radius:7px;cursor:pointer;margin:3px}button.secondary{background:#e8eef4;color:#183b5b}button.danger{background:#a83232}.item{border-top:1px solid #edf0f3;padding:12px 0}.pill{font-size:12px;background:#eaf3fb;padding:4px 8px;border-radius:20px;color:#1769aa}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row>*{flex:1}pre{white-space:pre-wrap;background:#f5f7f9;padding:10px;border-radius:7px;font-size:12px}@media(max-width:600px){.top{padding:18px}.row{display:block}}
-</style></head><body><header class="top"><h1>UDF · 通用 AI 软件开发底座</h1><p>本地项目控制中心</p></header><main class="wrap"><section class="card"><h2>新版研发工作台</h2><a href="/static/workbench.html">打开中文研发工作台（需求、审批、调度、经验、模型）</a></section><div class="grid"><section class="card"><h2>运行状态</h2><div id="health">正在检查...</div><button onclick="fetch('/api/v29/diagnostics').then(r=>r.json()).then(x=>document.getElementById('diag29').textContent=JSON.stringify(x,null,2)).catch(e=>document.getElementById('diag29').textContent=String(e))">环境诊断</button><pre id="diag29"></pre><p class="muted">本地服务默认仅监听 127.0.0.1</p></section><section class="card"><h2>快速操作</h2><button onclick="backup()">立即备份数据库</button><button class="secondary" onclick="loadBackups()">查看备份</button><button class="secondary" onclick="loadLogs()">刷新日志</button></section></div>
-<section class="card"><h2>创建项目</h2><div class="row"><div><label>项目名称</label><input id="pname" placeholder="例如：我的订单系统"></div><div><label>项目标识（英文）</label><input id="pslug" placeholder="例如：order-system"></div></div><label>项目说明</label><textarea id="pdesc" rows="2" placeholder="这个项目要解决什么问题？"></textarea><button onclick="createProject()">创建项目</button></section>
-<section class="card"><h2>项目列表</h2><div id="projects" class="muted">加载中...</div></section>
-<div class="grid"><section class="card"><h2>数据库备份</h2><div id="backups" class="muted">点击查看备份</div></section><section class="card"><h2>操作日志</h2><div id="logs" class="muted">点击刷新日志</div></section></div>
-<section class="card"><h2>AI 项目分析与规划（V1.5）</h2><p class="muted">AI 生成的需求、架构和任务计划均为草案，必须人工审批；本版本不会自动修改项目代码或创建正式开发任务。</p><label>选择项目</label><select id="aiProject"></select><label>选择 AI 模型配置</label><select id="aiProfile"></select><label>项目描述 / 当前需求</label><textarea id="aiInput" rows="5" placeholder="用日常语言描述你想开发的软件、用户、主要功能、限制条件和希望达到的结果。"></textarea><label>补充上下文（可选）</label><textarea id="aiContext" rows="2" placeholder="已有系统、技术限制、预算、必须保留的功能等"></textarea><div class="row"><button onclick="runAIWork('clarify')">生成需求澄清问题</button><button onclick="runAIWork('prd')">生成需求规格草案</button></div><div class="row"><button class="secondary" onclick="runAIWork('architecture')">生成架构草案</button><button class="secondary" onclick="runAIWork('tasks')">生成任务拆解草案</button></div><div id="artifacts" class="muted"></div></section>
-<section class="card"><h2>V2.2 · AI 虚拟开发团队与隔离测试</h2><p class="muted">六个 AI 角色按顺序协作：需求分析 → 架构设计 → 项目计划 → 开发提案 → 测试分析 → 代码审查。每一步都需要手动触发。AI 不会执行命令、写入项目文件、合并代码或部署。</p><label>选择项目</label><select id="v2Project" onchange="loadV2Workflows()"></select><label>工作流标题</label><input id="v2Title" placeholder="例如：订单系统第一阶段开发"><label>项目需求 / 本轮目标</label><textarea id="v2Input" rows="4" placeholder="描述本轮希望完成的功能、约束和验收目标（至少10个字符）"></textarea><button onclick="createV2Workflow()">创建 AI 团队工作流</button><div id="v2Workflows" class="muted"></div><hr><h3>代码提案与测试记录</h3><div id="sandboxStatus" class="muted">正在检查 Docker 状态...</div><p class="muted">提案先保存补丁文本。补丁只应用到独立暂存副本。除 Python 语法静态检查外，可在 Docker 隔离容器中运行固定 pytest 命令：禁用网络、只读挂载代码、限制内存/CPU/进程数和执行时间。正式项目目录不会被挂载。批准后仍需人工检查并手动合并。</p><label>提案标题</label><input id="v2ProposalTitle" placeholder="例如：增加订单导入接口"><label>提案说明</label><textarea id="v2ProposalSummary" rows="2"></textarea><label>补丁文本 / 建议文件内容</label><textarea id="v2Patch" rows="4" placeholder="粘贴 AI 生成的 diff 或代码建议"></textarea><button class="secondary" onclick="createV2Proposal()">保存代码提案</button><div id="v2Proposals"></div></section>
-<section class="card"><h2>AI 模型配置</h2><p class="muted">只保存 API Key 对应的环境变量名称，不保存密钥本身。Ollama 通常不需要密钥。</p><label>配置名称</label><input id="aname" value="Local Ollama"><label>接口地址</label><input id="abase" value="http://127.0.0.1:11434/v1"><label>模型名称</label><input id="amodel" placeholder="填写本地或云端模型 ID"><label>API Key 环境变量名称</label><input id="akeyenv" value="OLLAMA_API_KEY"><button onclick="saveAI()">保存 AI 配置</button><div id="aiprofiles"></div></section>
-<section class="card"><h2>V2.3 自动修复（实验）</h2><label>原始提案 ID</label><input id="repairProposal" type="number"><label>模型 Profile ID</label><input id="repairProfile" type="number"><button onclick="repairV23()">授权并运行修复</button><pre id="repairResult"></pre></section><section class="card"><h2>V2.4 质量门禁</h2><input id="qualityProposal" type="number" placeholder="提案 ID"><button onclick="checkQuality()">检查质量证据</button><pre id="qualityResult"></pre></section><section class="card"><h2>V2.6 本地研发知识库</h2><p>使用上方 AI 项目选择器。全局知识对所有项目可见，禁止录入密钥。仅批准的知识进入上下文预览；不会自动发送给模型。</p><select id="kKind"><option>background</option><option>requirement</option><option>decision</option><option>error</option><option>preference</option><option>practice</option></select><input id="kTitle" placeholder="标题"><textarea id="kBody" placeholder="知识内容"></textarea><input id="kSource" placeholder="来源"><input id="kPrevious" type="number" placeholder="修订的旧知识 ID（可选）"><label><input id="kGlobal" type="checkbox" style="width:auto">全局共享</label><button onclick="kSave()">保存草案</button><input id="kQuery" placeholder="检索词"><button onclick="kList()">检索知识</button><button onclick="kContext()">预览批准的上下文</button><input id="kId" type="number" placeholder="知识 ID"><button onclick="kDecide(true)">批准</button><button onclick="kDecide(false)">拒绝</button><pre id="kResult"></pre></section><section class="card"><h2>V2.7 模型调度</h2><p>云端默认关闭；本地优先推荐，仍需手动选择模型。</p><button onclick="gatewayInfo()">查看策略、推荐及调用记录</button><pre id="gatewayResult"></pre></section><section class="card"><h2>V2.8 需求验收</h2><label>项目 ID（见项目列表或 API）</label><input id="accPid" type="number" min="1"><button onclick="accLoad()">查看验收报告</button><div id="accReport"></div><label>需求 ID</label><input id="accRid" type="number"><label>验收标准</label><textarea id="accText"></textarea><button onclick="accCreate()">新增标准</button></section></main><script>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>UDF 控制中心</title>
+  <link rel="stylesheet" href="/static/udf-ui.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" aria-label="主导航">
+    <a class="brand" href="/">
+      <span class="brand-mark">UDF</span>
+      <span class="brand-text">
+        <span class="brand-title">通用 AI 软件开发底座</span>
+        <span class="brand-sub">本地项目控制中心</span>
+      </span>
+    </a>
+    <div class="side-label">工作台导航</div>
+    <nav class="side-nav">
+      <a class="active" href="#overview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        运行总览
+      </a>
+      <a href="#section-projects">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        项目空间
+      </a>
+      <a href="#ai-plan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 9.5 8.5 4 11l5.5 2.5L12 19l2.5-5.5L20 11l-5.5-2.5z"/><path d="M5 3v3M3.5 4.5h3M19 17v3M17.5 18.5h3"/></svg>
+        需求分析
+      </a>
+      <a href="#team">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        AI 虚拟团队
+      </a>
+      <a href="#models">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+        模型配置
+      </a>
+      <a href="#quality">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        质量与修复
+      </a>
+      <a href="#knowledge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        研发知识库
+      </a>
+      <a href="#delivery">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        调度与验收
+      </a>
+      <a href="#system">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+        备份与日志
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <a class="side-cta" href="/static/workbench.html">
+        进入研发工作台
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="side-note">仅监听 127.0.0.1<br>UDF 10.0 RC1 · 本地优先</p>
+    </div>
+  </aside>
+
+  <div class="main-area">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Local Control Center</p>
+        <h1>UDF · 通用 AI 软件开发底座</h1>
+      </div>
+      <div class="top-actions">
+        <span class="status-badge">本机运行</span>
+        <a class="btn-primary" href="/static/workbench.html">打开研发工作台</a>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="page-section" id="overview">
+        <div class="hero-card">
+          <div>
+            <h2>新版研发工作台已就绪</h2>
+            <p>需求、审批、调度、经验、模型与导入整改集中在一处，所有高风险操作均需人工确认。</p>
+          </div>
+          <a class="btn-primary" href="/static/workbench.html">打开研发工作台</a>
+        </div>
+        <div class="grid grid-2">
+          <section class="card">
+            <div class="card-head">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </span>
+              <div>
+                <h2>运行状态</h2>
+                <p>本地服务健康检查与环境诊断</p>
+              </div>
+            </div>
+            <div id="health">正在检查...</div>
+            <div class="actions">
+              <button type="button" class="secondary" onclick="fetch('/api/v29/diagnostics').then(r=>r.json()).then(x=>document.getElementById('diag29').textContent=JSON.stringify(x,null,2)).catch(e=>document.getElementById('diag29').textContent=String(e))">环境诊断</button>
+            </div>
+            <pre id="diag29"></pre>
+            <p class="muted">本地服务默认仅监听 127.0.0.1</p>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>
+              </span>
+              <div>
+                <h2>快速操作</h2>
+                <p>数据库备份、备份查看与操作日志</p>
+              </div>
+            </div>
+            <div class="actions">
+              <button type="button" onclick="backup()">立即备份数据库</button>
+              <button type="button" class="secondary" onclick="loadBackups()">查看备份</button>
+              <button type="button" class="secondary" onclick="loadLogs()">刷新日志</button>
+            </div>
+            <p class="muted">备份与恢复前都会保留安全副本，恢复操作需要二次确认。</p>
+          </section>
+        </div>
+      </section>
+
+      <section class="page-section" id="section-projects">
+        <div class="section-head">
+          <div class="section-kicker">Workspace</div>
+          <h2>项目空间</h2>
+          <p>登记独立项目，查看状态并进行模板复制、Git 检查点、模块与变更申请管理。</p>
+        </div>
+        <div class="grid grid-2">
+          <section class="card">
+            <div class="card-head">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+              </span>
+              <div>
+                <h2>创建项目</h2>
+                <p>项目标识使用英文与连字符，便于生成目录与仓库</p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="pname">项目名称</label>
+                <input id="pname" placeholder="例如：我的订单系统">
+              </div>
+              <div class="field">
+                <label for="pslug">项目标识（英文）</label>
+                <input id="pslug" placeholder="例如：order-system">
+              </div>
+            </div>
+            <div class="field">
+              <label for="pdesc">项目说明</label>
+              <textarea id="pdesc" rows="3" placeholder="这个项目要解决什么问题？"></textarea>
+            </div>
+            <div class="actions">
+              <button type="button" onclick="createProject()">创建项目</button>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+              </span>
+              <div>
+                <h2>项目列表</h2>
+                <p>模板复制、Git 检查点、模块与变更申请</p>
+              </div>
+            </div>
+            <div id="projects" class="muted">加载中...</div>
+          </section>
+        </div>
+      </section>
+
+      <section class="page-section" id="ai-plan">
+        <div class="section-head">
+          <div class="section-kicker">AI Planning</div>
+          <h2>AI 项目分析与规划</h2>
+          <p>AI 生成的需求、架构和任务计划均为草案，必须人工审批；本版本不会自动修改项目代码或创建正式开发任务。</p>
+        </div>
+        <section class="card">
+          <div class="card-head">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 9.5 8.5 4 11l5.5 2.5L12 19l2.5-5.5L20 11l-5.5-2.5z"/></svg>
+            </span>
+            <div>
+              <h2>需求澄清与方案草案</h2>
+              <p>选择项目和模型配置，输出澄清问题、PRD、架构与任务拆解草案</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="aiProject">选择项目</label>
+              <select id="aiProject"></select>
+            </div>
+            <div class="field">
+              <label for="aiProfile">选择 AI 模型配置</label>
+              <select id="aiProfile"></select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="aiInput">项目描述 / 当前需求</label>
+            <textarea id="aiInput" rows="5" placeholder="用日常语言描述你想开发的软件、用户、主要功能、限制条件和希望达到的结果。"></textarea>
+          </div>
+          <div class="field">
+            <label for="aiContext">补充上下文（可选）</label>
+            <textarea id="aiContext" rows="2" placeholder="已有系统、技术限制、预算、必须保留的功能等"></textarea>
+          </div>
+          <div class="actions">
+            <button type="button" onclick="runAIWork('clarify')">生成需求澄清问题</button>
+            <button type="button" onclick="runAIWork('prd')">生成需求规格草案</button>
+            <button type="button" class="secondary" onclick="runAIWork('architecture')">生成架构草案</button>
+            <button type="button" class="secondary" onclick="runAIWork('tasks')">生成任务拆解草案</button>
+          </div>
+          <div id="artifacts" class="muted"></div>
+        </section>
+      </section>
+
+      <section class="page-section" id="team">
+        <div class="section-head">
+          <div class="section-kicker">AI Team</div>
+          <h2>AI 虚拟开发团队与隔离测试</h2>
+          <p>六个 AI 角色按顺序协作：需求分析 → 架构设计 → 项目计划 → 开发提案 → 测试分析 → 代码审查。每一步都需要手动触发。</p>
+        </div>
+        <section class="card">
+          <div class="card-head">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <div>
+              <h2>工作流</h2>
+              <p>AI 不会执行命令、写入项目文件、合并代码或部署</p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="v2Project">选择项目</label>
+            <select id="v2Project" onchange="loadV2Workflows()"></select>
+          </div>
+          <div class="field">
+            <label for="v2Title">工作流标题</label>
+            <input id="v2Title" placeholder="例如：订单系统第一阶段开发">
+          </div>
+          <div class="field">
+            <label for="v2Input">项目需求 / 本轮目标</label>
+            <textarea id="v2Input" rows="4" placeholder="描述本轮希望完成的功能、约束和验收目标（至少10个字符）"></textarea>
+          </div>
+          <div class="actions">
+            <button type="button" onclick="createV2Workflow()">创建 AI 团队工作流</button>
+          </div>
+          <div id="v2Workflows" class="muted"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-head">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg>
+            </span>
+            <div>
+              <h2>代码提案与测试记录</h2>
+              <p>补丁只应用到独立暂存副本，批准后仍需人工检查并手动合并</p>
+            </div>
+          </div>
+          <div id="sandboxStatus" class="muted">正在检查 Docker 状态...</div>
+          <p class="muted">提案先保存补丁文本。补丁只应用到独立暂存副本。除 Python 语法静态检查外，可在 Docker 隔离容器中运行固定 pytest 命令：禁用网络、只读挂载代码、限制内存/CPU/进程数和执行时间。正式项目目录不会被挂载。</p>
+          <div class="field">
+            <label for="v2ProposalTitle">提案标题</label>
+            <input id="v2ProposalTitle" placeholder="例如：增加订单导入接口">
+          </div>
+          <div class="field">
+            <label for="v2ProposalSummary">提案说明</label>
+            <textarea id="v2ProposalSummary" rows="2"></textarea>
+          </div>
+          <div class="field">
+            <label for="v2Patch">补丁文本 / 建议文件内容</label>
+            <textarea id="v2Patch" rows="4" placeholder="粘贴 AI 生成的 diff 或代码建议"></textarea>
+          </div>
+          <div class="actions">
+            <button type="button" class="secondary" onclick="createV2Proposal()">保存代码提案</button>
+          </div>
+          <div id="v2Proposals"></div>
+        </section>
+      </section>
+
+      <section class="page-section" id="models">
+        <div class="section-head">
+          <div class="section-kicker">Models</div>
+          <h2>AI 模型配置</h2>
+          <p>只保存 API Key 对应的环境变量名称，不保存密钥本身。Ollama 通常不需要密钥。</p>
+        </div>
+        <section class="card">
+          <div class="card-head">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+            </span>
+            <div>
+              <h2>模型连接配置</h2>
+              <p>支持本机 Ollama 与经授权的兼容接口</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="aname">配置名称</label>
+              <input id="aname" value="Local Ollama">
+            </div>
+            <div class="field">
+              <label for="abase">接口地址</label>
+              <input id="abase" value="http://127.0.0.1:11434/v1">
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="amodel">模型名称</label>
+              <input id="amodel" placeholder="填写本地或云端模型 ID">
+            </div>
+            <div class="field">
+              <label for="akeyenv">API Key 环境变量名称</label>
+              <input id="akeyenv" value="OLLAMA_API_KEY">
+            </div>
+          </div>
+          <div class="actions">
+            <button type="button" onclick="saveAI()">保存 AI 配置</button>
+          </div>
+          <div id="aiprofiles"></div>
+        </section>
+      </section>
+
+      <section class="page-section" id="quality">
+        <div class="section-head">
+          <div class="section-kicker">Quality Gate</div>
+          <h2>质量与自动修复</h2>
+          <p>修复与质量门禁均为受控实验能力，任何模型调用和代码变更都需要人工确认。</p>
+        </div>
+        <div class="grid grid-2">
+          <section class="card">
+            <div class="card-head">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </span>
+              <div>
+                <h2>V2.3 自动修复（实验）</h2>
+                <p>最多 3 次，需要明确授权发送补丁与失败日志</p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="repairProposal">原始提案 ID</label>
+                <input id="repairProposal" type="number">
+              </div>
+              <div class="field">
+                <label for="repairProfile">模型 Profile ID</label>
+                <input id="repairProfile" type="number">
+              </div>
+            </div>
+            <div class="actions">
+              <button type="button" onclick="repairV23()">授权并运行修复</button>
+            </div>
+            <pre id="repairResult"></pre>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <h2>V2.4 质量门禁</h2>
+                <p>检查提案对应的证据是否齐全</p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="qualityProposal">提案 ID</label>
+              <input id="qualityProposal" type="number" placeholder="输入提案 ID">
+            </div>
+            <div class="actions">
+              <button type="button" onclick="checkQuality()">检查质量证据</button>
+            </div>
+            <pre id="qualityResult"></pre>
+          </section>
+        </div>
+      </section>
+
+      <section class="page-section" id="knowledge">
+        <div class="section-head">
+          <div class="section-kicker">Memory</div>
+          <h2>本地研发知识库</h2>
+          <p>使用上方 AI 项目选择器。全局知识对所有项目可见，禁止录入密钥。仅批准的知识进入上下文预览；不会自动发送给模型。</p>
+        </div>
+        <section class="card">
+          <div class="card-head">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </span>
+            <div>
+              <h2>知识条目与审批</h2>
+              <p>草案、检索、上下文预览、批准或拒绝</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="kKind">知识类型</label>
+              <select id="kKind">
+                <option value="background">background</option>
+                <option value="requirement">requirement</option>
+                <option value="decision">decision</option>
+                <option value="error">error</option>
+                <option value="preference">preference</option>
+                <option value="practice">practice</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="kTitle">标题</label>
+              <input id="kTitle" placeholder="标题">
+            </div>
+          </div>
+          <div class="field">
+            <label for="kBody">知识内容</label>
+            <textarea id="kBody" rows="3" placeholder="知识内容"></textarea>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="kSource">来源</label>
+              <input id="kSource" placeholder="来源">
+            </div>
+            <div class="field">
+              <label for="kPrevious">修订的旧知识 ID（可选）</label>
+              <input id="kPrevious" type="number" placeholder="旧知识 ID">
+            </div>
+          </div>
+          <label class="check-field" for="kGlobal">
+            <input id="kGlobal" type="checkbox">全局共享
+          </label>
+          <div class="actions">
+            <button type="button" onclick="kSave()">保存草案</button>
+          </div>
+          <hr>
+          <div class="row">
+            <div class="field">
+              <label for="kQuery">检索词</label>
+              <input id="kQuery" placeholder="检索词">
+            </div>
+            <div class="field">
+              <label for="kId">知识 ID</label>
+              <input id="kId" type="number" placeholder="知识 ID">
+            </div>
+          </div>
+          <div class="actions">
+            <button type="button" class="secondary" onclick="kList()">检索知识</button>
+            <button type="button" class="secondary" onclick="kContext()">预览批准的上下文</button>
+            <button type="button" onclick="kDecide(true)">批准</button>
+            <button type="button" class="danger" onclick="kDecide(false)">拒绝</button>
+          </div>
+          <pre id="kResult"></pre>
+        </section>
+      </section>
+
+      <section class="page-section" id="delivery">
+        <div class="section-head">
+          <div class="section-kicker">Delivery</div>
+          <h2>模型调度、需求验收与研发队列</h2>
+          <p>云端默认关闭；本地优先推荐，仍需手动选择模型。每次推进一个角色步骤，不自动交付。</p>
+        </div>
+        <div class="grid grid-2">
+          <section class="card">
+            <div class="card-head">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              </span>
+              <div>
+                <h2>V2.7 模型调度</h2>
+                <p>查看策略、推荐及调用记录</p>
+              </div>
+            </div>
+            <div class="actions">
+              <button type="button" onclick="gatewayInfo()">查看策略、推荐及调用记录</button>
+            </div>
+            <pre id="gatewayResult"></pre>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </span>
+              <div>
+                <h2>V2.8 需求验收</h2>
+                <p>查看验收报告并维护验收标准</p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="accPid">项目 ID（见项目列表或 API）</label>
+              <input id="accPid" type="number" min="1" placeholder="项目 ID">
+            </div>
+            <div class="actions">
+              <button type="button" onclick="accLoad()">查看验收报告</button>
+            </div>
+            <div id="accReport"></div>
+            <div class="row">
+              <div class="field">
+                <label for="accRid">需求 ID</label>
+                <input id="accRid" type="number" placeholder="需求 ID">
+              </div>
+              <div class="field">
+                <label for="accText">验收标准</label>
+                <textarea id="accText" rows="2" placeholder="验收标准"></textarea>
+              </div>
+            </div>
+            <div class="actions">
+              <button type="button" class="secondary" onclick="accCreate()">新增标准</button>
+            </div>
+          </section>
+        </div>
+
+        <section class="card">
+          <div class="card-head">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+            </span>
+            <div>
+              <h2>V3.0 研发队列</h2>
+              <p>每次推进一个角色步骤；不自动交付</p>
+            </div>
+          </div>
+          <div class="grid grid-3">
+            <div class="field">
+              <label for="qwid">工作流 ID</label>
+              <input id="qwid" type="number" placeholder="工作流 ID">
+            </div>
+            <div class="field">
+              <label for="qprio">优先级</label>
+              <input id="qprio" type="number" value="0">
+            </div>
+            <div class="field">
+              <label for="qmodel">模型 ID</label>
+              <input id="qmodel" type="number" placeholder="模型 ID">
+            </div>
+          </div>
+          <label class="check-field" for="qknowledge">
+            <input id="qknowledge" type="checkbox">本地知识注入
+          </label>
+          <div class="actions">
+            <button type="button" onclick="qAction('enqueue')">加入队列</button>
+            <button type="button" onclick="qAction('advance')">推进一步</button>
+            <button type="button" class="secondary" onclick="qAction('pause')">暂停</button>
+            <button type="button" class="secondary" onclick="qAction('resume')">继续</button>
+            <button type="button" class="danger" onclick="qAction('cancel')">取消</button>
+            <button type="button" class="secondary" onclick="qAction('list')">刷新</button>
+          </div>
+          <pre id="qout"></pre>
+        </section>
+      </section>
+
+      <section class="page-section" id="system">
+        <div class="section-head">
+          <div class="section-kicker">System</div>
+          <h2>备份与操作日志</h2>
+          <p>数据库备份安全副本与最近操作记录。</p>
+        </div>
+        <div class="grid grid-2">
+          <section class="card">
+            <div class="card-head">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+              </span>
+              <div>
+                <h2>数据库备份</h2>
+                <p>查看、恢复已有备份</p>
+              </div>
+            </div>
+            <div id="backups" class="muted">点击查看备份</div>
+          </section>
+
+          <section class="card">
+            <div class="card-head">
+              <span class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+              </span>
+              <div>
+                <h2>操作日志</h2>
+                <p>最近的关键操作与目标记录</p>
+              </div>
+            </div>
+            <div id="logs" class="muted">点击刷新日志</div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<script>
 async function gatewayInfo(){try{const result=await Promise.all(["policy","recommend","usage"].map(async x=>{const r=await fetch("/api/v27/"+x);if(!r.ok)throw Error(r.status);return r.json()}));document.getElementById("gatewayResult").textContent=JSON.stringify(result,null,2)}catch(e){document.getElementById("gatewayResult").textContent=String(e)}}
 
 const kPath=()=>`/projects/${Number(aiProject.value)}/knowledge`;
@@ -68,6 +651,28 @@ function accUrl(){return `/projects/${Number(document.getElementById('accPid').v
 async function accLoad(){try{let r=await api(accUrl());document.getElementById('accReport').innerHTML=`<p>人工验收进度：${r.accepted}/${r.total} (${r.percent}%)</p>`+r.requirements.map(x=>`<div class="item">${x.id} · ${esc(x.code)} · ${esc(x.title)} ${x.criteria.map(c=>`<p>${esc(c.text)} · ${esc(c.state)} <button onclick="accDecide(${c.id},true)">通过</button><button onclick="accDecide(${c.id},false)">失败</button></p>`).join('')}</div>`).join('')}catch(e){alert(e.message)}}
 async function accCreate(){try{await api(accUrl()+'/criteria',{method:'POST',body:JSON.stringify({requirement_id:Number(document.getElementById('accRid').value),text:document.getElementById('accText').value})});await accLoad()}catch(e){alert(e.message)}}
 async function accDecide(id,passed){let note=prompt('填写实际人工验收记录（至少5字符）');if(!note)return;try{await api(accUrl()+`/criteria/${id}/verdicts`,{method:'POST',body:JSON.stringify({passed,note})});await accLoad()}catch(e){alert(e.message)}}
-</script><section style="padding:20px"><h2>V3.0 研发队列</h2><p>每次推进一个角色步骤；不自动交付。</p><label>工作流 ID <input id="qwid" type="number"></label><label>优先级 <input id="qprio" type="number" value="0"></label><label>模型 ID <input id="qmodel" type="number"></label><label><input id="qknowledge" type="checkbox">本地知识注入</label><button onclick="qAction('enqueue')">加入队列</button><button onclick="qAction('advance')">推进一步</button><button onclick="qAction('pause')">暂停</button><button onclick="qAction('resume')">继续</button><button onclick="qAction('cancel')">取消</button><button onclick="qAction('list')">刷新</button><pre id="qout"></pre></section><script>
+</script>
+<script>
 async function qAction(action){const wid=Number(document.getElementById('qwid').value);const out=document.getElementById('qout');let url='/api/v30/queue', opts={};if(action!=='list'){opts={method:'POST',headers:{'Content-Type':'application/json'}};if(action==='enqueue')opts.body=JSON.stringify({workflow_id:wid,priority:Number(document.getElementById('qprio').value)});else if(action==='advance'){url='/api/v30/advance/'+wid;opts.body=JSON.stringify({profile_id:Number(document.getElementById('qmodel').value),include_knowledge:document.getElementById('qknowledge').checked});}else url+='/'+wid+'/'+action;}try{const r=await fetch(url,opts);out.textContent=JSON.stringify(await r.json(),null,2);}catch(e){out.textContent=String(e);}}
-</script></body></html>
+</script>
+<script>
+(function () {
+  const links = Array.from(document.querySelectorAll('.side-nav a'));
+  const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+  const sections = Array.from(document.querySelectorAll('.page-section'));
+  if (!sections.length || !('IntersectionObserver' in window)) return;
+  const setActive = id => {
+    links.forEach(a => a.classList.remove('active'));
+    const link = map.get(id);
+    if (link) link.classList.add('active');
+  };
+  const observer = new IntersectionObserver(entries => {
+    const visible = entries.filter(e => e.isIntersecting)
+      .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+    if (visible) setActive(visible.target.id);
+  }, { rootMargin: '-15% 0px -70% 0px', threshold: [0, 0.15, 0.35] });
+  sections.forEach(section => observer.observe(section));
+})();
+</script>
+</body>
+</html>
