@@ -5,4 +5,4 @@
 验证（最终代码）：pytest 单进程全量 1111 passed / 2 skipped；node --test 28 passed；check21 13/13；focus OK 12；core20p offline_verified；D04 专项 12 passed + 探针 verified_for_probe（docs/evidence_windows_d04_20261221_111638）；真实 app.serve 冒烟 health 200、projects 200/未授权 401；startup_preflight --strict 通过（仅缺 docker 警告）；发布阶段 prepare_release 与 preflight/core20p 专项 17 passed，stage preflight/core20p 通过。
 依赖：E 盘 `.venv` 复用 17 版旧 venv 并仅补装缺失 7 个包（tree-sitter*、jedi、parso、networkx）；requirements.txt 保持兼容完整清单，运行最小清单见 requirements-runtime.txt。
 未验：真实模型/付费 API、Docker 容器、浏览器 UI 人工点检、历史业务库升级/恢复、长期运行、Windows 安装包/EXE；production_ready=false，D04 保持开放。
-下一步：用 prepare_release.py 生成发布源码目录 → 按 R10A 做 Windows 真实 UI 全流程点验 → 经用户明确确认“打包”后再制作运行时绿色版/EXE；Git 首次基线提交需用户明确授权。
+下一步：用 prepare_release.py 生成发布源码目录 → 按 R10A 做 Windows 真实 UI 全流程点验 → 经用户明确确认“打包”后再制作运行时绿色版/EXE。Git 基线 8288844 已推送 origin/main（https://github.com/xiekeqiang108-netizen/-.git），后续修改仍先测试并经确认后提交。
