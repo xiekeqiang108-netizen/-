@@ -9,6 +9,16 @@ from starlette.responses import JSONResponse
 LOCAL_HOSTS = {b'127.0.0.1:8000', b'localhost:8000'}
 MEMBER_READ = re.compile(r'/api/v85/member/projects(?:/[0-9]+/tasks)?')
 SINGLE_HEADERS = {b'host', b'authorization', b'origin', b'sec-fetch-site'}
+WEAK_OWNER_PASSWORD_ENV = 'UDF_ALLOW_WEAK_OWNER_PASSWORD'
+
+
+def minimum_owner_token_length():
+    # 仅本机显式测试开关允许短密码；默认仍强制 32 位。
+    return 1 if os.getenv(WEAK_OWNER_PASSWORD_ENV) == '1' else 32
+
+
+def owner_token_configured():
+    return len(os.getenv('UDF_OWNER_TOKEN', '')) >= minimum_owner_token_length()
 
 
 class OwnerBoundary:
@@ -48,7 +58,7 @@ class OwnerBoundary:
                 or (origin is not None and origin.lower() != b'http://' + headers[b'host'].lower())):
             return await reject(403, 'Cross-origin request denied')
         token = os.getenv('UDF_OWNER_TOKEN', '')
-        if len(token) < 32:
+        if not owner_token_configured():
             return await reject(503, 'Configure UDF_OWNER_TOKEN (at least 32 characters)')
         # Exact read-only exceptions; the member routes authenticate independently.
         if scope['method'] == 'GET' and MEMBER_READ.fullmatch(scope['path']):

@@ -3,10 +3,11 @@ import os
 import sys
 from .runtime_lock import exclusive, RuntimeBusy
 from .startup_preflight import runtime_root, safe_path, backup_before_start, port_available
+from .security import owner_token_configured
 
 
 def main():
-    if len(os.getenv('UDF_OWNER_TOKEN','')) < 32:
+    if not owner_token_configured():
         print('Startup blocked: configure owner password (32+ characters).', file=sys.stderr)
         return 2
     try:

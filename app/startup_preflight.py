@@ -105,7 +105,7 @@ def inspect_environment(root, source=SOURCE):
               'platform': platform.system(), 'dependencies': deps, 'dependency_status': dep_status,
               'tools': {name: bool(shutil.which(name)) for name in ('git','docker','ollama','nvidia-smi')},
               'database': state, 'port_8000_available': port_available(), 'free_disk_bytes': free,
-              'resources': metrics, 'owner_password_configured': len(os.getenv('UDF_OWNER_TOKEN','')) >= 32,
+              'resources': metrics, 'owner_password_configured': len(os.getenv('UDF_OWNER_TOKEN','')) >= (1 if os.getenv('UDF_ALLOW_WEAK_OWNER_PASSWORD') == '1' else 32),
               'openai_key_configured': bool(os.getenv('OPENAI_API_KEY')),
               'scheduler_enabled': os.getenv('UDF_ENABLE_SCHEDULER') == '1',
               'local_model_enabled': os.getenv('UDF_R06C_ENABLE') == '1',

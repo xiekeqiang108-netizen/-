@@ -4,6 +4,7 @@ cd /d "%~dp0" || exit /b 1
 set "UDF_RUNTIME_ROOT=%CD%\trial20p"
 set "UDF_ENABLE_SCHEDULER=0"
 set "UDF_OWNER_TOKEN="
+set "UDF_ALLOW_WEAK_OWNER_PASSWORD=1"
 set "PIP_CONSTRAINT=requirements-win64-py312.constraints"
 set "PIP_ONLY_BINARY=:all:"
 if not exist "%UDF_RUNTIME_ROOT%\" mkdir "%UDF_RUNTIME_ROOT%"
